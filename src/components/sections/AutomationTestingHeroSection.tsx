@@ -52,12 +52,12 @@ const AutomationTestingHeroSection: React.FC = () => {
             </div>
 
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight text-left">
-              Scalable <span className="text-brand-blue">Test Automation</span> Services: Global QA Solutions for 2026
+              Scalable <span className="text-brand-blue">Automation Testing</span> Services: Global QA Solutions for 2026
             </h1>
 
             <div className="space-y-4">
               <p className="text-lg text-gray-700 leading-relaxed text-left">
-                The demand for fast software testing is peaking. By 2026, many firms will automate over half of their QA. However, <span className="font-semibold text-brand-blue">process complexities for global teams make it hard to show <Link href="/roi-calculator" className="hover:underline">ROI</Link> or manage flaky tests</span>. At Testriq, we provide test automation services that go <span className="italic">beyond simple script writing</span>.
+                The demand for fast software testing is peaking. By 2026, many firms will automate over half of their QA. However, <span className="font-semibold text-brand-blue">process complexities for global teams make it hard to show ROI or manage flaky tests</span>. At Testriq, we provide test automation services that go <span className="italic">beyond simple script writing</span>.
               </p>
               <p className="text-lg text-gray-700 leading-relaxed text-left">
                 We align our automated testing frameworks with the latest international standards, including <Link href="/qa-documentation-services" className="text-brand-blue font-semibold underline">ISO 29119-5:2024</Link>. This ensures our solutions are scalable, easy to maintain, and built for complex <Link href="/api-testing" className="text-brand-blue underline">micro-services</Link> across the <span className="font-semibold">US, UK, EU, and Asia</span>.
@@ -72,7 +72,7 @@ const AutomationTestingHeroSection: React.FC = () => {
                   <FaArrowRight className="ml-2" />
                 </button>
               </Link>
-              <button onClick={openLightbox} className="border-2 border-brand-blue text-brand-blue px-8 py-4 rounded-lg font-semibold hover:bg-purple-50 transition-colors duration-300 flex items-center justify-center">
+              <button onClick={openLightbox} className="border-2 border-brand-blue text-brand-blue px-8 py-4 rounded-lg font-semibold hover:bg-purple-50 transition-colors duration-300 flex items-center justify-center cursor-pointer">
                 <FaPlay className="mr-2" />
                 Watch Demo
               </button>

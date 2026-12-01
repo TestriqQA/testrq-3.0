@@ -14,6 +14,8 @@ import {
 import { FaHome, FaChevronRight } from 'react-icons/fa';
 import { CityData } from '@/app/lib/CityData';
 import Link from 'next/link';
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 
 interface CityTestingHeroSectionProps {
   cityData: CityData;
@@ -77,7 +79,7 @@ const CityTestingHeroSection: React.FC<CityTestingHeroSectionProps> = ({ cityDat
               {cityData.heroContent.description && cityData.heroContent.description.length > 200 && (
                 <button 
                   onClick={() => setIsExpanded(!isExpanded)}
-                  className="text-brand-blue font-medium mt-2 hover:underline focus:outline-none flex items-center text-sm"
+                  className="text-brand-blue font-medium mt-2 hover:underline focus:outline-none flex items-center text-sm cursor-pointer"
                 >
                   {isExpanded ? 'Show Less' : 'Read More'}
                 </button>
@@ -102,7 +104,7 @@ const CityTestingHeroSection: React.FC<CityTestingHeroSectionProps> = ({ cityDat
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </button>
               </Link>
-              <Link href="https://calendar.app.google/uUHn8prcXbdqcvVb6" className="border-2 border-brand-blue text-brand-blue px-8 py-4 rounded-lg font-semibold hover:bg-blue-50 transition-all duration-200">
+              <Link href={BOOKING_URL} className="border-2 border-brand-blue text-brand-blue px-8 py-4 rounded-lg font-semibold hover:bg-blue-50 transition-all duration-200">
                 Schedule Consultation
               </Link>
             </div>
@@ -111,7 +113,7 @@ const CityTestingHeroSection: React.FC<CityTestingHeroSectionProps> = ({ cityDat
             <div className="flex flex-col sm:flex-row gap-6 text-sm text-gray-600">
               <div className="flex items-center">
                 <Phone className="h-4 w-4 mr-2 text-brand-blue" />
-                <span>+91 915-2929-343</span>
+                <span><PhoneLinks /></span>
               </div>
               <div className="flex items-center">
                 <Mail className="h-4 w-4 mr-2 text-brand-blue" />

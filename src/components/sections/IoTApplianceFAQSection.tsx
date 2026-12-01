@@ -3,6 +3,7 @@
 import Link from "next/link";
 import React, { useState } from "react";
 import FAQSchema from "@/components/seo/FAQSchema";
+import { BOOKING_URL } from "@/lib/booking";
 import {
   FaQuestionCircle,
   FaChevronDown,
@@ -223,7 +224,7 @@ const IoTFAQSection: React.FC = () => {
                       >
                         <button
                           onClick={() => toggleFAQ(categoryIndex, faqIndex)}
-                          className="w-full p-6 text-left hover:bg-gray-50 transition-colors flex items-center justify-between"
+                          className="w-full p-6 text-left hover:bg-gray-50 transition-colors flex items-center justify-between cursor-pointer"
                         >
                           <h4 className="text-lg font-semibold text-gray-900 pr-4">
                             {faq.question}
@@ -237,15 +238,13 @@ const IoTFAQSection: React.FC = () => {
                           </div>
                         </button>
 
-                        {isOpen && (
-                          <div className="px-6 pb-6">
+                        <div className="px-6 pb-6" hidden={!isOpen}>
                             <div className="pt-4 border-t border-gray-100">
                               <p className="text-gray-600 leading-relaxed">
                                 {faq.answer}
                               </p>
                             </div>
                           </div>
-                        )}
                       </div>
                     );
                   })}
@@ -269,7 +268,7 @@ const IoTFAQSection: React.FC = () => {
               to your specific IoT project questions and requirements.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 text-[theme(color.brand.blue)] justify-center">
-              <Link href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={ "_blank" }>
+              <Link href={BOOKING_URL} target={ "_blank" }>
                 <button className="bg-white cursor-pointer px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-gray-100 hover:scale-98 hover:text-sky-700 transition-all">
                   Schedule IoT Consultation
                 </button>

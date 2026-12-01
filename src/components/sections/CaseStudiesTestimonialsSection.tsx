@@ -5,6 +5,7 @@ import { FaQuoteLeft, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { BOOKING_URL } from "@/lib/booking";
 
 const RatingStar = dynamic(() => import("@/components/RatingStar"), {
   ssr: true,
@@ -193,7 +194,7 @@ const CaseStudiesTestimonialsSection = () => {
           {/* Left Arrow */}
           <button
             onClick={prevSlide}
-            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md hover:shadow-lg rounded-full p-3"
+            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md hover:shadow-lg rounded-full p-3 cursor-pointer"
             aria-label="Left arrow button"
           >
             <FaChevronLeft />
@@ -238,7 +239,7 @@ const CaseStudiesTestimonialsSection = () => {
             {/* Right Arrow */}
             <button
               onClick={nextSlide}
-              className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md hover:shadow-lg rounded-full p-3"
+              className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md hover:shadow-lg rounded-full p-3 cursor-pointer"
               aria-label="Right arrow button"
             >
               <FaChevronRight />
@@ -291,7 +292,7 @@ const CaseStudiesTestimonialsSection = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="https://calendar.app.google/uUHn8prcXbdqcvVb6"
+              href={BOOKING_URL}
               target={ "_blank" }
               className="bg-[theme(color.brand.blue)] cursor-pointer text-white px-8 py-4 rounded-lg font-semibold hover:scale-98 transition-all inline-flex items-center justify-center min-h-[48px] min-w-[48px]"
             >

@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { ChevronDown, ChevronUp, HelpCircle } from "lucide-react";
 import Link from "next/link";
+import { BOOKING_URL } from "@/lib/booking";
 
 const ShoppingAppFAQs = () => {
   const [openFAQ, setOpenFAQ] = useState<number | null>(0);
@@ -14,10 +15,10 @@ const ShoppingAppFAQs = () => {
         <>
           Shopping app certification is a comprehensive validation process that
           ensures your platform meets standards for{" "}
-          <Link href="">security</Link>, <Link href="">performance</Link>,{" "}
-          <Link href="">compliance</Link>, and user trust. It’s crucial for
+          <Link href="/security-testing" className="text-brand-blue hover:underline">security</Link>, <Link href="/performance-testing-services" className="text-brand-blue hover:underline">performance</Link>,{" "}
+          compliance, and user trust. It’s crucial for
           enhancing credibility, minimizing risk, and boosting user retention in
-          competitive <Link href="">e-commerce</Link> markets.
+          competitive <Link href="/e-commerce-testing-services" className="text-brand-blue hover:underline">e-commerce</Link> markets.
         </>
       ),
     },
@@ -176,7 +177,7 @@ const ShoppingAppFAQs = () => {
             >
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none focus:ring-2 focus:ring-[#25A8E0] focus:ring-opacity-50 rounded-xl"
+                className="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none focus:ring-2 focus:ring-[#25A8E0] focus:ring-opacity-50 rounded-xl cursor-pointer"
               >
                 <h3 className="text-lg font-semibold text-gray-900 pr-4">
                   {faq.question}
@@ -189,13 +190,11 @@ const ShoppingAppFAQs = () => {
                   )}
                 </div>
               </button>
-              {openFAQ === index && (
-                <div className="px-6 pb-4">
+              <div className="px-6 pb-4" hidden={openFAQ !== index}>
                   <p className="text-gray-600 leading-relaxed">
                     {faq.answer}
                   </p>
                 </div>
-              )}
             </div>
           ))}
         </div>
@@ -209,7 +208,7 @@ const ShoppingAppFAQs = () => {
               app.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={ "_blank" }>
+              <Link href={BOOKING_URL} target={ "_blank" }>
                 <button className="bg-white cursor-pointer text-brand-blue px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors duration-300">
                   Schedule Free Consultation
                 </button>

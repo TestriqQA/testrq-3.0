@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import React from "react";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 import {
     FaArrowRight,
     FaPhone,
@@ -102,7 +104,7 @@ const ManagedTestingReadyToStart: React.FC = () => {
                             </div>
 
                             <div className="grid grid-cols-1 gap-4">
-                                <Link href="https://calendar.app.google/uUHn8prcXbdqcvVb6" target="_blank" rel="noopener noreferrer">
+                                <Link href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
                                     <button className="flex w-full items-center cursor-pointer justify-center space-x-3 py-3 px-4 border-2 border-gray-200 rounded-xl hover:border-blue-300 hover:bg-blue-50 transition-all duration-300 group">
                                         <FaCalendarAlt className="text-blue-600 group-hover:scale-110 transition-transform" />
                                         <span className="font-medium text-gray-700">Schedule a Call</span>
@@ -114,7 +116,7 @@ const ManagedTestingReadyToStart: React.FC = () => {
                                     className="flex w-full items-center justify-center cursor-pointer space-x-3 py-3 px-4 border-2 border-gray-200 rounded-xl hover:border-green-300 hover:bg-green-50 transition-all duration-300 group"
                                 >
                                     <FaPhone className="text-green-600 group-hover:scale-110 transition-transform" />
-                                    <span className="font-medium text-gray-700">(+91) 915-2929-343</span>
+                                    <span className="font-medium text-gray-700"><PhoneLinks /></span>
                                 </button>
 
                                 <button

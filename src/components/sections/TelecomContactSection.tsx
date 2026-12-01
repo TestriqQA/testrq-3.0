@@ -16,6 +16,9 @@ import {
 import PhoneInput from "@/components/ui/PhoneInput";
 import { isValidPhoneNumber } from "libphonenumber-js";
 import { useRecaptchaForm } from "@/lib/recaptcha/useRecaptchaForm";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
+import ContactCard from "@/components/ui/ContactCard";
 
 const TelecomContactSection: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -232,8 +235,8 @@ const TelecomContactSection: React.FC = () => {
       icon: FaPhone,
       title: "Speak with Telecom Experts",
       description: "Speak directly with our telecom software QA specialists",
-      text: "(+91) 915-2929-343",
-      action: "tel:(+91) 915-2929-343",
+      text: <PhoneLinks />,
+      action: "tel:+919152929343",
       color: "from-blue-500 to-cyan-600",
     },
     {
@@ -249,7 +252,7 @@ const TelecomContactSection: React.FC = () => {
       title: "Telecom Strategy Session",
       description: "Book a tailored telecom software quality assessment",
       text: "Schedule Free Consultation",
-      action: "https://calendar.app.google/uUHn8prcXbdqcvVb6",
+      action: BOOKING_URL,
       color: "from-purple-500 to-indigo-600",
     },
   ];
@@ -262,13 +265,6 @@ const TelecomContactSection: React.FC = () => {
     "Customer portal & app testing",
     "Regulatory compliance guidance",
   ];
-
-  const scrollToCalendly = () => {
-    const element = document.getElementById("calendly-section");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
 
   return (
     <section className="relative w-full mx-auto py-16 px-8 md:px-12 lg:px-24 2xl: min-h-screen bg-gradient-to-br from-brand-blue to-sky-600 overflow-hidden">
@@ -303,15 +299,11 @@ const TelecomContactSection: React.FC = () => {
             </h3>
 
             {contactMethods.map((method, index) => (
-              <a
+              <ContactCard
                 key={index}
                 href={method.action}
-                onClick={(e) => {
-                  if (method.title === "Telecom Strategy Session") {
-                    e.preventDefault();
-                    scrollToCalendly();
-                  }
-                }}
+                target={method.action.startsWith("http") ? "_blank" : undefined}
+                rel={method.action.startsWith("http") ? "noopener noreferrer" : undefined}
                 className="block bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-6 hover:bg-opacity-20 transition-all duration-300 border border-white border-opacity-20"
               >
                 <div className="flex items-start gap-4">
@@ -332,7 +324,7 @@ const TelecomContactSection: React.FC = () => {
                     </span>
                   </div>
                 </div>
-              </a>
+              </ContactCard>
             ))}
 
             {/* Benefits */}
@@ -541,7 +533,7 @@ const TelecomContactSection: React.FC = () => {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-gradient-to-r from-brand-blue to-sky-600 text-white py-3 px-6 rounded-xl font-semibold hover:scale-98 transition-all duration-200 ease-in-out flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-full bg-gradient-to-r from-brand-blue to-sky-600 text-white py-3 px-6 rounded-xl font-semibold hover:scale-98 transition-all duration-200 ease-in-out flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
                   >
                     {isSubmitting ? (
                       <>

@@ -2,6 +2,8 @@
 import Link from "next/link";
 import React from "react";
 import { FaPhone, FaEnvelope, FaComments } from "react-icons/fa";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 
 const SmartDeviceAnyQuestions: React.FC = () => {
   return (
@@ -24,7 +26,7 @@ const SmartDeviceAnyQuestions: React.FC = () => {
           <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 text-brand-blue">
             <FaPhone className="w-8 h-8 mx-auto mb-4 text-brand-blue" />
             <h3 className="font-semibold mb-2">Call Us</h3>
-            <h3 className="font-semibold mb-2">(+91) 915-2929-343</h3>
+            <h3 className="font-semibold mb-2"><PhoneLinks /></h3>
             <p className="text-brand-blue text-sm">
               Speak directly with our smart device testing experts
             </p>
@@ -50,7 +52,7 @@ const SmartDeviceAnyQuestions: React.FC = () => {
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
-            href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={ "_blank" }
+            href={BOOKING_URL} target={ "_blank" }
             title="Schedule Consultation – Testriq QA Lab"
             className="inline-flex items-center justify-center px-8 py-3 min-h-[44px] min-w-[44px] border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-brand-blue transition-colors duration-300"
           >

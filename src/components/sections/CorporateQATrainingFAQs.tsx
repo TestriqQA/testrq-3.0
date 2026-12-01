@@ -2,6 +2,7 @@
 import Link from "next/link";
 import React, { useState } from "react";
 import { FaQuestionCircle, FaChevronDown, FaChevronUp } from "react-icons/fa";
+import { BOOKING_URL } from "@/lib/booking";
 
 const CorporateQATrainingFAQs: React.FC = () => {
   const [openFAQ, setOpenFAQ] = useState<number | null>(null);
@@ -63,7 +64,7 @@ const CorporateQATrainingFAQs: React.FC = () => {
               className="bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300"
             >
               <button
-                className="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl"
+                className="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl cursor-pointer"
                 onClick={() => toggleFAQ(index)}
               >
                 <h3 className="text-lg font-semibold text-gray-900 pr-4">
@@ -78,15 +79,13 @@ const CorporateQATrainingFAQs: React.FC = () => {
                 </div>
               </button>
 
-              {openFAQ === index && (
-                <div className="px-6 pb-4">
+              <div className="px-6 pb-4" hidden={openFAQ !== index}>
                   <div className="border-t border-gray-200 pt-4">
                     <p className="text-gray-600 leading-relaxed">
                       {faq.answer}
                     </p>
                   </div>
                 </div>
-              )}
             </div>
           ))}
         </div>
@@ -103,7 +102,7 @@ const CorporateQATrainingFAQs: React.FC = () => {
               information.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={"_blank"}>
+              <Link href={BOOKING_URL} target={"_blank"}>
                 <button className="bg-brand-blue cursor-pointer text-white px-8 py-3 rounded-lg font-semibold transition-colors">
                   Schedule Consultation
                 </button>

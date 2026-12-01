@@ -21,30 +21,68 @@ const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LocalBusiness",
+      // The same ld+json sweep found https://www.testriq.com/#organization is
+      // the one @id on the site declared with two different types: Organization
+      // on 19 pages, LocalBusiness only here. LocalBusiness is a subtype of
+      // Organization, so this was a narrowing rather than a contradiction, but
+      // one @id should present one stable type to the Knowledge Graph. Both
+      // types are declared so the canonical type holds everywhere and the
+      // local-business refinement still applies on the page where it earns
+      // its place.
+      "@type": ["Organization", "LocalBusiness"],
       "@id": "https://www.testriq.com/#organization",
       "name": "Testriq QA Lab LLP",
       "alternateName": "Testriq",
       "url": "https://www.testriq.com/",
       "logo": "https://www.testriq.com/testriq-logo.png",
       "description": "Leading software testing company providing comprehensive QA services across multiple locations including web application testing, mobile app testing, API testing, and test automation services.",
+      // Semrush audit (05 Oct 2026) issue 45 "Structured data that contains
+      // markup errors" = 1 page. This is the only page on the site that emits
+      // a LocalBusiness node (verified by extracting every ld+json block from
+      // 138 live URLs: LocalBusiness appears once, here), and every field
+      // below contradicted organizationSchema in src/components/seo/
+      // StructuredData.tsx, which is the canonical entity record Google reads:
+      //
+      //   numberOfEmployees  "50-100"            -> string where schema.org
+      //                                            requires QuantitativeValue
+      //                                            or Number. This is the hard
+      //                                            validation error.
+      //   telephone          +91-9876543210      -> placeholder digits; the
+      //                                            real line is +91-915-2929-343 / +91-983-3096-129
+      //   email              info@               -> canonical is contact@
+      //   foundingDate       "2020"              -> canonical is "2010" (also
+      //                                            in aboutPageSchema and
+      //                                            pricingServiceSchema)
+      //   address            "Mumbai" / 400001   -> the office is in Mira
+      //                                            Bhayandar, 401107
+      //
+      // Same failure the organizationSchema comment records fixing ("the page
+      // shipped two contradicting locations") — it just never reached this
+      // page. A location claim the rest of the site contradicts lowers entity
+      // confidence, so these now mirror the canonical record exactly.
+      //
+      // geo removed rather than corrected: the old coordinates (19.0760,
+      // 72.8777) are Mumbai city centre, ~23km from the Mira Bhayandar office,
+      // and guessing replacement coordinates would be the same fabrication in
+      // a new costume. Re-add with surveyed values for the real office.
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Mumbai",
-        "addressLocality": "Mumbai",
+        "streetAddress": "Office Number 2 & 3, 2nd Floor, Ashley Towers, Kanakia Rd, Vagad Nagar",
+        "addressLocality": "Mira Bhayandar",
         "addressRegion": "Maharashtra",
-        "postalCode": "400001",
+        "postalCode": "401107",
         "addressCountry": "IN"
       },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "19.0760",
-        "longitude": "72.8777"
+      "telephone": "+91-915-2929-343",
+      "email": "contact@testriq.com",
+      "foundingDate": "2010",
+      // Range carried over from the previous value and still unverified — it
+      // is now at least type-valid. Correct the bounds if HR has real numbers.
+      "numberOfEmployees": {
+        "@type": "QuantitativeValue",
+        "minValue": 50,
+        "maxValue": 100
       },
-      "telephone": "+91-9876543210",
-      "email": "info@testriq.com",
-      "foundingDate": "2020",
-      "numberOfEmployees": "50-100",
       "priceRange": "$$",
       "serviceArea": [
         {
@@ -284,6 +322,24 @@ const LocationsWeServe: React.FC = () => {
     return url;
   };
 
+  // PART 4 / JOB A1. Every city page URL in locationData, flattened and
+  // de-duplicated, for the always-rendered index near the bottom of this page.
+  //
+  // The accordion above already links all of these, but only once a country
+  // AND its state are expanded — and both default to collapsed, so the links
+  // are never in the server-rendered HTML. A link-following crawl of the build
+  // confirmed the cost: 82 of 84 city pages had zero contextual inbound links,
+  // the only two exceptions being the standalone /...-in-london and
+  // /...-in-new-york routes, which are linked from elsewhere.
+  const allCityUrls = Array.from(
+    new Set(
+      Object.values(locationData)
+        .flatMap((states) => Object.values(states))
+        .flatMap((cities) => Object.values(cities))
+        .flat()
+    )
+  ).sort();
+
   const filterLocations = () => {
     if (!searchTerm.trim()) return locationData;
 
@@ -380,7 +436,7 @@ const LocationsWeServe: React.FC = () => {
             </h1>
 
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
-              Discover our comprehensive <Link href='blog/post/the-future-of-qa-trends-shaping-software-testing-in-2025'>QA testing services</Link> across major cities and regions in India and UAE. We provide world-class software testing solutions including <Link href='manual-testing'>manual testing</Link>, <Link href='automation-testing-services'>automation testing</Link>, <Link href='performance-testing-services'>performance testing</Link>, and <Link href='api-testing'>API testing</Link> tailored to local market needs and business requirements.
+              Discover our comprehensive <Link href='blog/post/the-future-of-qa-trends-shaping-software-testing-in-2025'>QA testing services</Link> across major cities and regions in India and UAE. We provide world-class software testing solutions including <Link href='/manual-testing-services'>manual testing</Link>, <Link href='automation-testing-services'>automation testing</Link>, <Link href='performance-testing-services'>performance testing</Link>, and <Link href='api-testing'>API testing</Link> tailored to local market needs and business requirements.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-600">
@@ -580,12 +636,41 @@ const LocationsWeServe: React.FC = () => {
               </p>
               <button
                 onClick={() => setSearchTerm("")}
-                className="bg-[theme(color.brand.blue)] text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
+                className="bg-[theme(color.brand.blue)] text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity cursor-pointer"
               >
                 Show All Testing Service Locations
               </button>
             </div>
           )}
+
+          {/* All locations — PART 4 / JOB A1.
+              Always rendered, unlike the accordion above, so a crawler can
+              reach every city page from here. Anchor text is each page's own
+              target phrase ("Software testing company in Pune") rather than
+              the city name alone or "click here", per the brief. */}
+          <section aria-labelledby="all-locations-heading" className="mt-12">
+            <h2
+              id="all-locations-heading"
+              className="text-2xl font-bold text-gray-900 mb-2"
+            >
+              All locations we serve
+            </h2>
+            <p className="text-sm text-gray-600 mb-6">
+              Every city where Testriq delivers software testing and QA services.
+            </p>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2">
+              {allCityUrls.map((url) => (
+                <li key={url}>
+                  <Link
+                    href={url}
+                    className="text-sm text-[theme(color.brand.blue)] hover:underline"
+                  >
+                    Software testing company in {getLocationName(url)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
 
           {/* Call to Action */}
           <div className="mt-16 bg-gradient-to-br from-[theme(color.brand.blue)] to-blue-700 rounded-2xl p-8 text-white text-center">
@@ -653,7 +738,7 @@ const LocationsWeServe: React.FC = () => {
                 <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-3">
                   <FaGlobe className="w-6 h-6 text-[theme(color.brand.blue)]" />
                 </div>
-                <h3 className="font-semibold text-gray-900 mb-2"><Link href='manual-testing'>Manual Testing</Link></h3>
+                <h3 className="font-semibold text-gray-900 mb-2"><Link href='/manual-testing-services'>Manual Testing</Link></h3>
                 <p className="text-sm text-gray-600">Comprehensive manual testing services including <Link href='blog/post/functional-testing-in-manual-testing-use-cases-techniques-best-practices'>functional</Link>, <Link href='blog/post/usability-testing-in-manual-testing-use-cases-techniques'>usability</Link>, and <Link href='exploratory-testing'>exploratory testing</Link></p>
               </div>
               <div className="text-center p-4">

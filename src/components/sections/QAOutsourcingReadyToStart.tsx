@@ -1,6 +1,8 @@
 import Link from "next/link";
 import React from "react";
 import { FaArrowRight, FaPhone } from "react-icons/fa";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 
 const QAOutsourcingReadyToStart: React.FC = () => {
     return (
@@ -17,7 +19,7 @@ const QAOutsourcingReadyToStart: React.FC = () => {
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                         <Link
-                            href="https://calendar.app.google/uUHn8prcXbdqcvVb6"
+                            href={BOOKING_URL}
                             target="_blank"
                             rel="noopener noreferrer"
                         >
@@ -28,17 +30,17 @@ const QAOutsourcingReadyToStart: React.FC = () => {
                         </Link>
 
                         <Link href="/contact-us">
-                            <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition-colors duration-300 flex items-center justify-center">
+                            <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition-colors duration-300 flex items-center justify-center cursor-pointer">
                                 Contact Us
                             </button>
                         </Link>
 
-                        <Link href="tel:+919152929343">
-                            <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition-colors duration-300 flex items-center justify-center">
+                        <span>
+                            <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition-colors duration-300 flex items-center justify-center cursor-pointer">
                                 <FaPhone className="mr-2" />
-                                (+91) 915-2929-343
+                                <PhoneLinks />
                             </button>
-                        </Link>
+                        </span>
                     </div>
                 </div>
             </div>

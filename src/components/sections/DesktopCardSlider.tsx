@@ -167,7 +167,7 @@ export default function CardSlider() {
       colorlight: "yellow-50",
       progress: "100%",
       keyTitle: "Key Activities",
-      action: "/manual-testing",
+      action: "/manual-testing-services",
       keys: [
         { key: "UAT Coordination" },
         { key: "Beta Feedback Loop" },
@@ -398,7 +398,7 @@ export default function CardSlider() {
                   className={`mt-4 w-full bg-${card.colordark
                     } text-white py-2 rounded-lg hover:bg-${cards[
                       activeCard
-                    ].colordark.replace("500", "600")}`}
+                    ].colordark.replace("500", "600")} cursor-pointer`}
                 >
                   Learn More About {card.title}
                 </button>

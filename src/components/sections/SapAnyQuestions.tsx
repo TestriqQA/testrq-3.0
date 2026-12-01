@@ -1,6 +1,8 @@
 // F-21.1 — Converted to Server Component. Audited for zero interactive APIs.
 import Link from "next/link";
 import React from "react";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 
 const SapAnyQuestions: React.FC = () => {
     return (
@@ -14,7 +16,7 @@ const SapAnyQuestions: React.FC = () => {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Link
-                        href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={"_blank"}
+                        href={BOOKING_URL} target={"_blank"}
                         title="Book a Free 30-Minute Expert Consultation"
                         className="inline-flex items-center justify-center px-8 py-3 min-h-[44px] min-w-[44px] border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-brand-blue transition-colors duration-300"
                     >
@@ -23,7 +25,7 @@ const SapAnyQuestions: React.FC = () => {
                 </div>
                 <div className="mt-8 text-blue-100">
                     <p className="text-sm">
-                        📞 Call us: (+91) 915-2929-343 | ✉️ Email: contact@testriq.com
+                        📞 Call us: <PhoneLinks /> | ✉️ Email: contact@testriq.com
                     </p>
                 </div>
             </div>

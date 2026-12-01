@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import React, { useState } from "react";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 import {
   FaQuestionCircle,
   FaChevronDown,
@@ -21,10 +23,10 @@ const ContactFAQSection: React.FC = () => {
       answer: (
       <>
         For urgent QA issues, we recommend calling our direct support line at
-        (+91) 915-2929-343 during business hours (9 AM – 6 PM IST). For critical
+        <PhoneLinks /> during business hours (9 AM – 6 PM IST). For critical
         production issues, our 24/7 emergency QA support is available. You can
         also use our live chat for immediate QA assistance with{" "}
-        <Link href="/software-testing-guide">
+        <Link href="/blog">
           Software Testing
         </Link>
         , bug resolution, or deployment-related incidents.
@@ -38,12 +40,12 @@ const ContactFAQSection: React.FC = () => {
     {
       question: "Do you offer free consultations?",
       answer:
-        "Yes! We offer free 15-minute consultations to discuss your QA needs and provide initial recommendations. For more detailed discussions, we also offer 45-minute deep dive sessions and 90-minute team workshops. You can schedule any of these through our Calendly integration.",
+        "Yes! We offer free 15-minute consultations to discuss your QA needs and provide initial recommendations. For more detailed discussions, we also offer 45-minute deep dive sessions and 90-minute team workshops. You can schedule any of these through our online booking page.",
     },
     {
       question: "Can I schedule a meeting outside of regular business hours?",
       answer:
-        "Absolutely! While our standard hours are Monday-Friday, 9 AM - 6 PM IST, we understand that different time zones and schedules require flexibility. When booking through Calendly, you can request alternative times, and we'll do our best to accommodate your schedule.",
+        "Absolutely! While our standard hours are Monday-Friday, 9 AM - 6 PM IST, we understand that different time zones and schedules require flexibility. When booking a call, you can request alternative times, and we'll do our best to accommodate your schedule.",
     },
     {
       question: "What information should I include when contacting you?",
@@ -110,7 +112,7 @@ const ContactFAQSection: React.FC = () => {
             >
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors duration-300"
+                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors duration-300 cursor-pointer"
               >
                 <div className="flex items-start gap-4 flex-1">
                   <div className="w-6 h-6 bg-[theme(color.brand.blue)] bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
@@ -129,15 +131,13 @@ const ContactFAQSection: React.FC = () => {
                 </div>
               </button>
 
-              {openFAQ === index && (
-                <div className="px-8 pb-6">
+              <div className="px-8 pb-6" hidden={openFAQ !== index}>
                   <div className="pl-10">
                     <p className="text-gray-600 leading-relaxed">
                       {faq.answer}
                     </p>
                   </div>
                 </div>
-              )}
             </div>
           ))}
         </div>
@@ -159,7 +159,7 @@ const ContactFAQSection: React.FC = () => {
             >
               Contact Support
             </button>
-           <Link href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"}
+           <Link href={BOOKING_URL}
            target={ "_blank" }
            
            >

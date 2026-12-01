@@ -2,6 +2,11 @@ import React from "react";
 import Link from "next/link";
 import { FaArrowRight, FaCheckCircle, FaCertificate, FaHome, FaChevronRight } from "react-icons/fa";
 import StructuredData, { createCanonicalBreadcrumb } from "@/components/seo/StructuredData";
+import ServiceTeamSection from "@/components/sections/ServiceTeamSection";
+import ServiceEngagementModels from "@/components/sections/ServiceEngagementModels";
+import ServiceCrossLinks from "@/components/sections/ServiceCrossLinks";
+import ServiceLastUpdated from "@/components/sections/ServiceLastUpdated";
+import { SERVICE_AREA_SERVED } from "@/lib/seo/target-markets";
 
 export interface ToolLandingPageProps {
   /** Display name of the tool, e.g. "Selenium" */
@@ -51,7 +56,7 @@ function ServiceStructuredData(props: ToolLandingPageProps) {
       url: SITE_URL,
     },
     serviceType: props.serviceTypeForSchema,
-    areaServed: "Worldwide",
+    areaServed: SERVICE_AREA_SERVED,
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: `${props.toolName} Testing Services`,
@@ -63,13 +68,6 @@ function ServiceStructuredData(props: ToolLandingPageProps) {
           description: s.description,
         },
       })),
-    },
-    offers: {
-      "@type": "Offer",
-      availability: "https://schema.org/OnlineOnly",
-      priceCurrency: "USD",
-      priceValidUntil: "2026-12-31",
-      priceSpecification: { "@type": "PriceSpecification", price: "0" },
     },
   };
   return <StructuredData data={schema} />;
@@ -235,6 +233,14 @@ const ToolLandingPage: React.FC<ToolLandingPageProps> = (props) => {
             </div>
           </div>
         </section>
+
+        {/* Blocks 6 and 8 of the service page template. These six tool
+            pages render nothing but <ToolLandingPage />, so they pick the
+            blocks up here rather than from their own page.tsx. */}
+        <ServiceTeamSection />
+        <ServiceLastUpdated slug={props.slug} />
+        <ServiceEngagementModels />
+        <ServiceCrossLinks serviceSlug={props.slug} />
 
         {/* FAQ */}
         <section className="bg-white py-16">

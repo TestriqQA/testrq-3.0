@@ -1,5 +1,7 @@
 import Link from "next/link";
 import React from "react";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 import {
   FaArrowRight,
   FaPhone,
@@ -15,7 +17,7 @@ const ToolsReadyToElevateSection = () => {
       description:
         "Book a free 30-minute consultation to discuss your testing needs",
       text: "Book Now",
-      action: "https://calendar.app.google/uUHn8prcXbdqcvVb6",
+      action: BOOKING_URL,
       detail: "",
       highlight: true,
     },
@@ -24,8 +26,8 @@ const ToolsReadyToElevateSection = () => {
       title: "Speak with Expert",
       description: "Talk directly with our testing specialists",
       text: "Call Now",
-      action: "tel:(+91) 915-2929-343",
-      detail: "(+91) 915-2929-343",
+      action: "tel:+919152929343",
+      detail: <PhoneLinks />,
       highlight: false,
     },
     {

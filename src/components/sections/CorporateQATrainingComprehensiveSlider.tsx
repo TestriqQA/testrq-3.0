@@ -19,7 +19,7 @@ const CorporateQATrainingComprehensiveSlider: React.FC = () => {
   const trainingModules = [
     {
       id: 0,
-      // Plain string title: it renders inside the tab <button>, and a <Link> nested
+      // Plain string title: it renders inside the tab <button className="cursor-pointer">, and a <Link> nested
       // in a button is invalid HTML that also left the button unnamed on mobile
       // (button-name / agent-accessibility-tree failures). The internal link to
       // /manual-testing-services is preserved via titleHref, rendered around the
@@ -51,7 +51,7 @@ const CorporateQATrainingComprehensiveSlider: React.FC = () => {
         (<><Link href="Selenium WebDriver">Selenium WebDriver</Link></>),
         (<><Link href="/automation-testing-services" className="text-gray-700 hover:text-brand-blue hover:underline decoration-brand-blue">Test Framework Development</Link></>),
         (<><Link href="/blog/post/ci-cd-integration-with-automated-tests">CI/CD Integration</Link></>),
-        (<><Link href="/blog/post/api-test-automation-strategy-faster-releases-reliable-integrations">API Test Automation</Link></>),
+        (<><Link href="/blog/post/api-test-automation-strategy-faster-ci-cd">API Test Automation</Link></>),
         "Data-Driven Testing",
         "Page Object Model",
       ],
@@ -149,7 +149,7 @@ const CorporateQATrainingComprehensiveSlider: React.FC = () => {
                 className={`flex items-center space-x-3 px-6 py-3 rounded-lg font-medium transition-all duration-300 ${activeTab === index
                   ? "bg-brand-blue text-white shadow-lg"
                   : "bg-gray-100 text-gray-700 hover:bg-gray-200"
-                  }`}
+                  } cursor-pointer`}
               >
                 {module.icon}
                 <span className="hidden sm:inline">{module.title}</span>

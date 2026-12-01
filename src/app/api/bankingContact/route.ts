@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server';
 import * as nodemailer from 'nodemailer';
 import { google } from 'googleapis';
 import { verifyRecaptcha, isValidRecaptchaScore } from '@/lib/recaptcha/verifyRecaptcha';
+import { toEmailSafeText } from '@/lib/email-safe-text';
+import { readLeadAttribution, leadAttributionEmailHtml } from '@/lib/lead-attribution';
 
 // Types for form data
 interface BankingContactFormData {
@@ -13,6 +15,12 @@ interface BankingContactFormData {
   message: string;
   source?: string;
   recaptchaToken?: string;
+  // DEV-02 — attached to every submission by useRecaptchaForm. Read via
+  // readLeadAttribution() rather than used directly, so the values are
+  // type-checked and length-capped before reaching an email or a sheet.
+  landingPage?: string;
+  landingReferrer?: string;
+  submittedFrom?: string;
 }
 
 export async function POST(request: NextRequest) {
@@ -268,19 +276,21 @@ async function sendProfessionalNotification(data: BankingContactFormData) {
           
           <div style="background-color: #f8fafc; padding: 20px; border-radius: 8px; margin: 20px 0;">
             <h3 style="color: #1e40af; margin-top: 0;">Contact Details:</h3>
-            <p><strong>Full Name:</strong> ${data.fullName}</p>
-            <p><strong>Business Email:</strong> ${data.businessEmail}</p>
-            <p><strong>Business Phone:</strong> ${data.businessPhone}</p>
-            <p><strong>Company/Institution:</strong> ${data.companyInstitution}</p>
-            <p><strong>Testing Requirements:</strong> ${data.testingRequirements}</p>
-            <p><strong>Source:</strong> ${data.source || 'Banking Testing Services Page'}</p>
+            <p><strong>Full Name:</strong> ${toEmailSafeText(data.fullName)}</p>
+            <p><strong>Business Email:</strong> ${toEmailSafeText(data.businessEmail)}</p>
+            <p><strong>Business Phone:</strong> ${toEmailSafeText(data.businessPhone)}</p>
+            <p><strong>Company/Institution:</strong> ${toEmailSafeText(data.companyInstitution)}</p>
+            <p><strong>Testing Requirements:</strong> ${toEmailSafeText(data.testingRequirements)}</p>
+            <p><strong>Source:</strong> ${toEmailSafeText(data.source || 'Banking Testing Services Page')}</p>
           </div>
           
           <div style="background-color: #fef3c7; padding: 20px; border-radius: 8px; margin: 20px 0;">
             <h3 style="color: #92400e; margin-top: 0;">Message:</h3>
-            <p style="white-space: pre-wrap;">${data.message}</p>
+            <p style="white-space: pre-wrap;">${toEmailSafeText(data.message)}</p>
           </div>
           
+          ${leadAttributionEmailHtml(readLeadAttribution(data))}
+
           <div style="background-color: #e0f2fe; padding: 15px; border-radius: 8px; margin: 20px 0;">
             <p style="margin: 0; color: #0369a1;">
               <strong>Submitted at:</strong> ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}
@@ -355,7 +365,7 @@ async function sendClientConfirmation(data: BankingContactFormData) {
           </div>
           
           <div style="padding: 30px; background-color: #ffffff; border: 1px solid #e5e7eb; border-top: none;">
-            <h2 style="color: #2563eb; margin-top: 0;">Dear ${data.fullName},</h2>
+            <h2 style="color: #2563eb; margin-top: 0;">Dear ${toEmailSafeText(data.fullName)},</h2>
             
             <p style="line-height: 1.6; margin-bottom: 20px;">
               Thank you for reaching out to Testriq QA Lab regarding our banking testing services. We have received your inquiry and appreciate your interest in securing your banking platform.
@@ -364,17 +374,17 @@ async function sendClientConfirmation(data: BankingContactFormData) {
             <div style="background-color: #f0f9ff; padding: 20px; border-radius: 8px; border-left: 4px solid #2563eb; margin: 25px 0;">
               <h3 style="color: #1e40af; margin-top: 0; margin-bottom: 15px;">Your Submission Summary:</h3>
               <div style="display: grid; gap: 8px;">
-                <p style="margin: 0;"><strong>Full Name:</strong> ${data.fullName}</p>
-                <p style="margin: 0;"><strong>Business Email:</strong> ${data.businessEmail}</p>
-                <p style="margin: 0;"><strong>Business Phone:</strong> ${data.businessPhone}</p>
-                <p style="margin: 0;"><strong>Company/Institution:</strong> ${data.companyInstitution}</p>
-                <p style="margin: 0;"><strong>Testing Requirements:</strong> ${data.testingRequirements}</p>
+                <p style="margin: 0;"><strong>Full Name:</strong> ${toEmailSafeText(data.fullName)}</p>
+                <p style="margin: 0;"><strong>Business Email:</strong> ${toEmailSafeText(data.businessEmail)}</p>
+                <p style="margin: 0;"><strong>Business Phone:</strong> ${toEmailSafeText(data.businessPhone)}</p>
+                <p style="margin: 0;"><strong>Company/Institution:</strong> ${toEmailSafeText(data.companyInstitution)}</p>
+                <p style="margin: 0;"><strong>Testing Requirements:</strong> ${toEmailSafeText(data.testingRequirements)}</p>
               </div>
             </div>
             
             <div style="background-color: #fef3c7; padding: 20px; border-radius: 8px; margin: 25px 0;">
               <h4 style="color: #92400e; margin-top: 0;">Your Message:</h4>
-              <p style="margin: 0; white-space: pre-wrap;">"${data.message}"</p>
+              <p style="margin: 0; white-space: pre-wrap;">"${toEmailSafeText(data.message)}"</p>
             </div>
             
             <div style="background-color: #dcfce7; padding: 20px; border-radius: 8px; margin: 25px 0;">
@@ -390,7 +400,7 @@ async function sendClientConfirmation(data: BankingContactFormData) {
                 <li>Visit our website: <a href="https://www.testriq.com" style="color: #2563eb;">https://www.testriq.com</a></li>
                 <li>Learn more about our banking testing services: <a href="https://www.testriq.com/banking-testing-services" style="color: #2563eb;">Banking Testing</a></li>
                 <li>Follow us on LinkedIn: <a href="https://www.linkedin.com/company/testriq-qa-lab" style="color: #2563eb;">Testriq QA Lab</a></li>
-                <li>Call us directly: <a href="tel:+919152929343" style="color: #2563eb;">(+91) 915-2929-343</a></li>
+                <li>Call us directly: <a href="tel:+919152929343" style="color: #2563eb;">(+91) 915-2929-343</a> / <a href="tel:+919833096129" style="color: #2563eb;">(+91) 983-3096-129</a></li>
               </ul>
             </div>
             
@@ -408,7 +418,7 @@ async function sendClientConfirmation(data: BankingContactFormData) {
             <div style="text-align: center; color: #6b7280; font-size: 14px; line-height: 1.5;">
               <img src="https://www.testriq.com/images/testriq-logo.jpg" alt="Testriq QA Lab" style="height: 35px; margin-bottom: 15px;" />
               <p style="margin: 0 0 5px 0;">Testriq QA Lab LLP - Professional Software Testing Services</p>
-              <p style="margin: 0 0 10px 0;">📧 contact@testriq.com | 📞 (+91) 915-2929-343</p>
+              <p style="margin: 0 0 10px 0;">📧 contact@testriq.com | 📞 <a href="tel:+919152929343" style="color: inherit; text-decoration: none;">(+91) 915-2929-343</a> / <a href="tel:+919833096129" style="color: inherit; text-decoration: none;">(+91) 983-3096-129</a></p>
               <p style="margin: 0; font-size: 12px; color: #9ca3af;">
                 This is an automated confirmation email. Please do not reply to this email.
               </p>

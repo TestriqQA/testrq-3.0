@@ -21,9 +21,9 @@ const HomeIndustryExpert = () => {
                 title: 'Industry Expertise',
                 info: (
                     <>
-                        Testriq delivers specialized QA services for regulated and growth-focused industries-ensuring compliance, usability, and <Link href="performance-testing-services" className="text-[theme(color.brand.blue)] underline">performance</Link> across <Link href="e-commerce-testing-services" className="text-[theme(color.brand.blue)] underline">e-commerce</Link>,
-                        <Link href="banking-finance-industry-testing-services" className="text-[theme(color.brand.blue)] underline"> fintech</Link>, <Link href="healthcare-testing-services" className="text-[theme(color.brand.blue)] underline">healthcare</Link>, <Link href="software-testing-guide" className="text-[theme(color.brand.blue)] underline">SaaS</Link>,
-                        <Link href="e-learning-testing-services" className="text-[theme(color.brand.blue)] underline"> EdTech</Link>, <Link href="iot-device-testing-services" className="text-[theme(color.brand.blue)] underline">IoT</Link>, <Link href="mobile-application-testing" className="text-[theme(color.brand.blue)] underline">mobile apps</Link>, and <Link href="gaming-app-testing-services" className="text-[theme(color.brand.blue)] underline">gaming platforms</Link>.
+                        Testriq delivers specialized QA services for regulated and growth-focused industries-ensuring compliance, usability, and <Link href="/performance-testing-services" className="text-[theme(color.brand.blue)] underline">performance</Link> across <Link href="/e-commerce-testing-services" className="text-[theme(color.brand.blue)] underline">e-commerce</Link>,
+                        <Link href="/banking-finance-industry-testing-services" className="text-[theme(color.brand.blue)] underline"> fintech</Link>, <Link href="/healthcare-testing-services" className="text-[theme(color.brand.blue)] underline">healthcare</Link>, <Link href="/saas-testing-services" className="text-[theme(color.brand.blue)] underline">SaaS</Link>,
+                        <Link href="/e-learning-testing-services" className="text-[theme(color.brand.blue)] underline"> EdTech</Link>, <Link href="/iot-device-testing-services" className="text-[theme(color.brand.blue)] underline">IoT</Link>, <Link href="/mobile-application-testing" className="text-[theme(color.brand.blue)] underline">mobile apps</Link>, and <Link href="/gaming-app-testing-services" className="text-[theme(color.brand.blue)] underline">gaming platforms</Link>.
                     </>
                 )
             }
@@ -47,7 +47,7 @@ const HomeIndustryExpert = () => {
         { icon: '📚', title: 'EdTech', detail: 'Learning platforms, accessibility, scalability, LMS testing, online assessments, and student data privacy', action: "/e-learning-testing-services" },
         { icon: '🎮', title: 'Gaming', detail: 'Performance, multiplayer, cross-platform, load handling,  mobile game compatibility,  FairPlay Testing', action: "/gaming-app-testing-services" },
         { icon: '🌐', title: 'IoT', detail: 'Device connectivity, data integrity, security, firmware testing, real-time monitoring', action: "/iot-device-testing-services" },
-        { icon: '☁️', title: 'SaaS', detail: 'Multi-tenancy, scalability, integration, CI/CD validation, role-based access, cloud performance', action: "/software-testing-guide" },
+        { icon: '☁️', title: 'SaaS', detail: 'Multi-tenancy, scalability, integration, CI/CD validation, role-based access, cloud performance', action: "/saas-testing-services" },
         { icon: '📱', title: 'Mobile Apps', detail: 'Cross-platform, performance, usability,  network testing, and real device testing', action: "/mobile-application-testing" }
     ]
     return (

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import React, { useState } from "react";
 import FAQSchema from "@/components/seo/FAQSchema";
+import { BOOKING_URL } from "@/lib/booking";
 import {
   FaQuestionCircle,
   FaChevronDown,
@@ -169,7 +170,7 @@ const TelecomFAQSection: React.FC = () => {
                       className="border border-gray-200 rounded-2xl overflow-hidden hover:border-[theme(color.brand.blue)] transition-colors duration-300"
                     >
                       <button
-                        className="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition-colors duration-300"
+                        className="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition-colors duration-300 cursor-pointer"
                         onClick={() => toggleFAQ(categoryIndex, questionIndex)}
                       >
                         <span className="font-semibold text-gray-900 pr-4">
@@ -182,13 +183,11 @@ const TelecomFAQSection: React.FC = () => {
                         )}
                       </button>
 
-                      {isOpen && (
-                        <div className="px-6 pb-4 border-t border-gray-100 bg-gray-50">
+                      <div className="px-6 pb-4 border-t border-gray-100 bg-gray-50" hidden={!isOpen}>
                           <p className="text-gray-600 leading-relaxed pt-4">
                             {faq.answer}
                           </p>
                         </div>
-                      )}
                     </div>
                   );
                 })}
@@ -209,7 +208,7 @@ const TelecomFAQSection: React.FC = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={ "_blank" }>
+            <Link href={BOOKING_URL} target={ "_blank" }>
               <button className="cursor-pointer bg-gradient-to-r from-[theme(color.brand.blue)] to-sky-600 text-white px-8 py-4 rounded-2xl font-semibold text-lg hover:shadow-xl hover:scale-98 transition-all duration-300">
                 Schedule Expert Consultation
               </button>

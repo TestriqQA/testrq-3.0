@@ -3,6 +3,7 @@
 import Link from "next/link";
 import React, { useState } from "react";
 import FAQSchema from "@/components/seo/FAQSchema";
+import { BOOKING_URL } from "@/lib/booking";
 import {
   FaQuestionCircle,
   FaChevronDown,
@@ -215,7 +216,7 @@ const HealthcareFAQSection: React.FC = () => {
                       >
                         <button
                           onClick={() => toggleFAQ(categoryIndex, faqIndex)}
-                          className="w-full p-6 text-left hover:bg-gray-50 transition-colors flex items-center justify-between"
+                          className="w-full p-6 text-left hover:bg-gray-50 transition-colors flex items-center justify-between cursor-pointer"
                         >
                           <h4 className="text-lg font-semibold text-gray-900 pr-4">
                             {faq.question}
@@ -229,15 +230,13 @@ const HealthcareFAQSection: React.FC = () => {
                           </div>
                         </button>
 
-                        {isOpen && (
-                          <div className="px-6 pb-6">
+                        <div className="px-6 pb-6" hidden={!isOpen}>
                             <div className="pt-4 border-t border-gray-100">
                               <p className="text-gray-600 leading-relaxed">
                                 {faq.answer}
                               </p>
                             </div>
                           </div>
-                        )}
                       </div>
                     );
                   })}
@@ -260,7 +259,7 @@ const HealthcareFAQSection: React.FC = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center text-[theme(color.brand.blue)]">
               <Link
-                href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={ "_blank" }
+                href={BOOKING_URL} target={ "_blank" }
                 title="Schedule Expert Consultation – Testriq QA Lab"
                 className="inline-flex items-center justify-center px-8 py-4 min-h-[44px] min-w-[44px]
              bg-white text-brand-blue font-semibold text-lg rounded-2xl

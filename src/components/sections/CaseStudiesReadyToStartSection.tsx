@@ -1,5 +1,7 @@
 import Link from "next/link";
 import React from "react";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 import {
   FaArrowRight,
   FaCalendarAlt,
@@ -37,15 +39,15 @@ const CaseStudiesReadyToStartSection = () => {
       icon: FaCalendarAlt,
       title: "Schedule a Call",
       description: "Book a free consultation at your convenience",
-      action: "https://calendar.app.google/uUHn8prcXbdqcvVb6",
+      action: BOOKING_URL,
       text: "Schedule Now",
       primary: true,
     },
     {
       icon: FaPhone,
       title: "Call Us Directly",
-      description: "(+91) 915-2929-343",
-      action: "tel:(+91) 915-2929-343",
+      description: <PhoneLinks />,
+      action: "tel:+919152929343",
       text: "Call Now",
       primary: false,
     },

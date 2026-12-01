@@ -5,6 +5,12 @@ import StructuredData, {
   createCanonicalBreadcrumb,
   createFaqPageSchema,
 } from "@/components/seo/StructuredData";
+import ServiceTeamSection from "@/components/sections/ServiceTeamSection";
+import ServiceEngagementModels from "@/components/sections/ServiceEngagementModels";
+import ServiceLastUpdated from "@/components/sections/ServiceLastUpdated";
+import ServiceDirectAnswer from "@/components/sections/ServiceDirectAnswer";
+import ServiceCta from "@/components/sections/ServiceCta";
+import { SERVICE_AREA_SERVED } from "@/lib/seo/target-markets";
 
 export const revalidate = 3600;
 
@@ -180,7 +186,7 @@ const corporateQATrainingServiceSchema = {
     url: "https://www.testriq.com",
   },
   serviceType: "Corporate Training",
-  areaServed: "Worldwide",
+  areaServed: SERVICE_AREA_SERVED,
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Corporate QA Training Programs",
@@ -253,13 +259,18 @@ export default function CorporateQATrainingPage() {
       <StructuredData data={createFaqPageSchema(faqsForSchema)} />
       <MainLayout>
         <CorporateQATrainingHeroSection />
+        <ServiceDirectAnswer slug="corporate-qa-training" />
         <CorporateQATrainingChallenges />
         <CorporateQATrainingComprehensiveSlider />
         <CorporateQATrainingProvenProcess />
         <CorporateQATrainingWhyChooseTestriq />
         <CorporateQATrainingModules />
+        <ServiceTeamSection />
+        <ServiceLastUpdated slug="corporate-qa-training" />
+        <ServiceEngagementModels />
         <CorporateQATrainingFAQs />
         <CorporateQATrainingReadyToTransform />
+        <ServiceCta slug="corporate-qa-training" />
       </MainLayout>
     </div>
   );

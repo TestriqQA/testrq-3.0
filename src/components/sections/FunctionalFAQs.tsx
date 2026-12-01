@@ -56,7 +56,7 @@ const FunctionalFAQs: React.FC = () => {
                             <button
                                 onClick={() => setActiveIndex(activeIndex === idx ? null : idx)}
                                 aria-label="faq_question"
-                                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-300"
+                                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-300 cursor-pointer"
                             >
                                 <h3 className="text-lg font-semibold text-gray-900 pr-4">
                                     {faq.question}
@@ -66,11 +66,9 @@ const FunctionalFAQs: React.FC = () => {
                                 </div>
                             </button>
 
-                            {activeIndex === idx && (
-                                <div className="px-8 pb-6">
+                            <div className="px-8 pb-6" hidden={activeIndex !== idx}>
                                     <p className="text-gray-600 leading-relaxed">{faq.answer}</p>
                                 </div>
-                            )}
                         </div>
                     ))}
                 </div>

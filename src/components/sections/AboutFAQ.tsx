@@ -102,7 +102,7 @@ const AboutFAQ: React.FC = () => {
                         >
                             <button
                                 onClick={() => toggleFAQ(index)}
-                                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-all duration-200 ease-in-out"
+                                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-all duration-200 ease-in-out cursor-pointer"
                                 aria-label="about_us_faq_button"
                             >
                                 <h3 className="text-lg font-semibold text-gray-900 pr-4">
@@ -117,8 +117,7 @@ const AboutFAQ: React.FC = () => {
                                 </div>
                             </button>
 
-                            {openFAQ === index && (
-                                <div className="px-8 pb-6">
+                            <div className="px-8 pb-6" hidden={openFAQ !== index}>
                                     <div className="border-t border-gray-100 pt-6">
                                         <ul className="list-disc pl-5 [&::marker]:text-blue-600">
 
@@ -137,7 +136,6 @@ const AboutFAQ: React.FC = () => {
                                         </ul>
                                     </div>
                                 </div>
-                            )}
                         </div>
                     ))}
                 </div>

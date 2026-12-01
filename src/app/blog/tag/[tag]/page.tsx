@@ -1,10 +1,12 @@
 import dynamic from "next/dynamic";
 import MainLayout from "@/components/layout/MainLayout";
+import BlogCategoryNav from "@/components/sections/BlogCategoryNav";
 import BlogStructuredData from "@/components/seo/BlogStructuredData";
 import { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { sanityGetPostsByTag, sanityGetTags } from "@/lib/sanity-data-adapter";
 import { normalizeBlogSlug } from "@/lib/blog-slug";
+import { isArchiveIndexable } from "@/lib/seo/archive-indexing";
 
 export const revalidate = 60; // Revalidate every minute
 export const dynamicParams = true; // Allow on-demand rendering for new tags
@@ -104,18 +106,28 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // variant — pagination is a UX affordance, not a separate indexable resource.
   const canonicalUrl = `https://www.testriq.com/blog/tag/${normalizedTag}`;
 
+  // A tag listing one post is a thinner duplicate of that post, and a tag
+  // listing none has nothing on it. Neither should compete in the index;
+  // both still pass link equity on to the posts via follow.
+  // Threshold shared with sitemap.ts so a noindexed archive is never listed
+  // there (SEO report D-2). See src/lib/seo/archive-indexing.ts.
+  const isIndexable = isArchiveIndexable(tagData.posts.length);
+
   return {
-    title: `${tagName}|Testriq Blog`,
+    // Was `${tagName}|Testriq Blog` — brand doubled by the root template on
+    // every tag page, and no space around the pipe. The sibling not-found
+    // branch above already used absolute; this branch had been missed.
+    title: { absolute: `${tagName} | Testriq Blog` },
     description: tagDescription,
     keywords: `${tagName.toLowerCase()}, ${tagName.toLowerCase()} testing, ${tagName.toLowerCase()} qa, software testing, ${tagName.toLowerCase()} best practices, ${tagName.toLowerCase()} tutorials, testing guides, qa insights, ISTQB certified experts`,
     authors: [{ name: "Testriq QA Lab" }],
     creator: "Testriq QA Lab",
     publisher: "Testriq QA Lab",
     robots: {
-      index: true,
+      index: isIndexable,
       follow: true,
       googleBot: {
-        index: true,
+        index: isIndexable,
         follow: true,
         "max-video-preview": -1,
         "max-image-preview": "large",
@@ -185,9 +197,23 @@ export default async function TagPage({ params }: Props) {
   const tagName = tagData.tag.name;
   const tagDescription = tagData.tag.description || `Explore all articles tagged with ${tagName}. Find comprehensive guides, tutorials, and best practices related to ${tagName} from Testriq's ISTQB certified experts.`;
 
+  // Sidebar data is fetched here rather than inside TagSidebar. That is a
+  // "use client" component, and importing the adapter from it pulled the
+  // adapter's 20 MB content-snapshot import into the browser bundle. Fetching
+  // server-side also puts the tag links into the server-rendered HTML, where a
+  // crawler can see them. Same try/catch posture as above, and sanityGetTags is
+  // already memoised behind unstable_cache so this adds no Sanity cost.
+  let allTags: Awaited<ReturnType<typeof sanityGetTags>> = [];
+  try {
+    allTags = await sanityGetTags();
+  } catch (err) {
+    console.error("Sanity error fetching tag sidebar data:", err);
+  }
+
   return (
     <div className="min-h-screen bg-gray-50">
       <MainLayout>
+        <BlogCategoryNav />
         <BlogStructuredData
           type="tag"
           title={`${tagName} Articles | Expert Testing Insights & Best Practices | Testriq`}
@@ -204,7 +230,7 @@ export default async function TagPage({ params }: Props) {
               <TagPostsGrid tag={tagData.tag} posts={adaptedPosts} />
             </div>
             <div className="lg:col-span-1">
-              <TagSidebar tag={tagData.tag} />
+              <TagSidebar tag={tagData.tag} tags={allTags} />
             </div>
           </div>
         </div>

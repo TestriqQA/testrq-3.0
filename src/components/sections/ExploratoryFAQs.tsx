@@ -3,6 +3,8 @@
 import Link from "next/link";
 import React, { useState } from "react";
 import { FaChevronDown, FaChevronUp } from "react-icons/fa";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 
 const ExploratoryFAQs: React.FC = () => {
   const [openFAQ, setOpenFAQ] = useState<number | null>(0);
@@ -93,7 +95,7 @@ const ExploratoryFAQs: React.FC = () => {
             >
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors duration-200"
+                className="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors duration-200 cursor-pointer"
               >
                 <h3 className="text-lg font-semibold text-gray-900 pr-4">
                   {faq.question}
@@ -103,15 +105,13 @@ const ExploratoryFAQs: React.FC = () => {
                 </div>
               </button>
 
-              {openFAQ === index && (
-                <div className="px-6 pb-4">
+              <div className="px-6 pb-4" hidden={openFAQ !== index}>
                   <div className="border-t border-gray-100 pt-4">
                     <p className="text-gray-600 leading-relaxed">
                       {faq.answer}
                     </p>
                   </div>
                 </div>
-              )}
             </div>
           ))}
         </div>
@@ -126,14 +126,14 @@ const ExploratoryFAQs: React.FC = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={"_blank"}
+              href={BOOKING_URL} target={"_blank"}
               className="bg-white cursor-pointer text-brand-blue font-semibold py-3 px-6 rounded-md hover:bg-gray-100 transition-colors duration-200"
             >
               Schedule Consultation
             </Link>
           </div>
           <div className="mt-6 text-green-100 text-sm">
-            📞 Call us: (+91) 915-2929-343 | ✉️ Email: contact@testriq.com
+            📞 Call us: <PhoneLinks /> | ✉️ Email: contact@testriq.com
           </div>
         </div>
 

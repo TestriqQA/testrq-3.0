@@ -1,4 +1,5 @@
 import { defineType, defineField } from 'sanity'
+import { requiredLowercaseSlug } from './lowercaseSlug'
 
 export default defineType({
     name: 'caseStudy',
@@ -10,7 +11,7 @@ export default defineType({
             title: 'Slug',
             type: 'slug',
             options: { source: 'title', maxLength: 96 },
-            validation: (Rule) => Rule.required(),
+            validation: requiredLowercaseSlug,
         }),
         defineField({
             name: 'title',
@@ -53,6 +54,71 @@ export default defineType({
             title: 'Image Path',
             type: 'string',
             description: 'Path to image in /public folder, e.g. /Canva_Logo.png',
+        }),
+
+        // Optional gallery shown as a row of thumbnails under the main image
+        // on /case-studies. Hovering one previews it in the main thumbnail.
+        //
+        // `type: 'image'` deliberately, NOT a string path like the `image`
+        // field above — editors upload the file here and Sanity hosts it on
+        // cdn.sanity.io (already allowed in next.config.ts remotePatterns).
+        // Nobody has to drop a file into /public and type the path.
+        //
+        // Leave it empty and the row does not render at all.
+        defineField({
+            name: 'gallery',
+            title: 'Gallery Images (optional)',
+            type: 'array',
+            description:
+                'Up to 5 images, 5 MB total. Shown in a row beneath the main thumbnail on the Case Studies page; hovering one previews it in the thumbnail. Leave empty to show nothing.',
+            of: [
+                {
+                    type: 'image',
+                    options: { hotspot: true },
+                    fields: [
+                        {
+                            name: 'alt',
+                            type: 'string',
+                            title: 'Alt text',
+                            description: 'Describes the image for screen readers and search engines.',
+                        },
+                    ],
+                },
+            ],
+            validation: (Rule) =>
+                Rule.max(5).custom(async (gallery, context) => {
+                    // Count is handled by Rule.max above. This checks the TOTAL
+                    // byte size, which Sanity has no built-in rule for: the
+                    // asset documents have to be read back to sum their sizes.
+                    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                    const items = (gallery as any[]) || []
+                    if (items.length === 0) return true
+
+                    const ids = items
+                        .map((item) => item?.asset?._ref)
+                        .filter((ref): ref is string => typeof ref === 'string')
+                    if (ids.length === 0) return true
+
+                    try {
+                        const client = context.getClient({ apiVersion: '2024-01-01' })
+                        const assets: { size?: number }[] = await client.fetch(
+                            '*[_id in $ids]{ size }',
+                            { ids }
+                        )
+                        const total = assets.reduce((sum, a) => sum + (a?.size || 0), 0)
+                        const LIMIT = 5 * 1024 * 1024
+                        if (total > LIMIT) {
+                            const mb = (total / 1024 / 1024).toFixed(1)
+                            return `Gallery images total ${mb} MB. The limit is 5 MB — remove or replace an image.`
+                        }
+                    } catch {
+                        // Never block publishing because the size lookup failed
+                        // (offline Studio, transient API error). The count rule
+                        // still applies.
+                        return true
+                    }
+                    return true
+                }),
         }),
 
         // --- SEO ---
@@ -196,11 +262,46 @@ export default defineType({
             title: 'Testimonial',
             type: 'object',
             fields: [
-                defineField({ name: 'quote', title: 'Quote', type: 'text' }),
+                // Visibility switch for the whole "What Our Client Says" section.
+                //
+                // initialValue only applies to documents created after this field
+                // existed, so every case study published before today stores no
+                // value at all. The frontend therefore treats "not set" as visible
+                // (it checks `show !== false`, not `show === true`), which keeps
+                // existing case studies on screen instead of silently emptying
+                // them the moment this ships.
+                defineField({
+                    name: 'show',
+                    title: 'Show testimonial section',
+                    type: 'boolean',
+                    description:
+                        'Off hides the entire testimonial section on the case study page, including the star rating and author details. The quote stays saved here and reappears when switched back on.',
+                    initialValue: true,
+                }),
+                // Quote carries the section: the other four fields decorate it.
+                // Fill only this and the page shows just the quote — the stars and
+                // the author card stay hidden rather than rendering empty.
+                defineField({
+                    name: 'quote',
+                    title: 'Quote',
+                    type: 'text',
+                    description:
+                        'Required for the section to appear. Every field below is optional and is hidden on the website when left empty.',
+                }),
                 defineField({ name: 'author', title: 'Author', type: 'string' }),
                 defineField({ name: 'role', title: 'Role', type: 'string' }),
                 defineField({ name: 'company', title: 'Company', type: 'string' }),
-                defineField({ name: 'rating', title: 'Rating', type: 'number', validation: (Rule) => Rule.min(1).max(5) }),
+                // No initialValue, deliberately. The adapter used to fall back to
+                // 5 when this was blank, so a case study with no rating published
+                // five filled stars and a 5-star Review in its JSON-LD that nobody
+                // had given. Blank now means "no rating" and renders no stars.
+                defineField({
+                    name: 'rating',
+                    title: 'Rating',
+                    type: 'number',
+                    description: 'Leave empty if the client did not give a rating — no stars are shown.',
+                    validation: (Rule) => Rule.min(1).max(5),
+                }),
             ],
         }),
 

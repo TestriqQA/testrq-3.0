@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { FaHome, FaChevronRight, FaHandshake, FaArrowRight } from "react-icons/fa";
+import { BOOKING_URL } from "@/lib/booking";
 
 const QAOutsourcingHeroSection: React.FC = () => {
     return (
@@ -41,7 +42,7 @@ const QAOutsourcingHeroSection: React.FC = () => {
 
                     <div className="flex flex-col sm:flex-row items-center gap-4">
                         <Link
-                            href="https://calendar.app.google/uUHn8prcXbdqcvVb6"
+                            href={BOOKING_URL}
                             target="_blank"
                             rel="noopener noreferrer"
                         >
@@ -50,7 +51,7 @@ const QAOutsourcingHeroSection: React.FC = () => {
                             </button>
                         </Link>
                         <Link href="/contact-us">
-                            <button className="border-2 border-brand-blue text-brand-blue px-8 py-4 rounded-lg font-semibold hover:bg-indigo-50 transition-colors duration-300 flex items-center justify-center">
+                            <button className="border-2 border-brand-blue text-brand-blue px-8 py-4 rounded-lg font-semibold hover:bg-indigo-50 transition-colors duration-300 flex items-center justify-center cursor-pointer">
                                 Get a Quote
                             </button>
                         </Link>

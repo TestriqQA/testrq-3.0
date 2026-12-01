@@ -78,7 +78,7 @@ const IoTFAQs: React.FC = () => {
               className="border border-gray-200 rounded-lg overflow-hidden"
             >
               <button
-                className="w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 transition-colors duration-300 flex justify-between items-center"
+                className="w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 transition-colors duration-300 flex justify-between items-center cursor-pointer"
                 onClick={() => toggleFAQ(index)}
               >
                 <span className="font-semibold text-gray-900">
@@ -90,11 +90,9 @@ const IoTFAQs: React.FC = () => {
                   <FaChevronDown className="w-5 h-5 text-[theme(color.brand.blue)]" />
                 )}
               </button>
-              {openFAQ === index && (
-                <div className="px-6 py-4 bg-white">
+              <div className="px-6 py-4 bg-white" hidden={openFAQ !== index}>
                   <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
                 </div>
-              )}
             </div>
           ))}
         </div>

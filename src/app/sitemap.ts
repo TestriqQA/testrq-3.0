@@ -8,18 +8,35 @@ import {
   CaseStudy
 } from '@/lib/sanity-data-adapter';
 import { getAllCities, CityData, isCityIndexed } from '@/app/lib/CityData';
-import { redirects } from '@/lib/redirects';
+// Semrush audit (05 Oct 2026) issue 18 "Incorrect pages found in sitemap.xml"
+// = 1: the live sitemap advertised /blog/tag/user-experience-ux, which 308s to
+// /blog/tag/user-experience. The exclusion filter below has been correct since
+// Feb 2026 — it was reading the wrong list. F-15 (2026-05-15) moved the real
+// redirect table to src/lib/seo/redirect-map.ts and repointed next.config.ts,
+// but this import was left on the pre-extraction copy at src/lib/redirects.ts,
+// which has since drifted: 775 sources there vs 800 live, and the offending
+// tag redirect exists only in the live table. next.config.ts is the only thing
+// that actually serves redirects, so the sitemap has to filter against the
+// same module or it will keep advertising redirecting URLs.
+//
+// Measured before switching: of the 1434 URLs in the live sitemap, the paths
+// present only in the stale copy intersect the sitemap in 0 places, so this
+// newly excludes exactly one URL — the one Semrush flagged — and newly
+// includes none. src/lib/redirects.ts had no other importer and is now dead.
+import { redirects } from '@/lib/seo/redirect-map';
 // F-31: discoverRoutes extracted to a shared lib so /website-map (HTML
 // sitemap) can use the same auto-discovery instead of a hardcoded
 // manualLinks array that drifts out of sync.
 import { discoverRoutes } from '@/lib/seo/discover-routes';
-import { MARKET_PAGES } from '@/lib/seo/market-pages';
+import { STATIC_EXCLUDED_FROM_SITEMAP } from '@/lib/seo/sitemap-exclusions';
+import { authorSitemapEntries } from '@/lib/seo/author-sitemap';
+import { countArchivePosts, isArchiveIndexable } from '@/lib/seo/archive-indexing';
 
 // Revalidate the sitemap every hour (matches service page revalidation)
 export const revalidate = 3600;
 
 // Function to determine change frequency based on content type and last modified date
-function getChangeFrequency(contentType: 'home' | 'page' | 'post' | 'category' | 'tag' | 'service' | 'solution' | 'city' | 'case-study', lastModified?: string): 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly' | 'never' {
+function getChangeFrequency(contentType: 'home' | 'page' | 'post' | 'category' | 'tag' | 'service' | 'solution' | 'city' | 'case-study' | 'author', lastModified?: string): 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly' | 'never' {
   const now = new Date();
   const modifiedDate = lastModified ? new Date(lastModified) : now;
   const daysSinceModified = Math.floor((now.getTime() - modifiedDate.getTime()) / (1000 * 60 * 60 * 24));
@@ -39,6 +56,10 @@ function getChangeFrequency(contentType: 'home' | 'page' | 'post' | 'category' |
       return 'monthly';
     case 'case-study':
       return 'yearly';
+    case 'author':
+      // An author page changes when its author publishes, so it follows the
+      // same cadence as a post.
+      return daysSinceModified < 30 ? 'weekly' : 'monthly';
     case 'page':
     default:
       return daysSinceModified < 90 ? 'monthly' : 'yearly';
@@ -46,7 +67,7 @@ function getChangeFrequency(contentType: 'home' | 'page' | 'post' | 'category' |
 }
 
 // Function to determine priority based on content type and importance
-function getPriority(contentType: 'home' | 'page' | 'post' | 'category' | 'tag' | 'service' | 'solution' | 'city' | 'case-study', slug?: string): number {
+function getPriority(contentType: 'home' | 'page' | 'post' | 'category' | 'tag' | 'service' | 'solution' | 'city' | 'case-study' | 'author', slug?: string): number {
   switch (contentType) {
     case 'home':
       return 1.0;
@@ -68,6 +89,10 @@ function getPriority(contentType: 'home' | 'page' | 'post' | 'category' | 'tag' 
     case 'category':
       return 0.6;
     case 'tag':
+      return 0.5;
+    case 'author':
+      // Below posts (0.7) and case studies (0.6): an author page is a hub for
+      // posts, not a destination in itself.
       return 0.5;
     default:
       return 0.5;
@@ -91,31 +116,55 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // only changes when the team ships a meaningful content update to those
   // pages; bump it then. Sanity-sourced pages/posts keep their real per-doc
   // modified dates (see the `page.date` / `post.modifiedISO` usages below).
-  const STATIC_LASTMOD = new Date('2026-07-22T00:00:00Z');
+  //
+  // Bumped 2026-07-22 -> 2026-11-05 for SEO report D-5: it had not moved since
+  // July, so pages expanded on 4-5 Nov 2026 (manual, usability, blockchain,
+  // architecture, QA outsourcing) still told Google they last changed in July.
+  // 5 Nov is the latest content release on develop. When a release changes
+  // page content, bump this to that date, and also bump the page's own entry
+  // in src/lib/seo/service-page-dates.ts (its visible "Last updated" line).
+  // Bumped 2026-11-05 -> 2026-11-23 for SEO report D-3: /ai-application-testing
+  // gained the API integration card and the end-to-end QA scope block.
+  const STATIC_LASTMOD = new Date('2026-11-23T00:00:00Z');
 
   try {
-    // Static Next.js pages
+    // Top-level static pages — auto-discovered from src/app, the same way
+    // services and solutions are below.
+    //
+    // This was a hardcoded 15-entry list until 2026-11-04, and it had drifted
+    // badly: 18 real, indexable pages were absent from the sitemap entirely —
+    // the six comparison pages (playwright-vs-cypress and friends), the four
+    // hiring pages, the four test templates, plus /pricing, /qa-process,
+    // /stlc-explained and /test-case-estimator. Each one existed, rendered and
+    // was linked from the site; none was ever submitted.
+    //
+    // (This said 19 and included /verify-certificate until 2026-11-05. That
+    // page is noindex and belongs in the exclusion set below, not in the
+    // sitemap — see the note there.)
+    //
+    // A list that must be edited by hand every time someone adds a route will
+    // drift again, which is exactly what happened to the service list before
+    // it was switched to discoverRoutes. So the fix is discovery, not 18 more
+    // hardcoded lines.
+    //
+    // discoverRoutes skips dynamic segments, private folders and route groups,
+    // so (services) and (solutions) are not double-counted here — they are
+    // added separately below. The London and New York market pages no longer
+    // need spreading in from market-pages.ts either: they are ordinary static
+    // routes and discovery finds them. That module is still the single source
+    // for /website-map and both llms files, which do import it.
+    //
+    // Routes discovery finds that must NOT be advertised — a noindex page in
+    // a sitemap is a contradiction Search Console reports as an error. The
+    // list lives in src/lib/seo/sitemap-exclusions.ts so a test can check it
+    // against what the routes themselves declare; see that file for the rule
+    // and for why /verify-certificate was missed.
     const staticNextJSPages = [
-      { slug: '', title: 'Home' },
-      { slug: 'about-us', title: 'About Us' },
-      { slug: 'our-team', title: 'Our Team' },
-      { slug: 'careers', title: 'Careers' },
-      { slug: 'contact-us', title: 'Contact Us' },
-      { slug: 'case-studies', title: 'Case Studies' },
-      { slug: 'technology-stack', title: 'Tools' },
-      { slug: 'roi-calculator', title: 'ROI Calculator' },
-      { slug: 'locations-we-serve', title: 'Locations We Serve' },
-      // Bespoke market landing pages (London, New York). Static routes, so
-      // neither discoverRoutes nor the city loop sees them. Declared once in
-      // src/lib/seo/market-pages.ts and consumed here, by /website-map and by
-      // both llms files.
-      ...MARKET_PAGES.map((p) => ({ slug: p.slug, title: p.title })),
-      { slug: 'privacy-policy', title: 'Privacy Policy' },
-      { slug: 'terms-of-service', title: 'Terms of Service' },
-      { slug: 'cookies-policy', title: 'Cookies Policy' },
-      { slug: 'blog', title: 'Blog' },
-      { slug: 'blog/categories', title: 'Blog Categories' },
-      { slug: 'blog/search', title: 'Blog Search' },
+      // Discovery walks subdirectories, so the root is never among them.
+      { slug: '' },
+      ...discoverRoutes('src/app')
+        .filter((slug) => !STATIC_EXCLUDED_FROM_SITEMAP.has(slug))
+        .map((slug) => ({ slug })),
     ];
 
     const staticPages = staticNextJSPages.map(page => ({
@@ -200,18 +249,49 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         images: post.image ? [escapeImage(post.image)] : undefined,
       }));
 
+    // Author pages (SEO report E-1, 20 Nov 2026). Derived from the posts
+    // already fetched above, so this adds no Sanity request. Only authors with
+    // at least one post are listed, because /author/[slug] is noindex without
+    // one; lastmod is the author's newest post. All posts are counted, not
+    // just the blogPosts that survive the canonical filter, because the author
+    // page lists them all. See src/lib/seo/author-sitemap.ts.
+    const authorPages = authorSitemapEntries(sanityPostsData).map((author) => {
+      const lastModified = author.lastModified ?? STATIC_LASTMOD;
+      return {
+        url: `${baseUrl}/author/${encodeURIComponent(author.slug)}`,
+        lastModified,
+        changeFrequency: getChangeFrequency('author', lastModified.toISOString()),
+        priority: getPriority('author'),
+      };
+    });
+
+    // Tag and category archives are noindex below MIN_POSTS_FOR_INDEXED_ARCHIVE
+    // posts (see blog/tag/[tag] and blog/category/[category]), and listing a
+    // noindexed URL here sends Google two contradictory instructions. So the
+    // sitemap counts each archive's posts the way the pages do, from the
+    // published posts already fetched above, and applies the same shared
+    // threshold. It deliberately ignores the stored `count` / `postCount`: on
+    // production that number also counted drafts, which put 20 one-post
+    // archives in the sitemap (SEO report D-2, Nov 2026). See
+    // src/lib/seo/archive-indexing.ts.
+    const archivePostCounts = countArchivePosts(sanityPostsData);
+
     // Sanity Categories
     const sanityCategoriesData = await sanityGetCategories();
-    const categoryPages = sanityCategoriesData.map((category) => ({
-      url: `${baseUrl}/blog/category/${encodeURIComponent(category.id)}`,
-      lastModified: STATIC_LASTMOD,
-      changeFrequency: getChangeFrequency('category'),
-      priority: getPriority('category'),
-    }));
+    const categoryPages = sanityCategoriesData
+      .filter((category) => isArchiveIndexable(archivePostCounts.categories.get(category.id) ?? 0))
+      .map((category) => ({
+        url: `${baseUrl}/blog/category/${encodeURIComponent(category.id)}`,
+        lastModified: STATIC_LASTMOD,
+        changeFrequency: getChangeFrequency('category'),
+        priority: getPriority('category'),
+      }));
 
-    // Sanity Tags
+    // Sanity Tags (same rule as categories above)
     const sanityTagsData = await sanityGetTags();
-    const tagPages = sanityTagsData.map((tag) => ({
+    const tagPages = sanityTagsData
+      .filter((tag) => isArchiveIndexable(archivePostCounts.tags.get(tag.slug) ?? 0))
+      .map((tag) => ({
       url: `${baseUrl}/blog/tag/${encodeURIComponent(tag.slug)}`,
       lastModified: STATIC_LASTMOD,
       changeFrequency: getChangeFrequency('tag'),
@@ -227,6 +307,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...caseStudyPages,
       ...sanityPages,
       ...blogPosts,
+      ...authorPages,
       ...categoryPages,
       ...tagPages,
     ];

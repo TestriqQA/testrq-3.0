@@ -197,7 +197,7 @@ const DataAnalysisToolsFramework = () => {
             Leverage cutting-edge data analysis <Link href="/technology-stack">tools</Link> and analytical frameworks
             to unlock the full potential of your data. Our expertise spans the
             entire <Link href="/blog/post/data-synchronization-testing-ensuring-real-time-accuracy-across-iot-systems">data analytics</Link> technology stack, including statistical
-            modeling, <Link href="/blog/post/ai-testing-learning-guide">machine learning</Link> model building, and natural language
+            modeling, <Link href="/blog/post/ai-model-accuracy-testing-step-by-step-guide">machine learning</Link> model building, and natural language
             processing to drive data-driven recommendations and business
             intelligence.
           </p>
@@ -214,7 +214,7 @@ const DataAnalysisToolsFramework = () => {
                 className={`flex items-center px-4 py-3 rounded-lg font-medium transition-all duration-200 ${activeCategory === index
                   ? "bg-blue-600 text-white shadow-lg"
                   : "bg-gray-100 text-gray-600 hover:bg-gray-200"
-                  }`}
+                  } cursor-pointer`}
               >
                 {category.icon}
                 <span className="ml-2 hidden sm:inline">{category.title}</span>

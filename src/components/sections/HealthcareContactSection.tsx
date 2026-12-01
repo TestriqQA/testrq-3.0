@@ -21,6 +21,9 @@ import {
 import PhoneInput from "@/components/ui/PhoneInput";
 import { isValidPhoneNumber } from "libphonenumber-js";
 import { useRecaptchaForm } from "@/lib/recaptcha/useRecaptchaForm";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
+import ContactCard from "@/components/ui/ContactCard";
 
 const HealthcareContactSection: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -261,8 +264,8 @@ const HealthcareContactSection: React.FC = () => {
       icon: FaPhone,
       title: "Speak with Healthcare Experts",
       description: "Direct consultation with our healthcare compliance specialists",
-      text: "(+91) 915-2929-343",
-      action: "tel:(+91) 915-2929-343",
+      text: <PhoneLinks />,
+      action: "tel:+919152929343",
       color: "from-green-500 to-emerald-600",
     },
     {
@@ -278,7 +281,7 @@ const HealthcareContactSection: React.FC = () => {
       title: "Healthcare Strategy Session",
       description: "Book a free consultation to discuss compliance requirements",
       text: "Schedule Free Consultation",
-      action: "https://calendar.app.google/uUHn8prcXbdqcvVb6",
+      action: BOOKING_URL,
       color: "from-purple-500 to-indigo-600",
     },
   ];
@@ -324,13 +327,6 @@ const HealthcareContactSection: React.FC = () => {
     },
   ];
 
-  const scrollToCalendly = () => {
-    const element = document.getElementById("calendly-section");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
-
   return (
     <section className="relative w-full mx-auto py-16 px-8 md:px-12 lg:px-24 2xl: min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50 overflow-hidden">
       <div className="mx-auto">
@@ -360,15 +356,11 @@ const HealthcareContactSection: React.FC = () => {
             </h3>
 
             {contactOptions.map((option, index) => (
-              <a
+              <ContactCard
                 key={index}
                 href={option.action}
-                onClick={(e) => {
-                  if (option.title === "Healthcare Strategy Session") {
-                    e.preventDefault();
-                    scrollToCalendly();
-                  }
-                }}
+                target={option.action.startsWith("http") ? "_blank" : undefined}
+                rel={option.action.startsWith("http") ? "noopener noreferrer" : undefined}
                 className="block bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100"
               >
                 <div className="flex items-start gap-4">
@@ -389,7 +381,7 @@ const HealthcareContactSection: React.FC = () => {
                     </span>
                   </div>
                 </div>
-              </a>
+              </ContactCard>
             ))}
 
             {/* Expertise Areas */}
@@ -638,7 +630,7 @@ const HealthcareContactSection: React.FC = () => {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-4 rounded-xl font-bold text-lg hover:shadow-xl hover:scale-98 transition-all duration-300 disabled:opacity-50 flex items-center justify-center gap-3"
+                    className="w-full bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-4 rounded-xl font-bold text-lg hover:shadow-xl hover:scale-98 transition-all duration-300 disabled:opacity-50 flex items-center justify-center gap-3 cursor-pointer"
                   >
                     {isSubmitting ? (
                       <>

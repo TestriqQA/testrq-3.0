@@ -66,7 +66,7 @@ const ETLFAQs: React.FC = () => {
             >
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition-colors duration-300"
+                className="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition-colors duration-300 cursor-pointer"
               >
                 <h3 className="font-semibold text-gray-900 pr-4">
                   {faq.question}
@@ -80,15 +80,13 @@ const ETLFAQs: React.FC = () => {
                 </div>
               </button>
 
-              {openFAQ === index && (
-                <div className="px-6 pb-4">
+              <div className="px-6 pb-4" hidden={openFAQ !== index}>
                   <div className="border-t border-gray-200 pt-4">
                     <p className="text-gray-600 leading-relaxed">
                       {faq.answer}
                     </p>
                   </div>
                 </div>
-              )}
             </div>
           ))}
         </div>

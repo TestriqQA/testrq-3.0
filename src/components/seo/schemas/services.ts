@@ -8,6 +8,8 @@
 //
 // Extracted: 2026-05-15. Total exports here: 44 of 45 service schemas.
 
+import { SERVICE_AREA_SERVED } from "../../../lib/seo/target-markets";
+
 export const webAppTestingServiceSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -33,7 +35,7 @@ export const webAppTestingServiceSchema = {
       },
       "url": "https://www.testriq.com/web-application-testing-services",
       "description": "Professional web application testing services including functional, performance, and security testing to ensure cross-browser compatibility and bug-free web apps.",
-      "areaServed": "WorldWide",
+      "areaServed": SERVICE_AREA_SERVED,
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Web Testing Solutions",
@@ -89,7 +91,7 @@ export const aiTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "AI Testing Services",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "AI Testing Services",
@@ -143,15 +145,6 @@ export const aiTestingServiceSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -166,7 +159,7 @@ export const launchFastQASchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Rapid QA for Startups",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "LaunchFast QA Services",
@@ -220,15 +213,6 @@ export const launchFastQASchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -243,7 +227,7 @@ export const exploratoryTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Exploratory Testing",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Exploratory Testing Services",
@@ -297,15 +281,6 @@ export const exploratoryTestingSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -320,7 +295,7 @@ export const desktopAppTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Software Testing",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Desktop App QA Services",
@@ -374,15 +349,6 @@ export const desktopAppTestingSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -397,7 +363,7 @@ export const mobileAppTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Mobile Quality Assurance",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Advanced Mobile QA Solutions",
@@ -443,15 +409,6 @@ export const mobileAppTestingSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -473,15 +430,8 @@ export const iotDeviceTestingSchema = {
           "https://clutch.co/profile/testriq-qa-lab"
         ]
       },
-      "areaServed": "Worldwide",
+      "areaServed": SERVICE_AREA_SERVED,
       "description": "End-to-end IoT testing services including Firmware (OTA) validation, MQTT/Zigbee protocol testing, and Security Pen-testing for smart devices.",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/OnlineOnly",
-        "url": "https://www.testriq.com/contact"
-      },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "IoT Testing Capabilities",
@@ -529,7 +479,7 @@ export const roboticTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Robotics Quality Assurance",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Global Robotics & Automation Testing Solutions",
@@ -583,16 +533,6 @@ export const roboticTestingSchema = {
         }
       }
     ]
-  },
-
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -607,7 +547,7 @@ export const etlTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "ETL QA Services",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "ETL Testing Services",
@@ -661,78 +601,167 @@ export const etlTestingSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
 export const manualTestingServiceSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    // 2026-11-04, international-SEO pass. Four defects fixed here; each is
+    // recorded because the wrong version read as plausible and survived
+    // several reviews.
+    //
+    // 1. `offers` claimed `price: "0"` USD with `priceValidUntil:
+    //    "2026-12-31"` and a URL of /contact. That asserted in machine-
+    //    readable form that manual testing costs nothing — an invented price,
+    //    not an omitted one, and the single most misleading property on the
+    //    page. There is no published price for this service, so the correct
+    //    representation is no `offers` node at all rather than a zero. (The
+    //    /contact URL was also a 308 redirect source; the real route is
+    //    /contact-us. Both gone with the node.)
+    //
+    // 2. `provider` was an inline Organization with no @id, which makes a
+    //    SECOND Organization node on a page that already emits the canonical
+    //    one. Two unlinked Organization nodes compete to represent the same
+    //    company. It is now an @id reference to
+    //    https://www.testriq.com/#organization — the identifier used by
+    //    StructuredData.tsx and the pricing page — so provider resolves to
+    //    the entity that actually carries sameAs, address and contactPoint.
+    //
+    // 3. The @id carried a trailing slash before the fragment
+    //    (/manual-testing-services/#service) while the canonical URL has
+    //    none. Entity IDs are compared as opaque strings, so the slash made
+    //    this node unreachable from any reference written against the
+    //    canonical form.
+    //
+    // 4. `hasOfferCatalog` listed Exploratory, UAT, WCAG and Localization
+    //    testing. Only one of those was described anywhere on the page: the
+    //    slider it supposedly mirrored is about industry trends ("Bridging
+    //    the Automation-AI Gap"), not services. The catalog now lists the
+    //    nine services ManualTestingServices.tsx actually renders, so the
+    //    markup matches what a visitor reads.
+    //
+    // `areaServed` deliberately stays the broad "Worldwide" rather than a
+    // country list. Narrowing it to the six target markets would be LESS
+    // accurate for a remote provider, and naming countries we cannot evidence
+    // delivery in would be the same kind of guess as the price above. If the
+    // business supplies a verified country list, this is where it goes.
     {
       "@type": "Service",
-      "@id": "https://www.testriq.com/manual-testing-services/#service",
-      "name": "Manual & Exploratory Testing Services",
-      "serviceType": "Software Quality Assurance",
-      "provider": {
-        "@type": "Organization",
-        "name": "Testriq QA Lab",
-        "url": "https://www.testriq.com",
-        "logo": "https://www.testriq.com/testriq-logo.png"
-      },
+      "@id": "https://www.testriq.com/manual-testing-services#service",
+      "name": "Manual Software Testing Services",
+      "serviceType": "Manual Software Testing and Quality Assurance",
+      "url": "https://www.testriq.com/manual-testing-services",
+      "provider": { "@id": "https://www.testriq.com/#organization" },
       "image": "https://www.testriq.com/testriq-logo.png",
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "USD",
-        "price": "0",
-        "priceValidUntil": "2026-12-31",
-        "availability": "https://schema.org/OnlineOnly",
-        "url": "https://www.testriq.com/contact",
+      "areaServed": SERVICE_AREA_SERVED,
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Product and engineering teams",
       },
-      "areaServed": "Worldwide",
-      "description": "Expert Manual Testing services focusing on Exploratory Testing, User Acceptance Testing (UAT), and WCAG Accessibility Audits to find bugs automation misses.",
+      "description": "Manual software testing services delivered remotely by ISTQB-certified QA engineers: functional, regression, exploratory, usability, compatibility, cross-browser, mobile and user acceptance testing for web, mobile and enterprise applications.",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Manual Testing Capabilities",
+        "name": "Manual Software Testing Services",
         "itemListElement": [
+          // Mirrors MANUAL_TESTING_SERVICES in
+          // src/components/sections/ManualTestingServices.tsx, in the same
+          // order. If a service is added or dropped there, change it here too
+          // — a catalog entry with nothing visible behind it is the defect
+          // this list was rebuilt to remove.
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Exploratory Testing (Ad-hoc)"
-            }
+              "name": "Functional Testing",
+              "url": "https://www.testriq.com/functional-testing-services",
+            },
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "User Acceptance Testing (UAT) Management"
-            }
+              "name": "Regression Testing",
+              "url": "https://www.testriq.com/regression-testing",
+            },
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "WCAG 2.1 Accessibility Audits"
-            }
+              "name": "Exploratory Testing",
+              "url": "https://www.testriq.com/exploratory-testing",
+            },
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Localization (L10n) Testing"
-            }
-          }
+              "name": "Usability Testing",
+              "url": "https://www.testriq.com/usability-testing-services",
+            },
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Compatibility and Cross-Browser Testing",
+              "url": "https://www.testriq.com/compatibility-testing-services",
+            },
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "User Acceptance Testing",
+              "url": "https://www.testriq.com/user-acceptance-testing",
+            },
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Application Testing",
+              "url": "https://www.testriq.com/web-application-testing-services",
+            },
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobile Application Testing",
+              "url": "https://www.testriq.com/mobile-application-testing",
+            },
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Accessibility Testing",
+              "url": "https://www.testriq.com/accessibility-testing-services",
+            },
+          },
         ]
       },
-
+    },
+    // WebPage, per the brief's §11.3. It is the node that ties the page to
+    // the site and to the Service above: without it the Service floats with
+    // no stated relationship to the URL it describes.
+    //
+    // `breadcrumb` deliberately points at the node the PAGE emits via
+    // createCanonicalBreadcrumb rather than declaring a BreadcrumbList here
+    // — see the F-44 note below for why there must be exactly one.
+    {
+      "@type": "WebPage",
+      "@id": "https://www.testriq.com/manual-testing-services#webpage",
+      "url": "https://www.testriq.com/manual-testing-services",
+      "name": "Manual Testing Services for Global Teams | Testriq",
+      "description": "Expert manual testing services for global businesses. Work with ISTQB-certified QA professionals for functional, regression, exploratory and mobile testing.",
+      "isPartOf": { "@id": "https://www.testriq.com/#website" },
+      "about": { "@id": "https://www.testriq.com/#organization" },
+      "mainEntity": { "@id": "https://www.testriq.com/manual-testing-services#service" },
+      "breadcrumb": { "@id": "https://www.testriq.com/manual-testing-services#breadcrumb" },
+      "inLanguage": "en",
     }
     // F-44: BreadcrumbList intentionally NOT in @graph — page-side
     // createCanonicalBreadcrumb (PR-3) is the single source of truth for
@@ -764,17 +793,9 @@ export const automationTestingServiceSchema = {
         "url": "https://www.testriq.com",
         "logo": "https://www.testriq.com/testriq-logo.png"
       },
-      "areaServed": "Worldwide",
+      "areaServed": SERVICE_AREA_SERVED,
       "description": "Transform your testing strategy with AI-powered automation. We use Selenium, Playwright, and API automation to reduce testing time by 80% and improve coverage.",
       "image": "https://www.testriq.com/testriq-logo.png",
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "USD",
-        "price": "0",
-        "priceValidUntil": "2026-12-31",
-        "availability": "https://schema.org/OnlineOnly",
-        "url": "https://www.testriq.com/contact",
-      },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Automation Capabilities",
@@ -835,7 +856,7 @@ export const apiTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Software Testing",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "API Testing Services",
@@ -873,15 +894,6 @@ export const apiTestingSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -896,7 +908,7 @@ export const regressionTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Software Testing",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Regression Testing Services",
@@ -950,15 +962,6 @@ export const regressionTestingServiceSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -973,7 +976,7 @@ export const agileTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Agile Quality Assurance",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Agile Testing Solutions",
@@ -1019,15 +1022,6 @@ export const agileTestingSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1042,7 +1036,7 @@ export const performanceTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Software Testing",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Performance Testing Services",
@@ -1096,15 +1090,6 @@ export const performanceTestingServiceSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1126,14 +1111,6 @@ export const securityTestingServiceSchema = {
         "logo": "https://www.testriq.com/testriq-logo.png"
       },
       "image": "https://www.testriq.com/testriq-logo.png",
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "USD",
-        "price": "0",
-        "priceValidUntil": "2026-12-31",
-        "availability": "https://schema.org/OnlineOnly",
-        "url": "https://www.testriq.com/contact",
-      },
       // SEO handoff (Sept 2026) PART D, change 1: the "Worldwide" string is
       // REPLACED (not supplemented) with the four markets the page's new
       // coverage section names in body copy. `provider` above is intentionally
@@ -1208,7 +1185,7 @@ export const qaDocumentationServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Software Testing",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "QA Documentation Services",
@@ -1262,16 +1239,6 @@ export const qaDocumentationServiceSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceValidUntil": "2026-12-31",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1286,7 +1253,7 @@ export const dataAnalysisServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Data Analysis & Analytics",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Data Analytics Services",
@@ -1332,16 +1299,6 @@ export const dataAnalysisServiceSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceValidUntil": "2026-12-31",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1356,7 +1313,7 @@ export const smartDeviceTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "IoT & Smart Device Testing",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Smart Device Testing Services",
@@ -1410,16 +1367,6 @@ export const smartDeviceTestingSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceValidUntil": "2026-12-31",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1434,7 +1381,7 @@ export const matrimonialAppCertificationSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Application Security & Compliance Certification",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Matrimonial App Certification Services",
@@ -1488,16 +1435,6 @@ export const matrimonialAppCertificationSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceValidUntil": "2026-12-31",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1514,16 +1451,8 @@ export const datingAppCertificationSchema = {
     "logo": "https://www.testriq.com/testriq-logo.png"
   },
   "image": "https://www.testriq.com/testriq-logo.png",
-  "offers": {
-    "@type": "Offer",
-    "priceCurrency": "USD",
-    "price": "0",
-    "priceValidUntil": "2026-12-31",
-    "availability": "https://schema.org/OnlineOnly",
-    "url": "https://www.testriq.com/contact",
-  },
   "category": "Quality Assurance and Certification",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Dating App Certification Tiers",
@@ -1562,7 +1491,7 @@ export const fantasyAppCertificationSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Fantasy Sports Platform Security & Compliance Certification",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Fantasy App Certification Services",
@@ -1616,16 +1545,6 @@ export const fantasyAppCertificationSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceValidUntil": "2026-12-31",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1640,7 +1559,7 @@ export const tradingAppCertificationSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Trading Platform Certification",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Trading App Certification Services",
@@ -1686,16 +1605,6 @@ export const tradingAppCertificationSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceValidUntil": "2026-12-31",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1717,7 +1626,7 @@ export const shoppingAppCertificationSchema = {
     },
   },
   serviceType: "Quality Assurance and Certification",
-  areaServed: "Worldwide",
+  areaServed: SERVICE_AREA_SERVED,
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Shopping App Certification Services",
@@ -1763,16 +1672,8 @@ export const sapTestingSchema = {
           "https://clutch.co/profile/testriq-qa-lab"
         ]
       },
-      "areaServed": "Worldwide",
+      "areaServed": SERVICE_AREA_SERVED,
       "description": "Comprehensive SAP testing services including S/4HANA migration validation, SAP Fiori testing, and automated regression testing for enterprise landscapes.",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "priceValidUntil": "2026-12-31",
-        "availability": "https://schema.org/OnlineOnly",
-        "url": "https://www.testriq.com/contact-us",
-      },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "SAP Testing Capabilities",
@@ -1839,7 +1740,7 @@ export const usabilityTestingServiceSchema = {
       },
       "url": "https://www.testriq.com/usability-testing-services",
       "description": "Expert usability testing services and UX audits to elevate user experience and drive conversions. AI-driven insights and real-user testing for web and mobile apps.",
-      "areaServed": "WorldWide",
+      "areaServed": SERVICE_AREA_SERVED,
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Usability Testing Solutions",
@@ -1893,7 +1794,7 @@ export const continuousTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Continuous Testing & CI/CD Quality Engineering",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Continuous Testing Solutions",
@@ -1947,15 +1848,6 @@ export const continuousTestingServiceSchema = {
         }
       }
     ]
-  },
-  "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/OnlineOnly",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "price": "0"
-    }
   }
 };
 
@@ -1970,7 +1862,7 @@ export const tdmServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Quality Assurance",
-  "areaServed": "Worldwide",
+  "areaServed": SERVICE_AREA_SERVED,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "TDM Solutions",
@@ -2044,7 +1936,7 @@ export const uatServiceSchema = {
       },
       "url": "https://www.testriq.com/services/user-acceptance-testing",
       "description": "Testriq's user acceptance testing services provide professional UAT testing, beta testing management, and end-user validation for enterprise software, ERP, CRM, and digital transformation projects.",
-      "areaServed": "WorldWide",
+      "areaServed": SERVICE_AREA_SERVED,
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "UAT Testing Solutions",
@@ -2098,7 +1990,7 @@ export const accessibilityServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Accessibility & WCAG Compliance Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const adHocTestingServiceSchema = {
@@ -2112,7 +2004,7 @@ export const adHocTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Ad Hoc & Exploratory Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const architectureServiceSchema = {
@@ -2126,7 +2018,7 @@ export const architectureServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Application Architecture Audit",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const azureTestingSchema = {
@@ -2140,7 +2032,7 @@ export const azureTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Cloud & Azure Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const blockchainServiceSchema = {
@@ -2154,7 +2046,7 @@ export const blockchainServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Blockchain & Smart Contract Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const compatibilityTestingServiceSchema = {
@@ -2168,7 +2060,7 @@ export const compatibilityTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Cross-Browser & Cross-Device Compatibility Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 // SEO handoff (Sept 2026) PART E: retargeted from penetration testing to
@@ -2176,8 +2068,7 @@ export const compatibilityTestingServiceSchema = {
 // "penetration testing, vulnerability assessments, VAPT" — which would have
 // kept this node signalling penetration-testing intent from a page whose
 // visible content no longer covers it, and kept it competing with
-// /security-testing. `areaServed` is intentionally left as "Worldwide": the
-// four-country array in PART D was scoped to /security-testing only.
+// /security-testing.
 export const cyberSecurityServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -2189,7 +2080,7 @@ export const cyberSecurityServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Compliance Auditing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const embeddedTestingSchema = {
@@ -2203,7 +2094,7 @@ export const embeddedTestingSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Embedded & Firmware Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const managedTestingServiceSchema = {
@@ -2217,7 +2108,7 @@ export const managedTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Managed QA & Testing Outsourcing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const microservicesServiceSchema = {
@@ -2231,7 +2122,7 @@ export const microservicesServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Microservices & API Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const migrationServiceSchema = {
@@ -2245,7 +2136,7 @@ export const migrationServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Data & System Migration Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const saasTestingServiceSchema = {
@@ -2259,7 +2150,7 @@ export const saasTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "SaaS & Cloud Application Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const shiftLeftServiceSchema = {
@@ -2273,7 +2164,7 @@ export const shiftLeftServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Shift-Left QA & Early Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const timezoneTestingServiceSchema = {
@@ -2287,7 +2178,7 @@ export const timezoneTestingServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Timezone & Follow-the-Sun Testing",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
 };
 
 export const iso42001ComplianceTestingSchema = {
@@ -2317,7 +2208,7 @@ export const iso42001ComplianceTestingSchema = {
       },
       "url": "https://www.testriq.com/iso-iec-42001-compliance-testing-services",
       "description": "Expert ISO/IEC 42001:2023 compliance testing for Artificial Intelligence Management Systems (AIMS). We help organizations achieve certification readiness with comprehensive gap analysis, AI risk assessment, bias testing, explainability validation, data governance audits, and regulatory alignment with the EU AI Act and NIST AI RMF.",
-      "areaServed": "Worldwide",
+      "areaServed": SERVICE_AREA_SERVED,
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "ISO 42001 Compliance Testing Suite",
@@ -2371,15 +2262,6 @@ export const iso42001ComplianceTestingSchema = {
             }
           }
         ]
-      },
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/OnlineOnly",
-        "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "price": "0"
-        }
       }
     }
     // F-44.1: FAQPage intentionally NOT in @graph — page-side
@@ -2415,7 +2297,7 @@ export const latencyTestingServiceSchema = {
       },
       "url": "https://www.testriq.com/performance-testing-services/latency-testing",
       "description": "Enterprise latency testing services measuring P50, P95, and P99 response times across network, application, database, and API layers. ISO 29119-aligned methodology for global enterprises.",
-      "areaServed": "WorldWide",
+      "areaServed": SERVICE_AREA_SERVED,
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Latency Testing Solutions",
@@ -2463,12 +2345,6 @@ export const latencyTestingServiceSchema = {
             }
           }
         ]
-      },
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "price": "0"
       }
     }
     // FAQPage intentionally NOT in @graph — page-side
@@ -2481,8 +2357,7 @@ export const latencyTestingServiceSchema = {
 // the catch-all's not-found page: "software QA services" was one of three
 // keywords being targeted for UK/US leads and had no page at all, while the
 // nearest match, /qa-outsourcing-services, is an engagement-model page whose H1
-// reads "QA Outsourcing Services". areaServed stays "Worldwide" — Testriq has
-// one office and no regional entity, so nothing narrower would be true.
+// reads "QA Outsourcing Services".
 export const qaServicesServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -2495,5 +2370,137 @@ export const qaServicesServiceSchema = {
     "url": "https://www.testriq.com"
   },
   "serviceType": "Software Quality Assurance & Testing Services",
-  "areaServed": "Worldwide"
+  "areaServed": SERVICE_AREA_SERVED
+};
+
+/**
+ * /dpdp-compliance-testing-services
+ *
+ * Deliberately NOT modelled with aggregateRating, review or any award/
+ * certification property. There is no official DPDP certificate for ordinary
+ * businesses, and the page's entire positioning is that it sells test evidence
+ * rather than a compliance claim — schema that implied certification would
+ * contradict the visible copy, which is both a rich-result violation and the
+ * specific thing the competitor audit flagged as dishonest in this market.
+ *
+ * areaServed is India-first because the DPDP Act is Indian law, with the
+ * secondary audience being overseas companies serving Indian users; that is
+ * why "Worldwide" also appears rather than India alone.
+ */
+export const dpdpComplianceTestingSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.testriq.com/dpdp-compliance-testing-services/#service",
+      "name": "DPDP Compliance Testing Services",
+      "alternateName": "DPDP Technical Readiness Testing",
+      "serviceType": "Privacy & Data Protection Testing",
+      "url": "https://www.testriq.com/dpdp-compliance-testing-services",
+      "description":
+        "Technical verification of consent flows, data rights workflows, deletion and retention behaviour, access controls and breach-response processes inside web, mobile and API-based products, against the obligations your organisation has identified under India's Digital Personal Data Protection Act and Rules. Delivered as reproducible findings, evidence and a retest. This is a technical testing service, not legal advice and not a government certification.",
+      "provider": {
+        "@type": "ProfessionalService",
+        "name": "Testriq QA Lab",
+        "url": "https://www.testriq.com",
+        "image": "https://www.testriq.com/testriq-logo.png",
+        "telephone": "+91-915-2929-343",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress":
+            "Office #2, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road",
+          "addressLocality": "Mira Bhayandar",
+          "addressRegion": "Maharashtra",
+          "postalCode": "401107",
+          "addressCountry": "IN"
+        },
+        "priceRange": "$$"
+      },
+      // India leads the shared list, which already ends in "Worldwide", so
+      // this keeps the page's India-first claim and gains the other markets.
+      "areaServed": SERVICE_AREA_SERVED,
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "SaaS, fintech, healthtech, edtech and e-commerce companies processing Indian users' digital personal data"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "DPDP Testing Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "DPDP technical readiness gap assessment",
+              "description":
+                "Mapping of where personal data enters, moves and is stored in the product, then testing of a prioritised set of controls against the obligations you define. Produces a risk-ranked list of technical gaps with evidence."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Consent and privacy notice testing",
+              "description":
+                "Verification of purpose-wise consent options, absence of pre-ticked boxes, the withdrawal path against the giving path, processing behaviour after withdrawal, notice display on web and mobile, and consent record creation (Rule 3)."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Principal rights workflow testing",
+              "description":
+                "End-to-end testing of access, correction and erasure requests, nominee flows, identity checks, request status tracking and the published grievance mechanism (Rules 9 and 14)."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data deletion and retention behaviour verification",
+              "description":
+                "Testing of account deletion across primary databases, replicas, caches, search indexes, file stores, analytics and third-party tools, alongside scheduled-erasure jobs and retention rules (Rule 8)."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Security safeguards verification for APIs and applications",
+              "description":
+                "Testing of the minimum safeguards listed in Rule 6: encryption, masking or tokenisation, access control, logging and monitoring, and log completeness for access to personal data, using OWASP Top 10-aligned methods."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Test data masking and synthetic data validation",
+              "description":
+                "Checks that QA and staging environments use masked or synthetic data rather than copied production data, and that masking is irreversible where required."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Breach detection and notification workflow testing",
+              "description":
+                "Testing of whether the technical workflow can support notifying affected Data Principals and the Board without delay, with detailed information within seventy-two hours (Rule 7)."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Privacy regression testing in CI/CD",
+              "description":
+                "Automation of consent behaviour, rights-request flows and personal-data-in-logs checks so each release is tested before it ships."
+            }
+          }
+        ]
+      }
+    }
+  ]
 };

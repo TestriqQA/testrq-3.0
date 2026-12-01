@@ -17,6 +17,9 @@ import {
 import PhoneInput from "@/components/ui/PhoneInput";
 import { isValidPhoneNumber, parsePhoneNumber } from "libphonenumber-js";
 import { useRecaptchaForm } from "@/lib/recaptcha/useRecaptchaForm";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
+import ContactCard from "@/components/ui/ContactCard";
 
 const ContactHeroSection: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -270,8 +273,8 @@ const ContactHeroSection: React.FC = () => {
     {
       icon: FaPhone,
       label: "Call Now",
-      value: "(+91) 915-2929-343",
-      action: "tel:(+91) 915-2929-343",
+      value: <PhoneLinks />,
+      action: "tel:+919152929343",
       color: "bg-green-500",
     },
     {
@@ -285,7 +288,7 @@ const ContactHeroSection: React.FC = () => {
       icon: FaCalendarAlt,
       label: "Schedule Meeting",
       value: "Book a Call",
-      action: "https://calendar.app.google/uUHn8prcXbdqcvVb6",
+      action: BOOKING_URL,
       color: "bg-purple-500",
     },
   ];
@@ -538,7 +541,7 @@ const ContactHeroSection: React.FC = () => {
 
                   <button
                     type="submit"
-                    className="w-full bg-[theme(color.brand.blue)] text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors duration-300 flex items-center justify-center"
+                    className="w-full bg-[theme(color.brand.blue)] text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors duration-300 flex items-center justify-center cursor-pointer"
                     disabled={isSubmitting}
                   >
                     {isSubmitting ? (
@@ -610,7 +613,7 @@ const ContactHeroSection: React.FC = () => {
               </h2>
               <div className="space-y-3">
                 {quickContactMethods.map((method, index) => (
-                  <a
+                  <ContactCard
                     key={index}
                     href={method.action}
                     className="flex items-center gap-4 p-4 bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-gray-100"
@@ -628,7 +631,7 @@ const ContactHeroSection: React.FC = () => {
                         {method.value}
                       </div>
                     </div>
-                  </a>
+                  </ContactCard>
                 ))}
               </div>
             </div>

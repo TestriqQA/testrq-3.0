@@ -3,6 +3,8 @@
 import Link from "next/link";
 import React, { useState } from "react";
 import { FaChevronDown, FaChevronUp } from "react-icons/fa";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 
 const MobileFAQs: React.FC = () => {
   const [openFAQ, setOpenFAQ] = useState<number | null>(0);
@@ -94,7 +96,7 @@ const MobileFAQs: React.FC = () => {
             >
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-all duration-200 ease-in-out"
+                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-50 transition-all duration-200 ease-in-out cursor-pointer"
               >
                 <h3 className="text-lg font-semibold text-gray-900 pr-4">
                   {faq.question}
@@ -108,15 +110,13 @@ const MobileFAQs: React.FC = () => {
                 </div>
               </button>
 
-              {openFAQ === index && (
-                <div className="px-8 pb-6">
+              <div className="px-8 pb-6" hidden={openFAQ !== index}>
                   <div className="border-t border-gray-100 pt-6">
                     <p className="text-gray-600 leading-relaxed">
                       {faq.answer}
                     </p>
                   </div>
                 </div>
-              )}
             </div>
           ))}
         </div>
@@ -134,7 +134,7 @@ const MobileFAQs: React.FC = () => {
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
-                href={"https://calendar.app.google/uUHn8prcXbdqcvVb6"} target={"_blank"}
+                href={BOOKING_URL} target={"_blank"}
                 title="Schedule Mobile Consultation – Testriq QA Lab"
                 className="inline-flex items-center justify-center px-8 py-3 min-h-[44px] min-w-[44px] border border-[theme(color.brand.blue)] text-[theme(color.brand.blue)] font-semibold rounded-lg hover:bg-brand-blue hover:text-white transition-colors"
               >
@@ -159,7 +159,7 @@ const MobileFAQs: React.FC = () => {
               Direct line to mobile experts
             </p>
             <p className="text-[theme(color.brand.blue)] text-sm font-semibold mt-2">
-              (+91) 915-2929-343
+              <PhoneLinks />
             </p>
           </div>
 

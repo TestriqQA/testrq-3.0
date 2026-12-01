@@ -45,7 +45,7 @@ const ClientRatingSection = () => {
           <>
             Trusted by global startups and enterprises, Testriq is a leading QA
             outsourcing partner known for ISTQB certified experts, dependable{" "}
-            <Link href="blog/post/what-is-the-best-emerging-technology-to-learn-in-qa-support" className="text-[theme(color.brand.blue)] underline">
+            <Link href="/blog/post/what-is-the-best-emerging-technology-to-learn-in-qa-support" className="text-[theme(color.brand.blue)] underline">
               QA support
             </Link>
             , and consistent software quality across every project.
@@ -72,7 +72,9 @@ const ClientRatingSection = () => {
       clientName: "Loren De Camas",
       designation: "QA Lead at Canva",
       company: "Canva",
-      action: "canva-case-study",
+      // Was "canva-case-study" — no leading slash, so it resolved relative to
+      // whatever page this section was on, and then 301'd. Absolute, direct.
+      action: "/canva-design-platform",
       icon: (
         <Image
           title="Canva Logo"
@@ -205,7 +207,7 @@ const ClientRatingSection = () => {
         {/* Left Arrow */}
         <button
           onClick={prevSlide}
-          className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md hover:shadow-lg rounded-full p-3"
+          className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md hover:shadow-lg rounded-full p-3 cursor-pointer"
           aria-label="Previous Slide"
         >
           <FaChevronLeft />
@@ -261,7 +263,7 @@ const ClientRatingSection = () => {
         {/* Right Arrow */}
         <button
           onClick={nextSlide}
-          className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md hover:shadow-lg rounded-full p-3"
+          className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md hover:shadow-lg rounded-full p-3 cursor-pointer"
           aria-label="Next Slide"
         >
           <FaChevronRight />

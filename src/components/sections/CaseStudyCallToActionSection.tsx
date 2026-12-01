@@ -2,6 +2,8 @@ import Link from "next/link";
 import React from "react";
 
 import { FaRocket, FaPhone, FaEnvelope } from "react-icons/fa";
+import { BOOKING_URL } from "@/lib/booking";
+import PhoneLinks from "@/components/ui/PhoneLinks";
 
 const CaseStudyCallToActionSection: React.FC = () => {
   return (
@@ -26,7 +28,7 @@ const CaseStudyCallToActionSection: React.FC = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://calendar.app.google/uUHn8prcXbdqcvVb6"
+              <Link href={BOOKING_URL}
               target={ "_blank" }
               >
                 <button className="border-2 cursor-pointer border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[theme(color.brand.blue)] transition-colors">
@@ -46,12 +48,9 @@ const CaseStudyCallToActionSection: React.FC = () => {
               <p className="text-blue-100 mb-4">
                 Speak directly with our testing experts
               </p>
-              <a
-                href="tel:+1234567890"
-                className="text-white font-semibold hover:text-blue-200 transition-colors"
-              >
-                (+91) 915-2929-343
-              </a>
+              <span className="text-white font-semibold hover:text-blue-200 transition-colors">
+                <PhoneLinks />
+              </span>
             </div>
 
             <div className="text-center">
@@ -78,9 +77,11 @@ const CaseStudyCallToActionSection: React.FC = () => {
               <p className="text-blue-100 mb-4">
                 Begin your testing journey immediately
               </p>
-              <button className="text-white font-semibold hover:text-blue-200 transition-colors">
-                Get Free Quote
-              </button>
+              <Link href="/contact-us" className="inline-block">
+                <button className="text-white font-semibold hover:text-blue-200 transition-colors cursor-pointer">
+                  Get Free Quote
+                </button>
+              </Link>
             </div>
           </div>
 

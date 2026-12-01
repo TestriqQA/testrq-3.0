@@ -14,6 +14,20 @@ import * as queries from './sanity-queries';
 // GROQ round-trip is only paid once per 60s across all requests, even
 // though page-level rendering remains per-request.
 const BLOG_DATA_REVALIDATE_SECONDS = 60;
+
+// Fallbacks for posts and authors with no image in Sanity. Both were
+// `https://placehold.co/...`, which made a third party the og:image for every
+// post without a main image — an off-domain asset that can rate-limit or
+// disappear, is fetched by every social scraper, and needed placehold.co in
+// next.config's image remotePatterns to render at all.
+//
+// Root-relative on purpose. An absolute same-origin URL would ALSO need a
+// remotePatterns entry (www.testriq.com is not listed), whereas a local path
+// needs none — and `metadataBase` is set in both src/app/layout.tsx and
+// buildPageMetadata, so Next resolves the relative og:image to an absolute URL
+// in the rendered tag.
+export const PLACEHOLDER_AUTHOR_IMAGE = '/images/testriq_logo.webp';
+export const PLACEHOLDER_POST_IMAGE = '/OG/testriq-qa-lab-llp-og-img.webp';
 // Define the interfaces that your components expect
 export interface Category {
     id: string;
@@ -246,7 +260,7 @@ export function adaptSanityPost(sanityPost: any): Post {
         categoryColor,
         author: sanityPost.author?.name || 'Testriq Team',
         authorSlug: sanityPost.author?.slug?.current || undefined,
-        authorImage: sanityPost.author?.image ? sanityImage(sanityPost.author.image, { width: 60, height: 60 }) : 'https://placehold.co/60x60/png',
+        authorImage: sanityPost.author?.image ? sanityImage(sanityPost.author.image, { width: 60, height: 60 }) : PLACEHOLDER_AUTHOR_IMAGE,
         authorImageRaw: sanityPost.author?.image || null,
         authorBio: sanityPost.author?.bio || 'QA Expert',
         authorLinkedin: sanityPost.author?.linkedin || null,
@@ -260,7 +274,7 @@ export function adaptSanityPost(sanityPost: any): Post {
         dateISO: sanityPost.publishedAt || new Date().toISOString(),
         modifiedISO: sanityPost._updatedAt || new Date().toISOString(),
         readTime: estimateReadTime(sanityPost.body || sanityPost.excerpt),
-        image: sanityPost.mainImage ? sanityImage(sanityPost.mainImage, { width: 1200, quality: 90 }) : 'https://placehold.co/1200x675/png',
+        image: sanityPost.mainImage ? sanityImage(sanityPost.mainImage, { width: 1200, quality: 90 }) : PLACEHOLDER_POST_IMAGE,
         mainImage: sanityPost.mainImage || null,
         mainImageAlt: sanityPost.mainImage?.alt || sanityPost.title || '',
         mainImageTitle: sanityPost.mainImage?.title || '',
@@ -359,7 +373,7 @@ export async function sanityGetPostBySlug(slug: string, draft = false) {
     // Snapshot-first (Plan C) — only for published reads (draft mode must
     // always go live so editors see fresh unpublished changes).
     if (!draft) {
-        const snap = contentSnapshot.posts?.[slug];
+        const snap = snapshotDoc('posts', slug);
         if (snap) return adaptSanityPost(snap);
     }
 
@@ -445,9 +459,52 @@ import contentSnapshotRaw from './sanity-content-snapshot.json';
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const contentSnapshot = contentSnapshotRaw as any;
 
+/**
+ * Is the content snapshot allowed to answer this read?
+ *
+ * Only while the site is being built. That is the job the snapshot was created
+ * for — prerendering ~1,600 pages without making ~1,600 Sanity round trips —
+ * and it is the only job it should keep.
+ *
+ * At REQUEST time it must not answer, because the snapshot is a file baked into
+ * the bundle at build time and nothing can refresh it afterwards. Until
+ * 2026-11-02 these reads were snapshot-first unconditionally, so on Vercel
+ * (where the prebuild populates the file) every list on the site was frozen at
+ * the last deploy: a post published afterwards was missing from /blog, from its
+ * category and tag pages and from search, and an edited post served its old
+ * body — while the same post loaded correctly at its own URL, because a by-slug
+ * read misses the snapshot and falls through to live. Locally none of this
+ * showed, since the committed snapshot is deliberately empty and every read
+ * already fell through.
+ *
+ * Nothing is lost by going live at runtime. These fetches sit behind
+ * unstable_cache at 60s, so it is one GROQ query a minute across all traffic,
+ * and if Sanity is unreachable during revalidation Next keeps serving the last
+ * successfully rendered page — a better fallback than build-time content, since
+ * it is a render that actually worked.
+ *
+ * NEXT_PHASE is set to 'phase-production-build' by next build, including in its
+ * static workers; Next tests the same value internally.
+ */
+function snapshotIsAuthoritative(): boolean {
+    return process.env.NEXT_PHASE === 'phase-production-build';
+}
+
 function snapshotHasMap(field: string): boolean {
+    if (!snapshotIsAuthoritative()) return false;
     const v = contentSnapshot?.[field];
     return v && typeof v === 'object' && Object.keys(v).length > 0;
+}
+
+/**
+ * One document from a snapshot map, or null when the snapshot may not answer.
+ * Use this for by-slug reads instead of indexing contentSnapshot directly, so
+ * they observe the same build-only rule as the list reads.
+ */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function snapshotDoc(field: string, key: string): any | null {
+    if (!snapshotIsAuthoritative()) return null;
+    return contentSnapshot?.[field]?.[key] ?? null;
 }
 
 export async function sanityGetAllPostSlugs(): Promise<string[]> {
@@ -496,7 +553,7 @@ function adaptSanityAuthor(raw: any): Author {
 
 export async function sanityGetAuthorBySlug(slug: string): Promise<Author | null> {
     // Snapshot-first (Plan C)
-    const snap = contentSnapshot.authors?.[slug];
+    const snap = snapshotDoc('authors', slug);
     if (snap) return adaptSanityAuthor(snap);
 
     try {
@@ -635,7 +692,7 @@ const fetchCategoryDataRaw = unstable_cache(
 
 export async function sanityGetAdaptedCategoryData(categorySlug: string) {
     // Snapshot-first (Plan C) via denormalized index
-    const snapCat = contentSnapshot.categories?.[categorySlug];
+    const snapCat = snapshotDoc('categories', categorySlug);
     if (snapCat) {
         const slugList: string[] = contentSnapshot.indexes?.postsByCategory?.[categorySlug] || [];
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -722,7 +779,7 @@ const fetchTagDataRaw = unstable_cache(
 
 export async function sanityGetPostsByTag(tagSlug: string) {
     // Snapshot-first (Plan C) via denormalized index
-    const snapTag = contentSnapshot.tags?.[tagSlug];
+    const snapTag = snapshotDoc('tags', tagSlug);
     if (snapTag) {
         const slugList: string[] = contentSnapshot.indexes?.postsByTag?.[tagSlug] || [];
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -837,6 +894,11 @@ export interface CaseStudy {
     duration: string;
     description: string;
     image: string;
+    /**
+     * Optional editor-uploaded gallery (Sanity `gallery` field, max 5).
+     * Empty array when nothing was uploaded — the UI renders no row at all.
+     */
+    gallery: { url: string; alt: string; width?: number; height?: number }[];
     metadata: {
         title: string;
         description: string;
@@ -926,11 +988,14 @@ export interface CaseStudy {
         link: string;
     }[];
     testimonial: {
+        /** False only when an editor switched the section off in Studio. */
+        show: boolean;
         quote: string;
         author: string;
         role: string;
         company: string;
-        rating: number;
+        /** undefined when no rating was given — distinct from a rating of 0. */
+        rating?: number;
     };
     timeline: {
         phase: string;
@@ -954,6 +1019,21 @@ export function adaptSanityCaseStudy(raw: any): CaseStudy {
         duration: raw.duration || '',
         description: raw.description || '',
         image: raw.image || '',
+        // Capped at 5 here as well as in the Studio validation: a document
+        // saved before that rule existed could still carry more. Entries
+        // without a resolved asset URL are dropped rather than rendered broken.
+        gallery: Array.isArray(raw.gallery)
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            ? (raw.gallery as any[])
+                .filter((g) => g && typeof g.url === 'string' && g.url.length > 0)
+                .slice(0, 5)
+                .map((g) => ({
+                    url: g.url as string,
+                    alt: typeof g.alt === 'string' ? g.alt : '',
+                    width: typeof g.width === 'number' ? g.width : undefined,
+                    height: typeof g.height === 'number' ? g.height : undefined,
+                }))
+            : [],
         // F-60.1 cleanup — legacy `seoMetadata` fallback paths dropped now
         // that all case studies have been migrated to `seo` (seoFields shape)
         // + sibling `openGraph` / `twitter` fields. Migration verified.
@@ -1051,11 +1131,22 @@ export function adaptSanityCaseStudy(raw: any): CaseStudy {
             (t: any) => ({ name: t.name || '', link: t.link || '#' })
         ),
         testimonial: {
+            // `!== false` rather than `=== true`: case studies published before
+            // the `show` field existed store no value, and those must keep
+            // rendering. Only an explicit switch-off hides the section.
+            show: raw.testimonial?.show !== false,
             quote: raw.testimonial?.quote || '',
             author: raw.testimonial?.author || '',
             role: raw.testimonial?.role || '',
             company: raw.testimonial?.company || '',
-            rating: raw.testimonial?.rating || 5,
+            // Was `|| 5`, which turned "no rating given" into five filled stars
+            // on the page and a 5-star Review in the page's JSON-LD — a rating
+            // no client had actually given. undefined now means no rating, and
+            // both the stars and the Review's reviewRating are omitted.
+            rating:
+                typeof raw.testimonial?.rating === 'number' && raw.testimonial.rating > 0
+                    ? raw.testimonial.rating
+                    : undefined,
         },
         timeline: (raw.timeline || []).map(
             // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -1093,7 +1184,7 @@ export async function sanityGetAllCaseStudies(): Promise<CaseStudy[]> {
 
 export async function sanityGetCaseStudyBySlug(slug: string): Promise<CaseStudy | null> {
     // Snapshot-first (Plan C)
-    const snap = contentSnapshot.caseStudies?.[slug];
+    const snap = snapshotDoc('caseStudies', slug);
     if (snap) return adaptSanityCaseStudy(snap);
 
     try {
@@ -1103,6 +1194,32 @@ export async function sanityGetCaseStudyBySlug(slug: string): Promise<CaseStudy 
         console.error('Sanity live case-study-by-slug fetch failed:', err);
         return null;
     }
+}
+
+/**
+ * Case-study slugs straight from Sanity, never the snapshot.
+ *
+ * For generateStaticParams in app/[slug], which runs at build time only — the
+ * one place where a live round trip is both affordable and the correct
+ * freshness. The snapshot-backed function below is right for request-path
+ * reads, but using it to decide which pages exist means the build can only
+ * know about case studies that were present the last time someone ran
+ * `npm run sanity:snapshot`. That file had gone five months stale once
+ * already, and now that app/[slug] sets dynamicParams = false (DEV-12), a slug
+ * missing from the build list is a 404 rather than an on-demand render.
+ *
+ * Falls back to the snapshot if Sanity is unreachable during the build, so a
+ * network blip degrades to the old behaviour instead of emptying the site.
+ */
+export async function sanityGetAllCaseStudySlugsLive(): Promise<string[]> {
+    try {
+        const live = await client.fetch<string[]>(queries.caseStudySlugsQuery);
+        if (live && live.length > 0) return live;
+        console.warn('Live case-study slug query returned nothing; falling back to the snapshot.');
+    } catch (err) {
+        console.warn('Live case-study slug query failed during build; falling back to the snapshot.', err);
+    }
+    return buildSnapshot.caseStudySlugs ?? [];
 }
 
 export async function sanityGetAllCaseStudySlugs(): Promise<string[]> {
@@ -1212,7 +1329,7 @@ export async function sanityGetAllJobOpenings(): Promise<SanityJobOpening[]> {
 
 export async function sanityGetJobOpeningBySlug(slug: string): Promise<SanityJobOpening | null> {
     // Snapshot-first (Plan C)
-    const snap = contentSnapshot.jobs?.[slug];
+    const snap = snapshotDoc('jobs', slug);
     if (snap) return adaptSanityJobPosting(snap, 0);
 
     try {
