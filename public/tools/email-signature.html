@@ -3,11 +3,18 @@
 
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Testriq Email Signature Generator</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: Arial, sans-serif;
       background: #f4f7fa;
+      color: #333;
+      margin: 0;
       padding: 30px;
     }
 
@@ -23,17 +30,29 @@
     h1 {
       color: #25a8e0;
       text-align: center;
-      margin-bottom: 10px;
+      margin: 0 0 10px;
     }
 
-    input {
-      width: 100%;
-      padding: 10px;
-      margin: 8px 0 16px;
-      border: 1px solid #ddd;
-      border-radius: 4px;
-      font-size: 14px;
-      box-sizing: border-box;
+    h2 {
+      font-size: 18px;
+      color: #333;
+      margin: 0;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #555;
+      margin: 0 0 24px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 20px;
+    }
+
+    .field-wide {
+      grid-column: 1 / -1;
     }
 
     label {
@@ -41,51 +60,173 @@
       color: #333;
     }
 
+    .optional {
+      font-weight: normal;
+      color: #555;
+      font-size: 13px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="url"] {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 16px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #25a8e0;
+      box-shadow: 0 0 0 3px rgba(37, 168, 224, 0.15);
+    }
+
+    input.invalid {
+      border-color: #d93025;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: normal;
+      margin: 0 0 8px;
+      cursor: pointer;
+    }
+
+    .checkbox input {
+      width: 16px;
+      height: 16px;
+      accent-color: #25a8e0;
+    }
+
     button {
       background: #25a8e0;
       color: white;
-      padding: 14px 32px;
       border: none;
       border-radius: 6px;
       cursor: pointer;
-      font-size: 16px;
       font-weight: bold;
+      font-family: inherit;
     }
 
     button:hover {
       background: #1e88b8;
     }
 
-    .preview-box {
-      margin-top: 30px;
+    .preview-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0 12px;
+    }
+
+    .device-toggle {
+      display: inline-flex;
+      border: 1px solid #25a8e0;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .device-toggle button {
+      background: white;
+      color: #25a8e0;
+      border-radius: 0;
+      padding: 8px 16px;
+      font-size: 14px;
+    }
+
+    .device-toggle button.active {
+      background: #25a8e0;
+      color: white;
+    }
+
+    .preview-stage {
       padding: 20px;
       background: #f9f9f9;
       border: 2px dashed #25a8e0;
       border-radius: 8px;
-      display: none;
+      overflow-x: auto;
     }
 
-    .success {
-      color: #25a8e0;
-      font-weight: bold;
-      font-size: 18px;
-      margin-bottom: 10px;
+    .signature-frame {
+      background: white;
+      padding: 20px;
+      border: 1px solid #eee;
+      border-radius: 6px;
+      margin: 0 auto;
+      transition: max-width 0.25s ease;
+    }
+
+    .signature-frame.mobile {
+      max-width: 360px;
+      padding: 16px 12px;
+      border: 8px solid #333;
+      border-radius: 24px;
+    }
+
+    .form-error {
+      color: #d93025;
       text-align: center;
+      font-size: 14px;
+      min-height: 20px;
+      margin: 12px 0 0;
     }
 
     .copy-btn {
-      background: #25a8e0;
-      color: white;
-      padding: 12px 30px;
+      padding: 14px 32px;
       font-size: 16px;
-      margin: 20px auto;
+      margin: 8px auto 0;
       display: block;
-      width: fit-content;
-      border-radius: 6px;
     }
 
-    .copy-btn:hover {
+    .copy-btn.copied {
       background: #1e88b8;
+    }
+
+    .steps {
+      margin: 24px 0 0;
+      padding: 16px 16px 16px 36px;
+      background: #f4f7fa;
+      border-radius: 8px;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .steps strong {
+      color: #333;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px;
+      }
+
+      .container {
+        padding: 18px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .preview-stage {
+        padding: 10px;
+      }
+
+      .signature-frame {
+        padding: 12px;
+      }
+
+      .copy-btn {
+        width: 100%;
+      }
     }
   </style>
 </head>
@@ -93,137 +234,259 @@
 <body>
   <div class="container">
     <h1>testriq Email Signature Generator</h1>
-    <p style="text-align:center;color:#555;">Fill details → Generate → Click blue button to copy formatted signature</p>
+    <p class="subtitle">Fill in your details. The preview updates as you type. Then copy it and paste it into Gmail.</p>
 
-    <label>Full Name</label>
-    <input type="text" id="name" placeholder="Enter Your Name">
-    <label>Designation</label>
-    <input type="text" id="title" placeholder="Enter Your Designation">
-    <label>Mobile</label>
-    <input type="text" id="mobile" placeholder="+91 70395 50278">
-    <label>Email</label>
-    <input type="text" id="email" placeholder="Your Business Email">
-    <label>LinkedIn URL</label>
-    <input type="text" id="linkedin" placeholder="https://www.linkedin.com/in/yourprofile">
-
-    <br><br>
-    <button onclick="generateSignature()">Generate Signature</button>
-
-    <div id="preview" class="preview-box">
-      <div class="success">Your signature is ready!</div>
-      <div id="signature-preview" style="background:white; padding:20px; border:1px solid #eee; border-radius:6px;">
+    <form class="form-grid" id="signature-form" autocomplete="on" onsubmit="return false;">
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter Your Name" autocomplete="name">
       </div>
+      <div>
+        <label for="title">Designation</label>
+        <input type="text" id="title" placeholder="Enter Your Designation" autocomplete="organization-title">
+      </div>
+      <div>
+        <label for="mobile">Mobile</label>
+        <input type="tel" id="mobile" placeholder="+91 70395 50278" autocomplete="tel">
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your Business Email" autocomplete="email">
+      </div>
+      <div class="field-wide">
+        <label for="linkedin">LinkedIn URL <span class="optional">(optional)</span></label>
+        <input type="url" id="linkedin" placeholder="https://www.linkedin.com/in/yourprofile">
+      </div>
+      <label class="checkbox field-wide">
+        <input type="checkbox" id="cta" checked>
+        Show the "Book a Free Consultation" button
+      </label>
+    </form>
 
-      <button class="copy-btn" id="copyButton">
-        Copy Formatted Signature (Click Here)
-      </button>
-
-      <p style="margin:15px 0 0; font-size:14px; text-align:center;">
-        After clicking → go to Gmail → Settings → Signature → Ctrl+V
-      </p>
+    <div class="preview-head">
+      <h2>Live Preview</h2>
+      <div class="device-toggle" role="group" aria-label="Preview size">
+        <button type="button" data-device="desktop" class="active" aria-pressed="true">Desktop</button>
+        <button type="button" data-device="mobile" aria-pressed="false">Mobile</button>
+      </div>
     </div>
+
+    <div class="preview-stage">
+      <div class="signature-frame" id="signature-frame">
+        <div id="signature-preview"></div>
+      </div>
+    </div>
+
+    <p class="form-error" id="form-error" role="alert"></p>
+    <button type="button" class="copy-btn" id="copyButton">Copy Signature</button>
+
+    <ol class="steps">
+      <li>Click <strong>Copy Signature</strong>.</li>
+      <li>In Gmail, open <strong>Settings → See all settings → General → Signature → Create new</strong>.</li>
+      <li>Paste with <strong>Ctrl+V</strong> (<strong>Cmd+V</strong> on Mac), then choose it under <strong>Signature defaults</strong> for new emails and replies.</li>
+      <li>Scroll down and click <strong>Save Changes</strong>.</li>
+    </ol>
   </div>
 
   <script>
-    const LOGO_URL = "https://www.testriq.com/signatures/icons/testriq-logo.webp";
+    // Email signature assets must be absolute URLs on the live site. The logo stays an opaque
+    // white-background PNG: Gmail drops the alpha channel of transparent WebP logos, which shows a black box.
+    const LOGO_URL = "https://www.testriq.com/signatures/icons/testriq-logo.png";
+    const ICON_BASE = "https://www.testriq.com/signatures/icons/v2";
+    const CONTACT_URL = "https://www.testriq.com/contact-us";
+    const ADDRESS = "Office #2, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401107";
+    const WEBSITES = ["www.testriq.com", "www.cinutedigital.com", "www.cinute.digital", "www.cinuteinfomedia.com"];
+    const CREDENTIALS = ["ISO 9001", "ISO 27001", "ISTQB Certified Engineers"];
+    const DISCLAIMER = "This email and any attachments are confidential and intended solely for the use of the individual or entity to whom they are addressed. If you have received this email in error, please notify the sender immediately by replying to this email and then delete it from your system. Any views or opinions expressed in this email are solely those of the author and do not necessarily represent those of TESTRIQ QA Lab. The recipient is responsible for checking this email and any attachments for the presence of viruses. TESTRIQ QA Lab accepts no liability for any damage caused by any virus transmitted by this email. Unauthorized use, dissemination, forwarding, printing, or copying of this email is strictly prohibited.";
+    const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    const icons = {
-      name: `<img src="https://www.testriq.com/signatures/icons/name.png" width="20" height="20" alt="" style="vertical-align:middle;margin-right:8px;">`,
-      designation: `<img src="https://www.testriq.com/signatures/icons/designation.png" width="20" height="20" alt="" style="vertical-align:middle;margin-right:8px;">`,
-      phone: `<img src="https://www.testriq.com/signatures/icons/phone.png" width="20" height="20" alt="" style="vertical-align:middle;margin-right:8px;">`,
-      email: `<img src="https://www.testriq.com/signatures/icons/email.png" width="20" height="20" alt="" style="vertical-align:middle;margin-right:8px;">`,
-      address: `<img src="https://www.testriq.com/signatures/icons/address.png" width="20" height="20" alt="" style="vertical-align:middle;margin-right:8px;">`,
-      linkedin: `<img src="https://www.testriq.com/signatures/icons/linkedin.png" width="20" height="20" alt="" style="vertical-align:middle;margin-right:8px;">`,
-      globe: `<img src="https://www.testriq.com/signatures/icons/globe.png" width="20" height="20" alt="" style="vertical-align:middle;margin-right:8px;">`
-    };
+    const escapeHtml = (value) => value.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-    function generateSignature() {
-      const name = document.getElementById('name').value.trim() || "Your Name";
-      const title = document.getElementById('title').value.trim() || "Your Designation";
-      const mobile = document.getElementById('mobile').value.trim() || "+91 ";
-      const email = document.getElementById('email').value.trim() || "your.email@testriq.com";
-      let linkedin = document.getElementById('linkedin').value.trim() || "https://linkedin.com/in/yourprofile";
+    function readForm() {
+      const value = (id) => document.getElementById(id).value.trim();
+      let linkedin = value('linkedin');
+      if (linkedin && !/^https?:\/\//i.test(linkedin)) linkedin = `https://${linkedin}`;
 
-      // Extract clean URL for display (removes https://www. if present)
-      const displayLinkedin = linkedin
-        .replace(/^https?:\/\//, '')
-        .replace(/^www\./, '')
-        .replace(/\/+$/, '');
+      return {
+        name: value('name'),
+        title: value('title'),
+        mobile: value('mobile'),
+        email: value('email'),
+        linkedin,
+        // Display form without protocol, "www.", query string or trailing slash.
+        linkedinLabel: linkedin.replace(/^https?:\/\//i, '').replace(/^www\./i, '').replace(/[?#].*$/, '').replace(/\/+$/, ''),
+        showCta: document.getElementById('cta').checked
+      };
+    }
 
-      const signatureHTML = `
-<table cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:600px;font-family:Arial,sans-serif;font-size:14px;color:#333333;">
-  <tr>
-    <td style="padding-bottom:20px;">
-      <table cellpadding="0" cellspacing="0" border="0" width="100%">
-        <tr>
-          <td valign="middle" style="padding-right:15px;width:180px;">
-            <img src="${LOGO_URL}" alt="testriq" width="180" style="display:block;border:0;height:auto;max-width:100%;">
-          </td>
-          <td width="2" bgcolor="#25a8e0"></td>
-          <td valign="middle" style="padding-left:15px;line-height:1.9;">
-            <strong style="font-size:16px;color:#000000;">${icons.name}${name}</strong><br>
-            <span style="color:#25a8e0;font-weight:bold;">${icons.designation}${title}</span><br>
-            <span>${icons.phone}<a href="tel:${mobile.replace(/[^0-9+]/g, '')}" style="color:#25a8e0;text-decoration:none;">${mobile}</a></span><br>
-            <span>${icons.email}<a href="mailto:${email}" style="color:#25a8e0;text-decoration:none;">${email}</a></span><br>
-            <span>${icons.linkedin}<a href="${linkedin}" style="color:#25a8e0;text-decoration:none;">${displayLinkedin}</a></span><br>
-            <span>${icons.address}Office #2, 2nd Floor, Ashley Tower, Kanakia Road, Vagad Nagar, Beverly Park, Mira Road, Mira Bhayandar, Mumbai, Maharashtra 401107</span>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
+    function icon(name) {
+      return `<img src="${ICON_BASE}/${name}.png" width="16" height="16" alt="" style="display:block;border:0;width:16px;height:16px;">`;
+    }
 
-  <!-- Top blue line -->
-  <tr><td bgcolor="#25a8e0" height="2" style="line-height:0;font-size:0;">&nbsp;</td></tr>
+    function contactRow(iconName, content) {
+      return `<tr><td valign="top" width="24" style="width:24px;padding:3px 0 0;">${icon(iconName)}</td>` +
+        `<td style="padding:1px 0 4px;font-size:13px;line-height:1.5;color:#333333;word-break:break-word;overflow-wrap:anywhere;">${content}</td></tr>`;
+    }
 
-  <!-- Websites – perfectly wrapped, no broken domains -->
-  <tr>
-    <td style="padding:0 0;font-size:14px;color:#25a8e0;">
-      <table cellpadding="0" cellspacing="0" border="0" width="100%">
-        <tr>
-          <td style="white-space:nowrap;">${icons.globe}</td>
-          <td style="overflow-wrap:anywhere;word-break:normal;">
-            <a href="https://www.testriq.com" style="color:#25a8e0;text-decoration:none;white-space:nowrap;">www.testriq.com</a>
-            <span style="color:#000000;">|</span>
-            <a href="https://www.cinutedigital.com" style="color:#25a8e0;text-decoration:none;white-space:nowrap;">www.cinutedigital.com</a>
-            <span style="color:#000000;">|</span>
-            <a href="https://www.cinute.digital" style="color:#25a8e0;text-decoration:none;white-space:nowrap;">www.cinute.digital</a>
-            <span style="color:#000000;">|</span>
-            <a href="https://www.cinuteinfomedia.com" style="color:#25a8e0;text-decoration:none;white-space:nowrap;">www.cinuteinfomedia.com</a>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
+    // Layout notes: Gmail strips <style> and media queries from signatures, so the signature is responsive
+    // without them. Side-by-side blocks are inline-block divs with a max-width; when the email is narrower
+    // than both blocks they wrap onto separate lines. Keep no whitespace between those divs, or the gap can
+    // force an early wrap.
+    function buildSignature(data) {
+      const name = escapeHtml(data.name || "Your Name");
+      const title = escapeHtml(data.title || "Your Designation");
+      const email = escapeHtml(data.email || "your.email@testriq.com");
+      const mobileDigits = data.mobile.replace(/[^0-9+]/g, '');
+      const link = 'style="color:#25a8e0;text-decoration:none;"';
 
-  <!-- Bottom blue line -->
-  <tr><td bgcolor="#25a8e0" height="2" style="line-height:0;font-size:0;">&nbsp;</td></tr>
-</table>
+      let contacts = '';
+      if (mobileDigits.replace('+', '')) {
+        contacts += contactRow('phone', `<a href="tel:${mobileDigits}" ${link}>${escapeHtml(data.mobile)}</a>`);
+      }
+      contacts += contactRow('email', `<a href="mailto:${email}" ${link}>${email}</a>`);
+      if (data.linkedin) {
+        contacts += contactRow('linkedin', `<a href="${escapeHtml(data.linkedin)}" ${link}>${escapeHtml(data.linkedinLabel)}</a>`);
+      }
+      contacts += contactRow('address', ADDRESS);
 
-<table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-top:15px;font-size:12px;color:#605757;line-height:1.5;font-style:italic;">
-  <tr>
-    <td style="padding:10px 0;">
-      This email and any attachments are confidential and intended solely for the use of the individual or entity to whom they are addressed. If you have received this email in error, please notify the sender immediately by replying to this email and then delete it from your system. Any views or opinions expressed in this email are solely those of the author and do not necessarily represent those of TESTRIQ QA Lab. The recipient is responsible for checking this email and any attachments for the presence of viruses. TESTRIQ QA Lab accepts no liability for any damage caused by any virus transmitted by this email. Unauthorized use, dissemination, forwarding, printing, or copying of this email is strictly prohibited.
-    </td>
-  </tr>
-</table>`;
+      const credentials = CREDENTIALS.map((item) =>
+        `<span style="display:inline-block;margin:0 6px 6px 0;padding:2px 9px;border:1px solid #25a8e0;border-radius:12px;font-size:11px;line-height:1.5;font-weight:bold;color:#25a8e0;white-space:nowrap;">${item}</span>`
+      ).join('');
 
-      document.getElementById('signature-preview').innerHTML = signatureHTML;
-      document.getElementById('preview').style.display = 'block';
+      const cta = data.showCta
+        ? `<div style="display:inline-block;vertical-align:middle;padding:0 0 6px;">` +
+            `<a href="${CONTACT_URL}" style="display:inline-block;padding:8px 16px;background-color:#25a8e0;border-radius:4px;color:#ffffff;font-size:13px;font-weight:bold;line-height:1.4;text-decoration:none;white-space:nowrap;">Book a Free Consultation &#8594;</a>` +
+          `</div>`
+        : '';
 
-      const copyButton = document.getElementById('copyButton');
-      copyButton.onclick = function () {
+      // The separator stays with the link before it, so a wrapped line never starts with "|".
+      const websites = WEBSITES.map((site, i) =>
+        `<span style="white-space:nowrap;"><a href="https://${site}" ${link}>${site}</a>` +
+        (i < WEBSITES.length - 1 ? `&nbsp;<span style="color:#000000;">|</span>` : '') + `</span>`
+      ).join(' ');
+
+      const blueLine = `<tr><td height="2" bgcolor="#25a8e0" style="height:2px;font-size:0;line-height:0;background-color:#25a8e0;">&nbsp;</td></tr>`;
+
+      return `<table cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#ffffff" style="width:100%;max-width:600px;background-color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#333333;">` +
+        `<tr><td style="padding:0 0 14px;">` +
+          `<div style="display:inline-block;vertical-align:middle;width:100%;max-width:200px;padding:0 0 12px;">` +
+            `<a href="https://www.testriq.com" style="text-decoration:none;"><img src="${LOGO_URL}" alt="testriq" width="180" height="49" style="display:block;border:0;width:180px;height:auto;max-width:100%;"></a>` +
+            `<div style="padding:6px 0 0;font-size:11px;line-height:1.4;color:#605757;letter-spacing:0.3px;">Software Testing &amp; QA Services</div>` +
+          `</div>` +
+          `<div style="display:inline-block;vertical-align:middle;width:100%;max-width:390px;">` +
+            `<table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td style="border-left:2px solid #25a8e0;padding:0 0 0 14px;">` +
+              `<div style="font-size:18px;font-weight:bold;line-height:1.3;color:#000000;">${name}</div>` +
+              `<div style="padding:2px 0 8px;font-size:14px;font-weight:bold;line-height:1.4;color:#25a8e0;">${title}</div>` +
+              `<table cellpadding="0" cellspacing="0" border="0" width="100%">${contacts}</table>` +
+            `</td></tr></table>` +
+          `</div>` +
+        `</td></tr>` +
+        blueLine +
+        `<tr><td style="padding:12px 0 4px;">` +
+          `<div style="display:inline-block;vertical-align:middle;width:100%;max-width:340px;">${credentials}</div>` +
+          cta +
+        `</td></tr>` +
+        `<tr><td style="padding:0 0 10px;">` +
+          `<table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>` +
+            `<td valign="top" width="24" style="width:24px;padding:4px 0 0;">${icon('globe')}</td>` +
+            `<td style="font-size:13px;line-height:1.8;color:#25a8e0;">${websites}</td>` +
+          `</tr></table>` +
+        `</td></tr>` +
+        blueLine +
+        `</table>` +
+        `<table cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#ffffff" style="width:100%;max-width:600px;background-color:#ffffff;font-family:Arial,Helvetica,sans-serif;">` +
+        `<tr><td style="padding:10px 0;font-size:11px;line-height:1.5;font-style:italic;color:#605757;">${DISCLAIMER}</td></tr>` +
+        `</table>`;
+    }
+
+    function buildPlainText(data) {
+      return [
+        data.name,
+        data.title,
+        data.mobile,
+        data.email,
+        data.linkedin,
+        ADDRESS,
+        WEBSITES.join(' | ')
+      ].filter(Boolean).join('\n');
+    }
+
+    function renderPreview() {
+      document.getElementById('signature-preview').innerHTML = buildSignature(readForm());
+    }
+
+    function validate(data) {
+      const missing = [];
+      const markInvalid = (id, invalid) => document.getElementById(id).classList.toggle('invalid', invalid);
+
+      markInvalid('name', !data.name);
+      if (!data.name) missing.push('full name');
+      markInvalid('title', !data.title);
+      if (!data.title) missing.push('designation');
+      const emailInvalid = !EMAIL_PATTERN.test(data.email);
+      markInvalid('email', emailInvalid);
+      if (emailInvalid) missing.push('a valid email');
+
+      return missing.length ? `Please add your ${new Intl.ListFormat('en').format(missing)} before copying.` : '';
+    }
+
+    // Writes the exact signature HTML to the clipboard. Falls back to copying the rendered preview where
+    // the async Clipboard API with HTML is unavailable.
+    async function copySignature() {
+      const data = readForm();
+      const error = validate(data);
+      const errorEl = document.getElementById('form-error');
+      errorEl.textContent = error;
+      if (error) return;
+
+      renderPreview();
+      try {
+        await navigator.clipboard.write([new ClipboardItem({
+          'text/html': new Blob([buildSignature(data)], { type: 'text/html' }),
+          'text/plain': new Blob([buildPlainText(data)], { type: 'text/plain' })
+        })]);
+      } catch (err) {
         const range = document.createRange();
-        range.selectNode(document.getElementById('signature-preview'));
+        range.selectNodeContents(document.getElementById('signature-preview'));
         const selection = window.getSelection();
         selection.removeAllRanges();
         selection.addRange(range);
-        document.execCommand('copy');
+        const copied = document.execCommand('copy');
         selection.removeAllRanges();
-        copyButton.textContent = "Copied! Paste in Gmail/Outlook";
-        setTimeout(() => copyButton.textContent = "Copy Formatted Signature (Click Here)", 2000);
-      };
+        if (!copied) {
+          errorEl.textContent = 'Copy failed. Select the preview, then press Ctrl+C.';
+          return;
+        }
+      }
+
+      const copyButton = document.getElementById('copyButton');
+      copyButton.textContent = 'Copied! Paste it in Gmail or Outlook';
+      copyButton.classList.add('copied');
+      setTimeout(() => {
+        copyButton.textContent = 'Copy Signature';
+        copyButton.classList.remove('copied');
+      }, 2500);
     }
+
+    document.getElementById('signature-form').addEventListener('input', (event) => {
+      event.target.classList.remove('invalid');
+      document.getElementById('form-error').textContent = '';
+      renderPreview();
+    });
+
+    document.querySelectorAll('.device-toggle button').forEach((button) => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.device-toggle button').forEach((b) => {
+          b.classList.toggle('active', b === button);
+          b.setAttribute('aria-pressed', String(b === button));
+        });
+        document.getElementById('signature-frame').classList.toggle('mobile', button.dataset.device === 'mobile');
+      });
+    });
+
+    document.getElementById('copyButton').addEventListener('click', copySignature);
+
+    renderPreview();
   </script>
 </body>
 
