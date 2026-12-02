@@ -66,11 +66,9 @@ export const SERVICE_DIRECT_ANSWERS: Readonly<Record<string, ServiceDirectAnswer
         answer:
             "An architecture inspection reviews how your system is put together, rather than whether a feature works. Testriq examines cloud-native and legacy designs for the structural weaknesses behind rising maintenance costs and performance bottlenecks, then reports what to change so the system can scale and keep evolving.",
     },
-    "automation-testing-services": {
-        question: "What is automation testing?",
-        answer:
-            "Automation testing replaces repeated manual checks with scripted suites that run on every build. Testriq builds frameworks aligned to ISO 29119-5:2024 — maintainable, self-healing and sized for micro-service estates — so a suite stays trustworthy as the product changes instead of decaying into flaky tests nobody believes.",
-    },
+    // automation-testing-services removed (Batch 1 brief, Dec 2026): the
+    // "What is automation testing?" definition belongs in the blog, and the
+    // page now opens with a buyer-first hero instead.
     "azure-testing-services": {
         question: "What is Azure testing?",
         answer:

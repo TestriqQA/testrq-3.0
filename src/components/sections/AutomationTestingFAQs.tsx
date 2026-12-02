@@ -1,92 +1,65 @@
 "use client";
 
+// Section J of /automation-testing-services. The questions and answers come
+// from ../../app/(services)/automation-testing-services/faqs.ts, which also
+// feeds the page's FAQPage JSON-LD — edit them there, not here.
 import Link from "next/link";
 import React, { useState } from "react";
 import { FaChevronDown, FaChevronUp } from "react-icons/fa";
 
-const AutomationTestingFAQs: React.FC = () => {
+interface AutomationTestingFAQsProps {
+  faqs: { question: string; answer: string }[];
+}
+
+const AutomationTestingFAQs: React.FC<AutomationTestingFAQsProps> = ({ faqs }) => {
   const [openFAQ, setOpenFAQ] = useState<number | null>(0);
-
-  const faqs = [
-    {
-      question: "What is the difference between Manual and Automation testing in 2026?",
-      answer:
-        (<>By 2026, the line is clear: Automation testing handles repetitive, data-heavy regression and cross-browser suites, while <Link href="/manual-testing-services" className="text-brand-blue underline">manual experts</Link> focus on UX, exploratory testing, and complex edge cases that require human intuition.</>),
-    },
-    {
-      question: "Why is ISO 29119-5:2024 important for my business?",
-      answer:
-        (<> <Link href="/qa-documentation-services" className="text-brand-blue underline">ISO 29119-5</Link> is the international standard for test automation. Adherence ensures your QA process is globally recognized, scalable, and follows a structured framework that reduces long-term maintenance costs.</>),
-    },
-    {
-      question: "How do you calculate automation ROI for micro-services?",
-      answer:
-        "We measure ROI by tracking the reduction in code-to-release time and the decrease in defect leakage. For micro-services, we specifically focus on how automation reduces the complexity of integration and data-flow validation.",
-    },
-    {
-      question: "Can you integrate automation with our existing CI/CD pipelines?",
-      answer:
-        (<>Absolutely. Our engineers are experts in Jenkins, GitLab CI, Azure DevOps, and GitHub Actions. We implement a &apos;Shift-Left&apos; approach, ensuring that every code commit triggers automated smoke and <Link href="/regression-testing" className="text-brand-blue underline">regression tests</Link>.</>),
-    },
-  ];
-
-  const toggleFAQ = (index: number) => {
-    setOpenFAQ(openFAQ === index ? null : index);
-  };
 
   return (
     <section className="py-16 px-8 md:px-12 lg:px-24 bg-white">
       <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-16">
-          <div className="inline-flex items-center bg-brand-blue gap-2 text-white px-3 py-2 rounded-full mb-5">
-            <span className="text-sm">● Frequently Asked Questions</span>
-          </div>
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
             Frequently Asked <span className="text-brand-blue">Questions</span>
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Get answers to common questions about our Automation testing
-            services, processes, and how we can help ensure your software
-            delivers exceptional quality and performance.
-          </p>
         </div>
 
         <div className="space-y-4">
-          {faqs.map((faq, index) => (
-            <div
-              key={index}
-              className="bg-gray-50 rounded-2xl overflow-hidden hover:shadow-lg transition-all duration-300"
-            >
-              <button
-                onClick={() => toggleFAQ(index)}
-                className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-300 cursor-pointer"
-              >
-                <h3 className="text-lg font-semibold text-gray-900 pr-4">
-                  {faq.question}
-                </h3>
-                <div className="flex-shrink-0">
-                  {openFAQ === index ? (
-                    <FaChevronUp className="text-brand-blue text-xl" />
-                  ) : (
-                    <FaChevronDown className="text-gray-400 text-xl" />
-                  )}
-                </div>
-              </button>
-
+          {faqs.map((faq, index) => {
+            const open = openFAQ === index;
+            return (
               <div
-                className={`overflow-hidden transition-all duration-300 ${openFAQ === index
-                  ? "max-h-96 opacity-100"
-                  : "max-h-0 opacity-0"
-                  }`}
+                key={faq.question}
+                className="bg-gray-50 rounded-2xl overflow-hidden hover:shadow-lg transition-all duration-300"
               >
-                <div className="px-8 pb-6">
+                <button
+                  onClick={() => setOpenFAQ(open ? null : index)}
+                  aria-expanded={open}
+                  className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-300 cursor-pointer"
+                >
+                  <h3 className="text-lg font-semibold text-gray-900 pr-4">
+                    {faq.question}
+                  </h3>
+                  <span className="flex-shrink-0">
+                    {open ? (
+                      <FaChevronUp className="text-brand-blue text-xl" />
+                    ) : (
+                      <FaChevronDown className="text-gray-400 text-xl" />
+                    )}
+                  </span>
+                </button>
+
+                {/* Always in the DOM (hidden when closed) so the answer text is
+                    in the server HTML that the FAQPage markup describes. */}
+                <div className="px-8 pb-6" hidden={!open}>
                   <p className="text-gray-600 leading-relaxed">{faq.answer}</p>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
+        {/* Restored from the previous version of this section at the team's
+            request. */}
         <div className="text-center mt-16">
           <div className="bg-gradient-to-r from-blue-50 to-green-50 p-8 rounded-2xl">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">
@@ -98,10 +71,11 @@ const AutomationTestingFAQs: React.FC = () => {
               benefit your project.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact-us">
-                <button className="border-2 cursor-pointer border-brand-blue text-brand-blue px-8 py-3 rounded-xl font-semibold hover:bg-brand-blue hover:text-white transition-all duration-300">
-                  Schedule Consultation
-                </button>
+              <Link
+                href="/contact-us"
+                className="border-2 border-brand-blue text-brand-blue px-8 py-3 rounded-xl font-semibold hover:bg-brand-blue hover:text-white transition-all duration-300"
+              >
+                Schedule Consultation
               </Link>
             </div>
           </div>
