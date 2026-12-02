@@ -1,7 +1,11 @@
+// Server Component. Hero for /qa-outsourcing-services, copy from the Batch 1
+// page-content brief (Dec 2026). The trust strip is the same platform-score
+// row the review section shows, from reviewsData.ts.
 import React from "react";
 import Link from "next/link";
 import { FaHome, FaChevronRight, FaHandshake, FaArrowRight } from "react-icons/fa";
-import { BOOKING_URL } from "@/lib/booking";
+
+import ReviewPlatformsStrip from "./ReviewPlatformsStrip";
 
 const QAOutsourcingHeroSection: React.FC = () => {
     return (
@@ -27,36 +31,36 @@ const QAOutsourcingHeroSection: React.FC = () => {
                         <span className="text-brand-blue">QA Outsourcing</span> Services
                     </h1>
 
-                    <p className="text-lg text-gray-700 leading-relaxed mb-4">
-                        Plug in dedicated, ISTQB-certified QA teams that test faster, catch more
-                        defects, and cut your quality-assurance costs &mdash; without the overhead
-                        of hiring in-house.
+                    <p className="text-xl md:text-2xl font-semibold text-gray-800 leading-snug mb-4">
+                        An ISTQB-certified QA team that works as part of yours, so your
+                        engineers build while your releases stay reliable.
                     </p>
 
-                    <p className="text-base text-gray-600 leading-relaxed mb-8">
-                        Testriq is a pure-play QA outsourcing company. We take on your software
-                        testing end-to-end &mdash; manual, automation, performance, security, API,
-                        mobile, and web &mdash; so your engineers can focus on building the product
-                        while we make sure it ships reliably.
+                    <p className="text-lg text-gray-700 leading-relaxed mb-8">
+                        Testriq is a pure-play software testing company, working with product
+                        teams since 2010. We take on your testing end to end &mdash; manual,
+                        automation, performance, security, API, mobile and web &mdash; or the
+                        part of it you need help with. You keep your tools and your process; we
+                        join them.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center gap-4">
                         <Link
-                            href={BOOKING_URL}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            href="/contact-us"
+                            className="bg-brand-blue text-white px-8 py-4 rounded-lg font-semibold hover:shadow-lg transition-all duration-300 inline-flex items-center justify-center w-full sm:w-auto"
                         >
-                            <button className="bg-brand-blue cursor-pointer text-white px-8 py-4 rounded-lg font-semibold hover:shadow-lg transition-all duration-300 flex items-center justify-center">
-                                Book a Free Consultation <FaArrowRight className="ml-2" />
-                            </button>
+                            Get a QA outsourcing proposal <FaArrowRight className="ml-2" aria-hidden="true" />
                         </Link>
-                        <Link href="/contact-us">
-                            <button className="border-2 border-brand-blue text-brand-blue px-8 py-4 rounded-lg font-semibold hover:bg-indigo-50 transition-colors duration-300 flex items-center justify-center cursor-pointer">
-                                Get a Quote
-                            </button>
+                        <Link
+                            href="#first-two-weeks"
+                            className="border-2 border-brand-blue text-brand-blue px-8 py-4 rounded-lg font-semibold hover:bg-indigo-50 transition-colors duration-300 inline-flex items-center justify-center w-full sm:w-auto"
+                        >
+                            See how the first two weeks work
                         </Link>
                     </div>
                 </div>
+
+                <ReviewPlatformsStrip align="start" className="mt-10" />
             </div>
         </section>
     );

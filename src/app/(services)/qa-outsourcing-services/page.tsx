@@ -12,26 +12,39 @@ import QAOutsourcingReviews from "@/components/sections/QAOutsourcingReviews";
 import ServiceTeamSection from "@/components/sections/ServiceTeamSection";
 import ServiceLastUpdated from "@/components/sections/ServiceLastUpdated";
 import ServiceCta from "@/components/sections/ServiceCta";
+import {
+    QAOutsourcingIsItRight,
+    QAOutsourcingFirstTwoWeeks,
+    QAOutsourcingWorkingHours,
+    QAOutsourcingSecurity,
+    QAOutsourcingIndia,
+    QAOutsourcingResults,
+} from "@/components/sections/QAOutsourcingContentSections";
+import { qaOutsourcingFaqs } from "./faqs";
 
 export const revalidate = 3600;
 
 // Metadata values are fixed by the SEO brief for the "QA outsourcing" keyword
 // cluster — do not reword the title or description without an SEO review.
+// Updated from the Batch 1 page-content brief (Dec 2026). The description uses
+// the brief's fallback ending; its first choice ("14-day onboarding") is
+// waiting on delivery to confirm it holds for every model.
 export const metadata: Metadata = buildPageMetadata({
     pathname: "qa-outsourcing-services",
-    title: "QA Outsourcing Services | Dedicated Test Teams | Testriq",
+    title: "QA Outsourcing Services for US, UK & EU Teams | Testriq",
     description:
-        "QA outsourcing services from ISTQB-certified engineers — dedicated QA teams, managed testing & on-demand QA to cut costs and ship faster. Free consultation.",
+        "Outsource QA to an ISTQB-certified team that overlaps your working day: dedicated, managed or on-demand models, NDA and ISO 27001 controls, a written test plan in your first week.",
     keywords: [
         "qa outsourcing services",
+        "software testing outsourcing",
+        "software qa outsourcing",
+        "qa outsourcing",
         "outsourced software testing",
         "outsource qa",
-        "software qa outsourcing",
         "quality assurance outsourcing",
         "offshore qa testing",
         "managed qa",
         "dedicated testing team",
-        "software testing outsourcing",
         "outsourced qa services",
         "outsource qa engineers",
     ],
@@ -39,10 +52,6 @@ export const metadata: Metadata = buildPageMetadata({
 
 const QAOutsourcingHeroSection = dynamic(
     () => import("@/components/sections/QAOutsourcingHeroSection"),
-    { ssr: true }
-);
-const QAOutsourcingWhatIs = dynamic(
-    () => import("@/components/sections/QAOutsourcingWhatIs"),
     { ssr: true }
 );
 const QAOutsourcingWhyOutsource = dynamic(
@@ -61,10 +70,6 @@ const QAOutsourcingProcess = dynamic(
     () => import("@/components/sections/QAOutsourcingProcess"),
     { ssr: true }
 );
-const QAOutsourcingWhyTestriq = dynamic(
-    () => import("@/components/sections/QAOutsourcingWhyTestriq"),
-    { ssr: true }
-);
 const QAOutsourcingIndustries = dynamic(
     () => import("@/components/sections/QAOutsourcingIndustries"),
     { ssr: true }
@@ -73,51 +78,9 @@ const QAOutsourcingFAQs = dynamic(
     () => import("@/components/sections/QAOutsourcingFAQs"),
     { ssr: true }
 );
-const QAOutsourcingReadyToStart = dynamic(
-    () => import("@/components/sections/QAOutsourcingReadyToStart"),
-    { ssr: true }
-);
 
-// Plain-text mirror of the QAOutsourcingFAQs UI content for FAQPage JSON-LD.
-// Both must stay identical — the SEO brief requires the same text in each.
-const qaOutsourcingFaqs = [
-    {
-        question: "What is QA outsourcing?",
-        answer:
-            "QA outsourcing means delegating your software testing to a specialized external partner instead of hiring an in-house QA team. You get certified testers, tools, and proven processes on demand — at lower cost and with the flexibility to scale.",
-    },
-    {
-        question: "How much does QA outsourcing cost?",
-        answer:
-            "Cost depends on your engagement model (dedicated team, managed, or project-based), the number of testers, and the scope of testing. Outsourcing is typically far cheaper than building an in-house team because you avoid hiring, training, tooling, and infrastructure costs. Contact us for a tailored quote.",
-    },
-    {
-        question: "What are the benefits of outsourcing software testing?",
-        answer:
-            "Lower costs, faster releases, access to ISTQB-certified experts, the ability to scale up or down, independent and unbiased testing, and freeing your developers to focus on building the product.",
-    },
-    {
-        question:
-            "Dedicated team, managed testing, or project-based — which should I choose?",
-        answer:
-            "Choose a dedicated team for ongoing development with a stable roadmap; managed testing if you want us to own the whole QA function against quality goals; and project-based if you need flexible testing for a specific release. Not sure? We'll recommend the right fit in a free consultation.",
-    },
-    {
-        question: "Is my data safe with an outsourced QA partner?",
-        answer:
-            "Yes. Testriq follows ISO 27001-aligned information-security practices, signs NDAs, and controls access to your systems and test data. Data handling is documented and auditable.",
-    },
-    {
-        question: "How do you manage an outsourced QA team?",
-        answer:
-            "Your dedicated testers integrate with your tools (Jira, Slack, CI/CD), join your stand-ups if you wish, and report through transparent dashboards — so you always have visibility and control, as if they were in-house.",
-    },
-    {
-        question: "Can you work in our time zone?",
-        answer:
-            "Yes. We deliver across time zones (US, UK, EU, UAE, India, and beyond) and align working hours to your schedule for real-time collaboration or follow-the-sun testing.",
-    },
-];
+// FAQs: see ./faqs.ts — one array feeds both the visible section and the
+// FAQPage JSON-LD, so they cannot drift apart.
 
 const qaOutsourcingServiceSchema = {
     "@context": "https://schema.org",
@@ -189,20 +152,37 @@ export default function QAOutsourcingServicesPage() {
             />
             <StructuredData data={createFaqPageSchema(qaOutsourcingFaqs)} />
 
+            {/* Section order follows the Batch 1 page-content brief (Dec 2026). */}
+            {/* A — Hero */}
             <QAOutsourcingHeroSection />
-            <QAOutsourcingWhatIs />
+            {/* B — Is outsourcing QA right for your team? */}
+            <QAOutsourcingIsItRight />
             <QAOutsourcingWhyOutsource />
+            {/* C — Ways to work with us (+ what drives the cost) */}
             <QAOutsourcingEngagementModels />
             <QAOutsourcingServices />
             <QAOutsourcingProcess />
-            <QAOutsourcingWhyTestriq />
+            {/* D — Your first two weeks (#first-two-weeks) */}
+            <QAOutsourcingFirstTwoWeeks />
+            {/* E — Working hours that overlap with yours */}
+            <QAOutsourcingWorkingHours />
+            {/* F — Security, confidentiality and IP */}
+            <QAOutsourcingSecurity />
+            {/* G — Outsourcing QA to India: what to expect */}
+            <QAOutsourcingIndia />
+            {/* H — Results from outsourced QA engagements */}
+            <QAOutsourcingResults />
+            {/* I — What clients say */}
             <QAOutsourcingReviews />
-            <QAOutsourcingIndustries />
+            {/* J — Who you'll work with (Pooja Katkar first: the default roster) */}
             <ServiceTeamSection />
+            {/* K — Industries */}
+            <QAOutsourcingIndustries />
             <ServiceLastUpdated slug="qa-outsourcing-services" />
-            <QAOutsourcingFAQs />
-            <QAOutsourcingReadyToStart />
-            <ServiceCta slug="qa-outsourcing-services" />
+            {/* L — FAQs */}
+            <QAOutsourcingFAQs faqs={qaOutsourcingFaqs} />
+            {/* M — Final call to action. Copy lives in src/lib/seo/service-ctas.ts. */}
+            <ServiceCta slug="qa-outsourcing-services" showContactOptions />
         </MainLayout>
     );
 }
