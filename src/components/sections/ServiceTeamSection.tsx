@@ -97,6 +97,12 @@ const aakashYadav: ServiceTeamPerson = {
 /** General QA roster. Used by /saas-testing-services and any page that omits the prop. */
 const DEFAULT_TEAM: ServiceTeamPerson[] = [poojaKatkar, raginiKumari, aakashYadav];
 
+/**
+ * Automation roster — the default line-up with Aakash Yadav first, because he
+ * works on the tooling and automation side. Used by /automation-testing-services.
+ */
+export const AUTOMATION_TEAM: ServiceTeamPerson[] = [aakashYadav, poojaKatkar, raginiKumari];
+
 /** AI/LLM roster. Used by /ai-application-testing and /quality-assurance-services. */
 export const AI_TEAM: ServiceTeamPerson[] = [poojaKatkar, cezzaneKhan, aakashYadav];
 
