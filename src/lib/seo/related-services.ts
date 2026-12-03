@@ -52,6 +52,8 @@ export const RELATED_SERVICES: Readonly<Record<string, readonly string[]>> = {
         "appium-mobile-testing-services",
         "postman-api-testing-services",
         "manual-vs-automation-testing",
+        // Batch 1 page-content brief (Dec 2026), Section L.
+        "qa-outsourcing-services",
     ],
     // PART 9 round — sources for the comparison and tool pages that the
     // orphan audit found on zero incoming body links.

@@ -785,7 +785,8 @@ export const automationTestingServiceSchema = {
     {
       "@type": "Service",
       "@id": "https://www.testriq.com/automation-testing-services/#service",
-      "name": "Intelligent Automation Testing Services",
+      // Name matches the page's H1 (Batch 1 brief, Dec 2026).
+      "name": "Automation Testing Services",
       "serviceType": "Test Automation & QA Architecture",
       "provider": {
         "@type": "Organization",
@@ -794,7 +795,9 @@ export const automationTestingServiceSchema = {
         "logo": "https://www.testriq.com/testriq-logo.png"
       },
       "areaServed": SERVICE_AREA_SERVED,
-      "description": "Transform your testing strategy with AI-powered automation. We use Selenium, Playwright, and API automation to reduce testing time by 80% and improve coverage.",
+      // The old description claimed "reduce testing time by 80%" — an
+      // unsourced figure the Batch 1 brief removed from the page.
+      "description": "Web, mobile and API test automation built and maintained by ISTQB-certified QA engineers: Playwright, Selenium, Cypress and Appium suites that run in your CI/CD pipeline.",
       "image": "https://www.testriq.com/testriq-logo.png",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

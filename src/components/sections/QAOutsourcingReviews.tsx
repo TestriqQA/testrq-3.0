@@ -1,20 +1,10 @@
 import Link from "next/link";
-import { FaStar, FaStarHalfAlt, FaRegStar, FaQuoteLeft } from "react-icons/fa";
-import { qaOutsourcingReviews, reviewPlatforms } from "@/app/(services)/qa-outsourcing-services/reviewsData";
-
-/** Render a 0–5 rating as filled / half / empty stars. */
-function Stars({ rating, className = "" }: { rating: number; className?: string }) {
-    return (
-        <span className={`inline-flex items-center ${className}`} aria-hidden="true">
-            {Array.from({ length: 5 }, (_, i) => {
-                const position = i + 1;
-                if (rating >= position) return <FaStar key={i} className="text-amber-400" />;
-                if (rating >= position - 0.5) return <FaStarHalfAlt key={i} className="text-amber-400" />;
-                return <FaRegStar key={i} className="text-amber-400" />;
-            })}
-        </span>
-    );
-}
+import { FaQuoteLeft } from "react-icons/fa";
+import {
+    qaOutsourcingReviews,
+    type ClientReview,
+} from "@/app/(services)/qa-outsourcing-services/reviewsData";
+import ReviewPlatformsStrip, { Stars } from "./ReviewPlatformsStrip";
 
 /**
  * Third-party client reviews for QA Outsourcing.
@@ -29,8 +19,21 @@ function Stars({ rating, className = "" }: { rating: number; className?: string 
  * Showing the scores attributed and linked, as below, is the honest
  * alternative — and a fourth platform does not change that, since the test is
  * who collected the reviews, not how many sources agree.
+ *
+ * /automation-testing-services reuses this section with a hand-picked subset
+ * of reviews and no platform row, because its hero already shows the row.
  */
-export default function QAOutsourcingReviews() {
+interface QAOutsourcingReviewsProps {
+    /** Reviews to show. Defaults to every transcribed review. */
+    reviews?: ClientReview[];
+    /** Show the per-platform score row under the heading. */
+    showPlatforms?: boolean;
+}
+
+export default function QAOutsourcingReviews({
+    reviews = qaOutsourcingReviews,
+    showPlatforms = true,
+}: QAOutsourcingReviewsProps = {}) {
     return (
         <section
             aria-labelledby="qa-reviews-heading"
@@ -44,43 +47,18 @@ export default function QAOutsourcingReviews() {
                     >
                         What Our Clients Say
                     </h2>
-                    {/* One figure per platform, each attributed to the platform
-                        that published it and linked to the profile a visitor can
-                        check it against. Deliberately NOT blended into a single
-                        score: the four cover different review sets, so an
-                        average of them would be a number nobody publishes.
-                        The row wraps, so platforms can be added or dropped in
-                        reviewsData.ts without touching this layout. */}
-                    <div className="mt-8 flex flex-wrap items-stretch justify-center gap-4">
-                        {reviewPlatforms.map((platform) => (
-                            <Link
-                                key={platform.name}
-                                href={platform.profileUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label={`${platform.rating} out of 5 on ${platform.name}, from ${platform.count} ${platform.countLabel} — opens ${platform.name} in a new tab`}
-                                className="flex min-w-[14rem] items-center gap-4 rounded-2xl border border-slate-200 bg-slate-50 px-6 py-4 transition-colors hover:border-blue-300 hover:bg-blue-50"
-                            >
-                                <span className="text-4xl font-bold text-gray-900 tabular-nums">
-                                    {platform.rating}
-                                </span>
-                                <span className="flex flex-col items-start text-left">
-                                    <span className="text-base font-semibold text-gray-900">
-                                        {platform.name}
-                                    </span>
-                                    <Stars rating={Number(platform.rating)} className="text-base" />
-                                    <span className="mt-1 text-sm text-gray-600">
-                                        {platform.count} {platform.countLabel}{" "}
-                                        <span aria-hidden="true">&#8599;</span>
-                                    </span>
-                                </span>
-                            </Link>
-                        ))}
-                    </div>
+                    {/* One figure per platform, each attributed and linked —
+                        see ReviewPlatformsStrip. Deliberately not blended into
+                        a single score. */}
+                    {showPlatforms && <ReviewPlatformsStrip className="mt-8" />}
                 </div>
 
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                    {qaOutsourcingReviews.map((review, i) => (
+                <div
+                    className={`grid grid-cols-1 gap-6 md:grid-cols-2 ${
+                        reviews.length > 2 ? "lg:grid-cols-3" : "mx-auto max-w-5xl"
+                    }`}
+                >
+                    {reviews.map((review, i) => (
                         <article
                             key={i}
                             className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"

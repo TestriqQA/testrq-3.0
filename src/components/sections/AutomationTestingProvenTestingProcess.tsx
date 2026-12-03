@@ -1,217 +1,104 @@
-"use client";
-
-import Link from "next/link";
-import React, { useState } from "react";
+// Server Component. Section C of /automation-testing-services — "How an
+// automation engagement works".
+//
+// Rewritten for the Batch 1 page-content brief (Dec 2026). The step timings are
+// the ones the page already published. The ISO 29119 methodology headings were
+// replaced by these plain steps; the standard is kept as one line under them.
+//
+// The "Ready to Accelerate Your Release Cycle?" box that used to close this
+// section was removed on purpose: it had internal SEO notes published as page
+// copy (naming a competitor and an "SEO consultant"). Do not restore it.
+import React from "react";
 import {
   FaClipboardList,
   FaCogs,
   FaPlay,
-  FaCheckCircle,
+  FaChartBar,
   FaDatabase,
 } from "react-icons/fa";
 
+const steps = [
+  {
+    title: "Plan",
+    duration: "2–3 days",
+    icon: FaClipboardList,
+    description:
+      "We rank your tests by business risk and agree which smoke and regression checks to automate first.",
+  },
+  {
+    title: "Design and build",
+    duration: "3–5 days for the first suite",
+    icon: FaCogs,
+    description:
+      "We choose the framework, build reusable components and write the first tests.",
+  },
+  {
+    title: "Environment and test data",
+    duration: "3–4 days",
+    icon: FaDatabase,
+    description:
+      "We set up stable test environments and data, so tests fail only when the product is broken.",
+  },
+  {
+    title: "Run in your pipeline",
+    duration: "Continuous",
+    icon: FaPlay,
+    description:
+      "Suites run on every commit and on a nightly schedule, with results where your developers already look.",
+  },
+  {
+    title: "Report and extend",
+    duration: "Ongoing",
+    icon: FaChartBar,
+    description:
+      "You see pass rates, failures and coverage on a dashboard. Each sprint we add coverage and remove tests that no longer earn their place.",
+  },
+];
+
 const AutomationTestingProvenTestingProcess: React.FC = () => {
-  const [activeStep, setActiveStep] = useState(1);
-
-  const steps = [
-    {
-      id: 1,
-      title: "Test Planning & Strategy",
-      duration: "2-3 days",
-      icon: <FaClipboardList className="text-2xl" />,
-      description:
-        "We align automation goals with business risk. Our team ranks tests based on impact to select smoke and regression suites with the highest ROI.",
-      activities: [
-        (<Link key={1} href="/manual-testing-services" className="text-brand-blue underline">Risk-Based Prioritization</Link>),
-        "Business Goal Alignment",
-        "ROI-Focused Case Selection",
-        "Strategy Formalization",
-      ],
-      nextStep: "Test Design & Implementation",
-    },
-    {
-      id: 2,
-      title: "Test Design & Implementation",
-      duration: "3-5 days",
-      icon: <FaCogs className="text-2xl" />,
-      description: (
-        <>
-          Using ISO 29119-4 standards <span className='italic'>(formal design techniques, boundary values, decision tables)</span>, we build modular, reusable testware and select the optimal tools for your infrastructure.
-        </>
-      ),
-      activities: [
-        (<Link key={2} href="/qa-documentation-services" className="text-brand-blue underline">ISO 29119-4 Design Standards</Link>),
-        "Toolchain Selection",
-        "Modular Component Building",
-        "Reusable Library Setup",
-      ],
-      nextStep: "Environment & Data Management",
-    },
-    {
-      id: 3,
-      title: "Environment & Data Management",
-      duration: "3-4 days",
-      icon: <FaDatabase className="text-2xl" />,
-      description:
-        "We establish production-like test environments to mitigate flaky tests caused by service dependencies and inconsistent data.",
-      activities: [
-        "Production-Like Replication",
-        "Dependency Mapping",
-        "Mock Service Implementation",
-        "Data Integrity Controls",
-      ],
-      nextStep: "Test Execution & Feedback",
-    },
-    {
-      id: 4,
-      title: "Test Execution & Continuous Testing",
-      duration: "Continuous",
-      icon: <FaPlay className="text-2xl" />,
-      description: (
-        <>
-          Integrating suites into your CI/CD pipeline for immediate developer feedback <span className='italic'>(continuous testing)</span> and scheduled nightly runs.
-        </>
-      ),
-      activities: [
-        "CI/CD Integration Pipeline",
-        "Immediate Feedback Loops",
-        "Scheduled Nightly Builds",
-        (<Link key="failover" href="/security-testing" className="text-brand-blue underline">Automated Failover Checks</Link>),
-      ],
-      nextStep: "Completion & Reporting",
-    },
-    {
-      id: 5,
-      title: "Test Completion & Reporting",
-      duration: "Automated",
-      icon: <FaCheckCircle className="text-2xl" />,
-      description: (
-        <>
-          Automated result synthesis <span className='italic'>(Automate combining results)</span> providing stakeholders with real-time visibility into software health and overall risk.
-        </>
-      ),
-      activities: [
-        "Automated Result Synthesis",
-        "Real-Time Health Dashboard",
-        "Risk Assessment Reports",
-        "Stakeholder Visibility",
-      ],
-      nextStep: "Process Complete",
-    },
-  ];
-
   return (
     <section className="py-16 px-8 md:px-12 lg:px-24 bg-white">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-            Global QA <span className="text-brand-blue">Automation Methodology</span>: The ISO 29119-2 Framework
+            How an <span className="text-brand-blue">automation engagement</span> works
           </h2>
-          <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            We utilize the <Link href="/blog/post/automated-etl-testing" className="text-brand-blue font-semibold underline">ISO/IEC/IEEE 29119-2</Link> generic test process to ensure your automation is repeatable, traceable, and integrates seamlessly into your CI/CD pipeline.
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+            Every engagement follows the same five steps. The timings are the
+            typical ones from our projects; yours depend on the size of your
+            product.
           </p>
         </div>
 
-        <div className="relative">
-          {/* Process Timeline */}
-          <div className="hidden lg:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gray-200"></div>
-
-          {/* Process Steps */}
-          <div className="space-y-12">
-            {steps.map((step, index) => (
-              <div
-                key={step.id}
-                className={`relative flex items-center ${index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
-                  } flex-col lg:space-x-8`}
-                onClick={() => setActiveStep(step.id)}
+        <ol className="grid gap-6 md:grid-cols-2 lg:grid-cols-5">
+          {steps.map((step, index) => {
+            const Icon = step.icon;
+            return (
+              <li
+                key={step.title}
+                className="bg-gradient-to-br from-purple-50 to-blue-50 p-6 rounded-2xl border border-purple-100 flex flex-col"
               >
-                {/* Step Number Circle */}
-                <div className="hidden lg:block absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-white border-4 border-brand-blue rounded-full items-center justify-center z-10">
-                  <span className="text-brand-blue font-bold text-lg flex justify-center pt-1">
-                    {step.id}
+                <div className="flex items-center gap-3 mb-4">
+                  <span className="bg-brand-blue text-white w-10 h-10 rounded-full flex items-center justify-center font-bold flex-shrink-0">
+                    {index + 1}
                   </span>
+                  <Icon className="text-2xl text-brand-blue" aria-hidden="true" />
                 </div>
+                <h3 className="text-lg font-bold text-gray-900">{step.title}</h3>
+                <p className="text-sm text-brand-blue font-medium mb-3">
+                  {step.duration}
+                </p>
+                <p className="text-gray-700 text-sm leading-relaxed">
+                  {step.description}
+                </p>
+              </li>
+            );
+          })}
+        </ol>
 
-                {/* Step Content */}
-                <div className={`w-full lg:w-5/12`}>
-                  <div
-                    className={`bg-gradient-to-br from-purple-50 to-blue-50 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer ${activeStep === step.id ? "ring-2 ring-brand-blue" : ""
-                      }`}
-                  >
-                    <div className="flex items-center space-x-4 mb-4">
-                      <div className="bg-brand-blue w-12 h-12 rounded-xl flex items-center justify-center">
-                        <span className="text-white">{step.icon}</span>
-                      </div>
-                      <div>
-                        <h3 className="text-xl font-bold text-gray-900">
-                          {step.title}
-                        </h3>
-                        <span className="text-sm text-brand-blue font-medium">
-                          {step.duration}
-                        </span>
-                      </div>
-                    </div>
-
-                    <p className="text-gray-600 mb-6 leading-relaxed">
-                      {step.description}
-                    </p>
-
-                    {/* Activities */}
-                    <div className="space-y-2">
-                      <h4 className="font-semibold text-gray-900 mb-3">
-                        Key Activities:
-                      </h4>
-                      {step.activities.map((activity, activityIndex) => (
-                        <div
-                          key={activityIndex}
-                          className="flex items-center space-x-2"
-                        >
-                          <div className="w-2 h-2 bg-brand-blue rounded-full"></div>
-                          <span className="text-sm text-gray-600">
-                            {activity}
-                          </span>
-                        </div>
-                      ))}
-                    </div>
-
-                    {/* Next Step Indicator */}
-                    {step.nextStep !== "Process Complete" && (
-                      <div className="mt-6 pt-4 border-t border-gray-200">
-                        <span className="text-sm text-gray-500">Next: </span>
-                        <span className="text-sm font-medium text-brand-blue">
-                          {step.nextStep}
-                        </span>
-                      </div>
-                    )}
-                  </div>
-                </div>
-
-                {/* Mobile Step Number */}
-                <div className="lg:hidden w-12 h-12 bg-brand-blue rounded-full flex items-center justify-center mb-4">
-                  <span className="text-white font-bold text-lg">
-                    {step.id}
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="text-center mt-16">
-          <div className="bg-gradient-to-r from-purple-50 to-blue-50 p-8 rounded-2xl">
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Ready to Accelerate Your Release Cycle?
-            </h3>
-            <p className="text-gray-600 mb-6 max-w-2xl mx-auto leading-relaxed">
-              Don&apos;t let manual bottlenecks or flaky scripts slow down your time-to-market. Partner with our <span className="font-semibold text-brand-blue uppercase">Lead Global SEO Consultant</span> and QA expert to transform your testing strategy. Our <span className="italic font-medium">a1qa automation testing services comparisons</span> show that Testriq is ready to scale with you globally.
-            </p>
-            <Link href="/contact-us">
-              <button className="bg-brand-blue cursor-pointer text-white px-8 py-4 rounded-lg font-semibold hover:shadow-lg transition-all duration-300">
-                Transform Your Strategy Now
-              </button>
-            </Link>
-          </div>
-        </div>
+        <p className="text-center text-sm text-gray-500 mt-8">
+          Our test process is aligned with ISO/IEC/IEEE 29119.
+        </p>
       </div>
     </section>
   );
