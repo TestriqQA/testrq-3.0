@@ -32,15 +32,16 @@ export const revalidate = 3600;
 // the Keyword Ranking Recovery & Growth Strategy). Title, description, H1 and
 // section copy come from that brief.
 //
-// The description uses the brief's fallback wording. Its first choice ends
-// "Pilot plan in 2 weeks", which is waiting on delivery to confirm; swap it in
-// only once they do.
+// The description is the shorter wording from the Batch 1 go-live review
+// (162 characters, so Google does not cut it off). The brief's first choice
+// ends "Pilot plan in 2 weeks", which is waiting on delivery to confirm; swap
+// it in only once they do.
 export async function generateMetadata(): Promise<Metadata> {
   return buildPageMetadata({
     pathname: "/automation-testing-services",
     title: "Automation Testing Services & QA Automation | Testriq",
     description:
-      "Automation testing services built and run by named QA engineers: Playwright, Selenium, Cypress and Appium suites wired into your CI/CD, with a coverage plan before any code is written.",
+      "Automation testing services by named QA engineers: Playwright, Selenium, Cypress and Appium suites in your CI/CD, with a coverage plan before any code is written.",
     ogImage: {
       url: "https://www.testriq.com/OG/Automation-testing-service-og-image.webp",
       width: 2752,

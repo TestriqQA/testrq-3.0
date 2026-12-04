@@ -32,17 +32,17 @@ const ApiWhyChooseTestriq: React.FC = () => {
     },
     {
       icon: <FaLock className="w-8 h-8" />,
-      title: (<Link href="/security-testing" className="hover:underline text-inherit">SOC2 Type II</Link>),
-      shortTitle: "SOC2 Certified",
+      title: (<Link href="/security-testing" className="hover:underline text-inherit">Secure Data Handling</Link>),
+      shortTitle: "Secure Handling",
       description:
         "Our environments and data handling meet rigorous security standards to protect your IP.",
-      stats: "SOC2 Audited",
+      stats: "NDA-Backed",
       color: "green",
       gradient: "from-green-500 to-green-600",
       features: [
-        "Certified Environments",
+        "Controlled Environments",
         "IP Protection",
-        "Audited Workflows",
+        "Access-Controlled Workflows",
         "Vendor Management",
       ],
     },

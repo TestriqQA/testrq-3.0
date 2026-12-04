@@ -119,7 +119,6 @@ const QADocumentationWhyChooseTestriq = () => {
               <h4 className="text-xl font-semibold text-gray-900 mb-3">Process Standards</h4>
               <div className="space-y-2 text-gray-600">
                 <div>IEEE 829 Test Documentation</div>
-                <div>CMMI Level 3 Processes</div>
                 <div>Agile/Scrum Methodologies</div>
                 <div><Link href="/blog/post/continuous-regression-testing-ensuring-quality-in-agile-devops">DevOps Integration</Link></div>
               </div>
