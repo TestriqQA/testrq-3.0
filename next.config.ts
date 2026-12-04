@@ -89,6 +89,21 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Keep the staging site out of Google (Batch 1 go-live review, item E).
+        // Matches only requests for the staging host, so www never gets it; if
+        // the match ever failed, staging would simply stay indexable as before.
+        // A header rather than robots.txt: robots.ts serves both hosts, and a
+        // Disallow stops crawling but cannot drop pages already indexed.
+        source: "/:path*",
+        has: [{ type: "host", value: "staging.testriq.com" }],
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
+        ],
+      },
+      {
         // Site-wide baseline security headers. CSP is intentionally NOT set
         // here yet — it needs an inline-script/style inventory (GA, Apollo,
         // reCAPTCHA) before a non-breaking policy can be written. Tracked as
