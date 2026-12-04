@@ -12,8 +12,8 @@ const DesktopCompliance: React.FC = () => {
             icon: <FaGlobe className="text-4xl text-blue-600 mb-4" />,
         },
         {
-            id: "soc2",
-            title: "SOC2 Type II",
+            id: "secure-data",
+            title: "Secure Data Handling",
             description:
                 "Our team manages your confidential code and test data using enterprise-grade security protocols.",
             icon: <FaShieldAlt className="text-4xl text-green-600 mb-4" />,

@@ -244,7 +244,7 @@ export function QAOutsourcingSecurity() {
           <CheckList
             items={[
               "We sign an NDA before we see your product.",
-              "Our processes are aligned with ISO 9001 and ISO/IEC 27001, and SOC 2-aligned for handling your data.",
+              "Our processes are aligned with ISO 9001 and ISO/IEC 27001.",
               "Access to your systems and test data is granted per person and removed at the end of the engagement.",
             ]}
           />

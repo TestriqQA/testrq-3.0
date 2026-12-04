@@ -36,14 +36,14 @@ const LatencyTestingWhyChooseSection: React.FC = () => {
     },
     {
       icon: <FaCheckCircle className="text-3xl" />,
-      title: "SOC2 & ISO 27001 Security",
+      title: "ISO 27001 Security",
       description: (
         <>
           Our{" "}
           <Link href="/security-testing" className="text-brand-blue hover:underline decoration-brand-blue">
             security-hardened testing labs
           </Link>{" "}
-          follow SOC2 Type II and ISO 27001 protocols to protect your source code, API keys, and infrastructure credentials throughout the latency engineering lifecycle.
+          follow ISO 27001 protocols to protect your source code, API keys, and infrastructure credentials throughout the latency engineering lifecycle.
         </>
       ),
       stats: "Secure Lab",

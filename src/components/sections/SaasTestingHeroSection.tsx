@@ -116,7 +116,7 @@ const SaasTestingHeroSection: React.FC = () => {
                             </div>
                             <div className="text-center">
                                 <div className="text-2xl md:text-3xl font-bold text-violet-600">
-                                    SOC2
+                                    GDPR
                                 </div>
                                 <div className="text-xs text-gray-600 font-semibold uppercase tracking-wider">
                                     Compliant QA

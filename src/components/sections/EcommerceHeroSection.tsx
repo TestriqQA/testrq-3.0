@@ -20,7 +20,7 @@ const EcommerceHeroSection: React.FC = () => {
   const trustBadges = [
     "PCI DSS Compliant Testing",
     "GDPR Privacy Compliance",
-    "SOC 2 Type II Certified",
+    "NDA-Backed Engagements",
     "ISO 27001 Security Standards",
   ];
 
