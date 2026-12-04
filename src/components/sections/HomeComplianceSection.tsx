@@ -10,7 +10,7 @@ const HomeComplianceSection = () => {
         },
         {
             icon: ShieldCheck,
-            title: 'SOC2 Type II & GDPR',
+            title: 'GDPR & Data Privacy',
             description: 'We follow global privacy laws to keep your data safe. Our validation process meets the highest security standards.'
         },
         {

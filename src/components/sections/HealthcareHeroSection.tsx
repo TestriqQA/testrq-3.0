@@ -24,7 +24,7 @@ const HealthcareHeroSection: React.FC = () => {
   const trustBadges = [
     "HIPAA Compliant Testing",
     "FDA Validation Support",
-    "SOC 2 Type II Certified",
+    "NDA-Backed Engagements",
     "ISO 27001 Security Standards",
   ];
 

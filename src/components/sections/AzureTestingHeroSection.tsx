@@ -58,7 +58,7 @@ const AzureTestingHeroSection: React.FC = () => {
                                 ["Azure", "Certified Experts"],
                                 ["15+ Years", "Global Delivery"],
                                 ["Continuous", "DevOps QA"],
-                                ["ISO/SOC2", "Compliant"],
+                                ["ISO", "Compliant"],
                             ].map(([value, label], i) => (
                                 <div key={i} className="text-center xl:text-left">
                                     <p className="text-brand-blue font-bold text-2xl md:text-3xl">

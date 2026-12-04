@@ -14,9 +14,9 @@ const RegressionTestingWhyChooseTestriq: React.FC = () => {
     },
     {
       icon: <FaAward className="text-3xl" />,
-      title: "SOC2 Compliance",
-      description: <>Our testing environments and data handling procedures meet rigorous <Link href="/security-testing" className="text-brand-blue hover:underline decoration-brand-blue">security</Link> and privacy audits to protect your intellectual property.</>,
-      stats: "SOC2 Audited",
+      title: "Secure Data Handling",
+      description: <>Our testing environments and data handling procedures follow strict <Link href="/security-testing" className="text-brand-blue hover:underline decoration-brand-blue">security</Link> and privacy controls to protect your intellectual property.</>,
+      stats: "NDA-Backed",
       color: "green"
     },
     {

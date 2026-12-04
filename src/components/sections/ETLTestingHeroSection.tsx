@@ -104,7 +104,7 @@ const ETLTestingHeroSection: React.FC = () => {
               </div>
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-purple-500">
-                  SOC2
+                  GDPR
                 </div>
                 <div className="text-xs text-gray-600 font-semibold uppercase tracking-wider">
                   <Link href="/security-testing" className="text-gray-600 font-semibold hover:text-brand-blue hover:underline">Compliance Ready</Link>

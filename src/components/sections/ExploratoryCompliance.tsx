@@ -12,8 +12,8 @@ const ExploratoryCompliance: React.FC = () => {
             icon: <FaGlobe className="text-4xl text-blue-600 mb-4" />,
         },
         {
-            id: "soc2-gdpr",
-            title: "SOC2 & GDPR Compliant",
+            id: "gdpr",
+            title: "GDPR Compliant",
             description:
                 "Our manual exploratory testing for mobile apps follows strict privacy protocols. We protect Personally Identifiable Information (PII) throughout the process, even during unscripted ad hoc testing.",
             icon: <FaShieldAlt className="text-4xl text-green-600 mb-4" />,

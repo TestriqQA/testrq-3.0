@@ -22,8 +22,8 @@ const ManualTestingWhyChooseTestriq: React.FC = () => {
       icon: <FaShieldAlt className="text-3xl" />,
       title: "Certified Data Security",
       description:
-        "We meet SOC2 Type II and ISO 27001 standards for all testing. This framework protects your IP and customer data throughout the entire testing process.",
-      stats: "SOC2 Type II & ISO 27001",
+        "We meet ISO 27001 standards for all testing. This framework protects your IP and customer data throughout the entire testing process.",
+      stats: "ISO 27001",
       color: "purple",
     },
     {

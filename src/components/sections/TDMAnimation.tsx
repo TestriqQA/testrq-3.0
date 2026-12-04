@@ -102,7 +102,7 @@ const TDMAnimation = () => {    const colors = {
                 <g opacity="0">
                     <animate attributeName="opacity" values="0; 0; 1; 1" dur="8s" repeatCount="indefinite" />
                     <rect x="300" y="420" width="200" height="40" rx="20" fill={colors.masked} />
-                    <text x="400" y="445" textAnchor="middle" fontSize="14" fontWeight="700" fill="white">✓ GDPR & SOC2 Compliant</text>
+                    <text x="400" y="445" textAnchor="middle" fontSize="14" fontWeight="700" fill="white">✓ GDPR Compliant</text>
                 </g>
 
             </svg>

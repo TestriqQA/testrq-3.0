@@ -21,7 +21,7 @@ const PerformanceTestingWhyChooseTestriq: React.FC = () => {
     },
     {
       icon: <FaCheckCircle className="text-3xl" />,
-      title: "SOC2 & ISO 27001",
+      title: "ISO 27001",
       description: <>Our testing laboratories follow strict <Link href="/security-testing" className="text-brand-blue hover:underline decoration-brand-blue">security protocols</Link> to protect your intellectual property and source code throughout the performance engineering lifecycle.</>,
       stats: "Secure Lab",
       color: "green"

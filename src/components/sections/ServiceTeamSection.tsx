@@ -90,12 +90,18 @@ const aakashYadav: ServiceTeamPerson = {
   linkedin: "https://www.linkedin.com/in/aakashyadav9890/",
   src: "/aakash-yadav.webp",
   blurb:
-    "Works on the tooling and automation side how a suite is built so it still runs cleanly a year later.",
+    "Works on the tooling and automation side — how a suite is built so it still runs cleanly a year later.",
   knowsAbout: ["Test automation", "Automation framework design", "QA tooling"],
 };
 
 /** General QA roster. Used by /saas-testing-services and any page that omits the prop. */
 const DEFAULT_TEAM: ServiceTeamPerson[] = [poojaKatkar, raginiKumari, aakashYadav];
+
+/**
+ * Automation roster — the default line-up with Aakash Yadav first, because he
+ * works on the tooling and automation side. Used by /automation-testing-services.
+ */
+export const AUTOMATION_TEAM: ServiceTeamPerson[] = [aakashYadav, poojaKatkar, raginiKumari];
 
 /** AI/LLM roster. Used by /ai-application-testing and /quality-assurance-services. */
 export const AI_TEAM: ServiceTeamPerson[] = [poojaKatkar, cezzaneKhan, aakashYadav];

@@ -1,310 +1,86 @@
-"use client";
-
+// Server Component. Section E of /automation-testing-services — "Automation
+// results from real projects" (anchor #automation-results, the hero's second
+// button points here).
+//
+// Rewritten for the Batch 1 page-content brief (Dec 2026). The three anonymous
+// "success stories" (Fortune 500 / financial institution / healthcare, with
+// figures like "85% Enhancement" and "100% HIPAA Compliant") were replaced by
+// Testriq's own named case studies. Every fact below is restated from those
+// case-study pages. Add a measured result for Luep or Digiboxx only once
+// delivery confirms one.
 import Link from "next/link";
-import React, { useState } from "react";
-import {
-  FaArrowRight,
-  FaCheckCircle,
-  FaChartLine,
-  FaClock,
-  FaTrophy,
-} from "react-icons/fa";
+import React from "react";
+import { FaArrowRight, FaTrophy } from "react-icons/fa";
+
+const caseStudies = [
+  {
+    client: "Phyllo",
+    focus: "API test automation",
+    summary:
+      "Phyllo's API had more than 5,000 test cases, and testing was stretching release cycles beyond 10 days. Testriq automated the API test suite with ReadyAPI, validating data integrity and the connections to creator platforms and live data feeds.",
+    result: "Release cycles came down to two days.",
+    href: "/phyllo-case-study",
+  },
+  {
+    client: "Luep",
+    focus: "Cross-platform regression automation",
+    summary:
+      "Luep's frequent updates were creating growing regression demand, and manual testing was slowing releases across web, Android and iOS. Testriq built automated functional and regression suites with Selenium, Appium and XCUITest.",
+    result: "Consistent behaviour across all three platforms, and faster, more reliable releases.",
+    href: "/luep-case-study",
+  },
+  {
+    client: "Digiboxx",
+    focus: "Sanity and regression automation",
+    summary:
+      "For the cloud-storage platform Digiboxx, Testriq automated the sanity and regression suites in Selenium (Java) alongside manual usability testing.",
+    result: "Every code change was regression-checked before release.",
+    href: "/digiboxx-case-study",
+  },
+];
 
 const AutomationTestingCaseStudies: React.FC = () => {
-  const [activeCase, setActiveCase] = useState(0);
-
-  const caseStudies = [
-    {
-      id: 1,
-      title: "Enterprise Application Quality Enhancement",
-      client: "Fortune 500 Technology Company",
-      industry: "Technology",
-      challenge:
-        (<>Complex enterprise application required comprehensive Automation testing to ensure <Link href="/performance-testing-services" className="text-brand-blue underline">optimal performance and reliability</Link>.</>),
-      solution:
-        (<>Our <Link href="/our-team" className="text-brand-blue underline">expert team</Link> implemented advanced Automation testing strategies with cutting-edge tools and methodologies.</>),
-      results: [
-        {
-          metric: "Quality Improvement",
-          improvement: "85% Enhancement",
-          icon: <FaChartLine />,
-        },
-        {
-          metric: "Issues Resolved",
-          improvement: "156 Critical Fixes",
-          icon: <FaCheckCircle />,
-        },
-        {
-          metric: "Project Timeline",
-          improvement: "4 Weeks Completion",
-          icon: <FaClock />,
-        },
-      ],
-      testimonial:
-        "Testriq's Automation testing expertise delivered exceptional results, significantly improving our application quality and user satisfaction.",
-      clientRole: "Head of Quality Engineering",
-      color: "blue",
-    },
-    {
-      id: 2,
-      title: "Financial Services Platform Optimization",
-      client: "Leading Financial Institution",
-      industry: "Financial Services",
-      challenge:
-        (<>Mission-critical <Link href="/banking-finance-industry-testing-services" className="text-brand-blue underline">financial platform</Link> needed rigorous Automation testing to ensure security and compliance.</>),
-      solution:
-        (<>Comprehensive Automation testing approach with industry-specific compliance validation and <Link href="/security-testing" className="text-brand-blue underline">security protocols</Link>.</>),
-      results: [
-        {
-          metric: "Compliance Achievement",
-          improvement: "100% Success Rate",
-          icon: <FaCheckCircle />,
-        },
-        {
-          metric: "Performance Gain",
-          improvement: "75% Improvement",
-          icon: <FaChartLine />,
-        },
-        {
-          metric: "User Satisfaction",
-          improvement: "4.9/5 Rating",
-          icon: <FaClock />,
-        },
-      ],
-      testimonial:
-        "The Automation testing services provided by Testriq exceeded our expectations and ensured our platform met all regulatory requirements.",
-      clientRole: "Chief Technology Officer",
-      color: "green",
-    },
-    {
-      id: 3,
-      title: "Healthcare System Quality Assurance",
-      client: "Healthcare Technology Provider",
-      industry: "Healthcare",
-      challenge:
-        (<><Link href="/healthcare-testing-services" className="text-brand-blue underline">Healthcare management system</Link> required extensive Automation testing to ensure patient data security and system reliability.</>),
-      solution:
-        (<>Specialized Automation testing with <Link href="/qa-documentation-services" className="text-brand-blue underline">healthcare compliance focus</Link> and comprehensive validation protocols.</>),
-      results: [
-        {
-          metric: "Security Validation",
-          improvement: "Zero Vulnerabilities",
-          icon: <FaCheckCircle />,
-        },
-        {
-          metric: "System Reliability",
-          improvement: "99.9% Uptime",
-          icon: <FaChartLine />,
-        },
-        {
-          metric: "Compliance Score",
-          improvement: "100% HIPAA Compliant",
-          icon: <FaClock />,
-        },
-      ],
-      testimonial:
-        "Testriq's Automation testing approach was instrumental in achieving our healthcare compliance goals while maintaining excellent system performance.",
-      clientRole: "Director of Product Engineering",
-      color: "purple",
-    },
-  ];
-
-  const getColorClasses = (color: string) => {
-    const colorMap: {
-      [key: string]: {
-        bg: string;
-        text: string;
-        border: string;
-        accent: string;
-      };
-    } = {
-      blue: {
-        bg: "bg-blue-50",
-        text: "text-blue-600",
-        border: "border-blue-200",
-        accent: "bg-blue-600",
-      },
-      green: {
-        bg: "bg-green-50",
-        text: "text-green-600",
-        border: "border-green-200",
-        accent: "bg-green-600",
-      },
-      purple: {
-        bg: "bg-purple-50",
-        text: "text-purple-600",
-        border: "border-purple-200",
-        accent: "bg-purple-600",
-      },
-    };
-    return colorMap[color] || colorMap.blue;
-  };
-
   return (
-    <section className="py-16 px-8 md:px-12 lg:px-24 bg-gray-50">
+    <section
+      id="automation-results"
+      aria-labelledby="automation-results-heading"
+      className="py-16 px-8 md:px-12 lg:px-24 bg-gray-50 scroll-mt-24"
+    >
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <div className="inline-flex items-center bg-brand-blue gap-2 text-white px-3 py-2 rounded-full mb-5">
-            <FaTrophy />
-            <span className="text-sm">Success Stories</span>
+            <FaTrophy aria-hidden="true" />
+            <span className="text-sm">Case studies</span>
           </div>
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-            Automation Testing{" "}
-            <span className="text-brand-blue">Success Stories</span>
+          <h2
+            id="automation-results-heading"
+            className="text-3xl md:text-4xl font-bold text-gray-900"
+          >
+            Automation results from <span className="text-brand-blue">real projects</span>
           </h2>
-          <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Discover how our automation testing services drive software quality,
-            faster releases, and real-world business outcomes across industries
-            through intelligent frameworks and expert implementation.
-          </p>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-4 mb-12">
-          {caseStudies.map((study, index) => {
-            const colors = getColorClasses(study.color);
-            return (
-              <button
-                key={study.id}
-                aria-label={study.title}
-                onClick={() => setActiveCase(index)}
-                className={`px-6 py-3 rounded-xl font-medium transition-all duration-300 ${activeCase === index
-                  ? `${colors.bg} ${colors.text} ${colors.border} border-2`
-                  : "bg-white text-gray-600 border-2 border-gray-200 hover:border-gray-300"
-                  } cursor-pointer`}
+        <div className="grid gap-6 lg:grid-cols-3">
+          {caseStudies.map((study) => (
+            <article
+              key={study.client}
+              className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm"
+            >
+              <h3 className="text-2xl font-bold text-gray-900">{study.client}</h3>
+              <p className="text-brand-blue font-medium mb-4">{study.focus}</p>
+              <p className="text-gray-700 leading-relaxed flex-grow">{study.summary}</p>
+              <p className="mt-4 rounded-xl bg-green-50 px-4 py-3 text-sm font-semibold text-green-800">
+                {study.result}
+              </p>
+              <Link
+                href={study.href}
+                className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-blue hover:underline"
               >
-                {study.industry}
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
-          {caseStudies.map((study, index) => {
-            const colors = getColorClasses(study.color);
-            return (
-              <div
-                key={study.id}
-                className={`${activeCase === index ? "block" : "hidden"
-                  } p-8 md:p-12`}
-              >
-                <div className="grid lg:grid-cols-2 gap-12">
-                  <div>
-                    <div className="flex items-center space-x-4 mb-6">
-                      <div
-                        className={`${colors.accent} w-12 h-12 rounded-xl flex items-center justify-center`}
-                      >
-                        <span className="text-white font-bold text-lg">
-                          {study.id}
-                        </span>
-                      </div>
-                      <div>
-                        <h3 className="text-2xl font-bold text-gray-900">
-                          {study.title}
-                        </h3>
-                        <p className={`${colors.text} font-medium`}>
-                          {study.client} • {study.industry}
-                        </p>
-                      </div>
-                    </div>
-
-                    <div className="space-y-6">
-                      <div>
-                        <h4 className="text-lg font-semibold text-gray-900 mb-3">
-                          Challenge
-                        </h4>
-                        <p className="text-gray-600 leading-relaxed">
-                          {study.challenge}
-                        </p>
-                      </div>
-
-                      <div>
-                        <h4 className="text-lg font-semibold text-gray-900 mb-3">
-                          Solution
-                        </h4>
-                        <p className="text-gray-600 leading-relaxed">
-                          {study.solution}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div>
-                    <h4 className="text-lg font-semibold text-gray-900 mb-6">
-                      Results Achieved
-                    </h4>
-
-                    <div className="space-y-4 mb-8">
-                      {study.results.map((result, resultIndex) => (
-                        <div
-                          key={resultIndex}
-                          className={`${colors.bg} p-4 rounded-xl`}
-                        >
-                          <div className="flex items-center space-x-4">
-                            <div className={`${colors.text}`}>
-                              {result.icon}
-                            </div>
-                            <div>
-                              <div className="font-semibold text-gray-900">
-                                {result.metric}
-                              </div>
-                              <div
-                                className={`${colors.text} font-bold text-lg`}
-                              >
-                                {result.improvement}
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-
-                    <div className="bg-gray-50 p-6 rounded-xl border-l-4 border-brand-blue">
-                      <p className="text-gray-700 italic mb-4 leading-relaxed">
-                        &quot;{study.testimonial}&quot;
-                      </p>
-                      <div className="flex items-center space-x-3">
-                        <div className="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center">
-                          <span className="text-white font-bold text-sm">
-                            {study.client
-                              .split(" ")
-                              .map((word) => word[0])
-                              .join("")
-                              .substring(0, 2)}
-                          </span>
-                        </div>
-                        <div>
-                          <div className="font-semibold text-gray-900">
-                            {study.clientRole}
-                          </div>
-                          <div className="text-sm text-gray-600">
-                            {study.client}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-
-        <div className="text-center mt-16">
-          <div className="bg-gradient-to-r from-blue-50 to-purple-50 p-8 rounded-2xl">
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Ready to Achieve Similar Results?
-            </h3>
-            <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
-              Join these successful organizations and experience the difference
-              comprehensive Automation testing can make.
-            </p>
-            <Link href="/contact-us">
-              <button className="bg-brand-blue cursor-pointer text-white px-8 py-4 rounded-xl font-semibold hover:shadow-lg transition-all duration-300 flex items-center space-x-2 mx-auto group">
-                <span>Start Your Success Story</span>
-                <FaArrowRight className="group-hover:translate-x-1 transition-transform" />
-              </button>
-            </Link>
-          </div>
+                Read the {study.client} case study
+                <FaArrowRight className="h-3 w-3" aria-hidden="true" />
+              </Link>
+            </article>
+          ))}
         </div>
       </div>
     </section>

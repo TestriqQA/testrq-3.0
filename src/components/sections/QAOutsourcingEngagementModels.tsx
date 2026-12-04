@@ -15,15 +15,17 @@ const QAOutsourcingEngagementModels: React.FC = () => {
             title: "Dedicated QA Team",
             color: "indigo",
             description:
-                "a testing team that works exclusively on your product, as an extension of your own team, with full-time focus and continuity.",
+                "A team that works only on your product, as an extension of your own.",
+            bestWhen: "Ongoing development with a stable roadmap",
             href: "/dedicated-qa-team",
         },
         {
             icon: <FaBuilding className="text-3xl" />,
-            title: "Managed Testing Services",
+            title: "Managed Testing",
             color: "cyan",
             description:
-                "we own your entire QA function end-to-end, from strategy to execution to reporting, against agreed quality goals.",
+                "We own the whole QA function — strategy, execution and reporting — against agreed quality goals.",
+            bestWhen: "You want the outcome owned, not just people supplied",
             href: "/managed-testing-services",
         },
         {
@@ -31,15 +33,17 @@ const QAOutsourcingEngagementModels: React.FC = () => {
             title: "On-Demand / Project-Based QA",
             color: "green",
             description:
-                "flexible testing for a specific release, sprint, or launch — scale up for launches, scale down after.",
+                "Testing for a specific release, sprint or launch.",
+            bestWhen: "Work comes in bursts",
             href: "/qa-engineer-on-demand",
         },
         {
             icon: <FaUserPlus className="text-3xl" />,
-            title: "QA Staff Augmentation",
+            title: "Staff Augmentation",
             color: "orange",
             description:
-                "add individual ISTQB-certified QA engineers to your existing team to fill skill or capacity gaps.",
+                "Individual QA engineers join your team, under your management.",
+            bestWhen: "You run the process and need capacity",
             href: "/staff-augmentation",
         },
     ];
@@ -62,8 +66,7 @@ const QAOutsourcingEngagementModels: React.FC = () => {
                         <span className="text-sm">● Engagement Models</span>
                     </div>
                     <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                        QA Outsourcing{" "}
-                        <span className="text-brand-blue">Engagement Models</span>
+                        Ways to <span className="text-brand-blue">work with us</span>
                     </h2>
                     <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                         Choose the engagement model that fits how you build and release.
@@ -85,7 +88,10 @@ const QAOutsourcingEngagementModels: React.FC = () => {
                                     </div>
                                 </div>
                                 <div className="p-6 flex-1 flex flex-col">
-                                    <p className="text-gray-600 text-sm mb-4 flex-1">{model.description}</p>
+                                    <p className="text-gray-600 text-sm mb-2">{model.description}</p>
+                                    <p className="text-gray-800 text-sm mb-4 flex-1">
+                                        <strong>Best when:</strong> {model.bestWhen}
+                                    </p>
                                     <Link
                                         href={model.href}
                                         className={`inline-flex items-center gap-2 text-sm font-semibold ${colors.text} hover:underline`}
@@ -100,11 +106,22 @@ const QAOutsourcingEngagementModels: React.FC = () => {
                 </div>
 
                 <p className="text-center text-gray-600 mt-8">
-                    Not sure which model fits? You can also{" "}
+                    You can also{" "}
                     <Link href="/hire-qa-engineer" className="text-brand-blue font-semibold underline">
-                        hire QA engineers
-                    </Link>{" "}
-                    individually.
+                        hire QA engineers individually
+                    </Link>
+                    .
+                </p>
+
+                {/* Batch 1 brief (Dec 2026). No starting price until one is
+                    confirmed that matches Clutch and GoodFirms; this is the
+                    brief’s fallback sentence. */}
+                <p className="max-w-3xl mx-auto text-gray-700 leading-relaxed mt-6">
+                    <strong className="text-gray-900">What drives the cost:</strong> the model,
+                    the number of testers, the platforms in scope (web, mobile, API), how much
+                    automation you want, and the hours of overlap you need. Send us your team
+                    size and release cadence and we will send a fixed proposal, set against what
+                    the same work costs you in-house.
                 </p>
             </div>
         </section>
