@@ -148,7 +148,7 @@ const CityTestingWhyChooseSection: React.FC<CityTestingWhyChooseSectionProps> = 
                   </div>
                   <div className="flex items-center">
                     <Award className="h-3 w-3 text-yellow-500 mr-1" />
-                    <span className="text-gray-600">CMMI Level 5</span>
+                    <span className="text-gray-600">ISO 9001</span>
                   </div>
                   <div className="flex items-center">
                     <Award className="h-3 w-3 text-yellow-500 mr-1" />
