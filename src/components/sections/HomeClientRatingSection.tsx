@@ -92,7 +92,7 @@ const ClientRatingSection = () => {
       clientName: "Jake Browning",
       designation: "Director of Product and Technology",
       company: "Ragnar",
-      action: "ragnar-case-study",
+      action: "/ragnar-sports-platform",
       icon: (
         <Image
           title="Ragnar Logo"
@@ -110,7 +110,7 @@ const ClientRatingSection = () => {
       clientName: "Ranjan Upadhyay",
       designation: "Vice President - Operations",
       company: "Digiboxx",
-      action: "digiboxx-case-study",
+      action: "/digiboxx-case-study",
       icon: (
         <Image
           title="Digiboxx Logo"
@@ -128,7 +128,7 @@ const ClientRatingSection = () => {
       clientName: "Vinay Vikram Singh",
       designation: "Director",
       company: "Kanishka Software",
-      action: "kanishka-software-case-study",
+      action: "/kanishka-mobile-app",
       icon: (
         <Image
           title="Kanishka Software Logo"
@@ -146,7 +146,7 @@ const ClientRatingSection = () => {
       clientName: "Dave Hadden",
       designation: "Founder and President, Pro-ficiency",
       company: "Pro-ficiency",
-      action: "pro-ficiency-case-study",
+      action: "/pro-ficiency-case-study",
       icon: (
         <Image
           title="Pro-ficiency Logo"
