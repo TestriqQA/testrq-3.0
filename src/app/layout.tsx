@@ -41,11 +41,14 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Pure-Play Software Testing Company & QA Outsourcing | Testriq",
+    default: "Pure-Play Software Testing Company & QA Services | Testriq",
     template: "%s | Testriq",
   },
+  // Batch 2 page-content brief (Dec 2026). "QA Outsourcing" left the title
+  // so the homepage stops competing with /qa-outsourcing-services for that
+  // search; the old description ran to 206 characters and was truncated.
   description:
-    "Testriq is a leading pure-play software testing company offering expert QA outsourcing. Specialized in AI/ML validation, DevSecOps, and ISTQB-certified testing for global enterprises in US, UK, EU, and UAE.",
+    "Pure-play software testing company since 2010. ISTQB-certified QA teams for automation, performance, security and AI testing for US, UK, UAE and Indian teams.",
   keywords: [
     "pure-play software testing company",
     "QA outsourcing services",
@@ -77,7 +80,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.testriq.com/",
     siteName: "Testriq - Global Software Testing Services",
-    title: "Pure-Play Software Testing Company & QA Outsourcing | Testriq",
+    title: "Pure-Play Software Testing Company & QA Services | Testriq",
     description:
       "ISTQB Certified partner providing end-to-end QA, DevSecOps, and AI-driven quality engineering. Global reach serving US, UK, EU, India, and UAE markets.",
     // The Testriq wordmark on a 1200×630 canvas — the exact ratio every platform
@@ -109,7 +112,7 @@ export const metadata: Metadata = {
 
     site: "@testriq",
     creator: "@testriq",
-    title: "Pure-Play Software Testing Company & QA Outsourcing | Testriq",
+    title: "Pure-Play Software Testing Company & QA Services | Testriq",
     description:
       "Expert QA outsourcing and risk-based testing for global enterprises. Serving US, UK, EU, and Asia with ISTQB certified experts.",
     // Same card as og:image, for the same reasons (1.91:1 so nothing crops, PNG

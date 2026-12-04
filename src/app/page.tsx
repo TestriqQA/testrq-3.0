@@ -12,6 +12,7 @@ import HomeHeroSection from "@/components/sections/HomeHeroSection";
 // Importing them statically also emits their markup in correct DOM order rather
 // than inside a hidden div relocated by JS, which is better for crawlers.
 import HomeComprehensiveSoftwareTesting from "@/components/sections/HomeComprehensiveSoftwareTesting";
+import HomeWhatWeTest from "@/components/sections/HomeWhatWeTest";
 import HomeIndustryExpert from "@/components/sections/HomeIndustryExpert";
 import HomeOurImpact from "@/components/sections/HomeOurImpact";
 import HomeReadyToElevate from "@/components/sections/HomeReadyToElevate";
@@ -65,6 +66,8 @@ export default function Home() {
       <StructuredData data={professionalServiceSchema} />
       <MainLayout>
         <HomeHeroSection />
+        {/* Batch 2 brief: list of services (#services), before "The Global Paradigm Shift". */}
+        <HomeWhatWeTest />
         <HomeComprehensiveSoftwareTesting />
         <HomeComplianceSection />
         <HomeProcesses />

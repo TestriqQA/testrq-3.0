@@ -4,6 +4,10 @@ import ImageSlider from "../ImageSlider";
 import ImageMarquee from "../ImageMarque";
 import { FaCertificate } from "react-icons/fa6";
 import Link from "next/link";
+import { platform } from "@/app/(services)/qa-outsourcing-services/reviewsData";
+
+// Same figures as the review strips elsewhere — one source of truth.
+const clutch = platform("Clutch");
 
 const Hero = () => {
   // pb-8 rather than the original pb-16: the client logo strip at the bottom
@@ -52,18 +56,27 @@ const Hero = () => {
               Services & QA Solutions
             </h1>
 
+            {/* Intro and buttons from the Batch 2 page-content brief (Dec 2026).
+                The services are now linked from the "What we test" section
+                (#services) directly under the hero. */}
             <p className="text-gray-700 text-base md:text-lg mb-6">
-              With global regulations tightening and AI evolving rapidly, software needs more than just basic testing. Testriq delivers end-to-end <Link title="Quality Assurance Solutions" href="/quality-assurance-services" className="text-[theme(color.brand.blue)] underline">Quality Assurance</Link> to ensure your rapid development never compromises on reliability.
-              We use DevSecOps and advanced quality engineering to reduce risk for global enterprises. As an ISTQB Certified partner, we serve clients across the US, UK, EU, India, Asia, and the UAE.
+              Testriq is a pure-play software testing company. Since 2010 we have tested web, mobile, API and AI products for teams in the US, UK, UAE, India and beyond — as a dedicated QA team, a managed QA function, or extra hands for one release. Our ISTQB-certified engineers work inside your sprints, your tracker and your CI pipeline.
             </p>
 
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row justify-center items-center xl:justify-start gap-4 mb-8">
-              <Link title="contact-us" href="/contact-us">
-                <button className="flex items-center gap-2 py-3 px-5 border bg-[theme(color.brand.blue)] text-white font-semibold text-base md:text-lg rounded-md hover:scale-105 cursor-pointer w-full sm:w-auto">
-                  <span className="text-base">Get Started Today</span>
-                  <FaArrowRight className="w-4 h-5" />
-                </button>
+              <Link
+                href="/contact-us"
+                className="flex items-center justify-center gap-2 py-3 px-5 border bg-[theme(color.brand.blue)] text-white font-semibold text-base rounded-md hover:scale-105 w-full sm:w-auto"
+              >
+                Get a QA proposal
+                <FaArrowRight className="w-4 h-5" aria-hidden="true" />
+              </Link>
+              <Link
+                href="#services"
+                className="flex items-center justify-center gap-2 py-3 px-5 border-2 border-[theme(color.brand.blue)] text-[theme(color.brand.blue)] font-semibold text-base rounded-md hover:bg-sky-50 w-full sm:w-auto"
+              >
+                See our services
               </Link>
               {/* <button className="flex items-center gap-2 py-3 px-5 border border-[theme(color.brand.blue)] text-[theme(color.brand.blue)] font-semibold text-base md:text-lg rounded-md hover:cursor-pointer w-full sm:w-auto">
                 <FaPlay className="w-4 h-4" />
@@ -71,14 +84,17 @@ const Hero = () => {
               </button> */}
             </div>
 
-            {/* Stats */}
+            {/* Stats. Batch 2 brief (Dec 2026): "100% Client Satisfaction" was
+                removed — public reviews range from 4.3 to 5.0, so it was
+                contradicted by Testriq's own profiles — and replaced by the
+                Clutch rating, linked to the profile it can be checked against.
+                "500K", "180" and "24/7" stay as they are until the owner
+                confirms or withdraws them. */}
             <div className="flex flex-wrap justify-center md:justify-center xl:justify-start gap-6 lg:mx-0">
               {[
                 ["15+", "Years of Experience"],
                 ["500K", "Test Cases Executed"],
                 ["180", "Certified Experts"],
-                ["100%", "Client Satisfaction"],
-                ["24/7", "Availability"],
               ].map(([value, label], i) => (
                 <div key={i} className="text-center">
                   <p className="text-[theme(color.brand.blue)] font-bold text-2xl md:text-3xl">
@@ -87,6 +103,23 @@ const Hero = () => {
                   <p className="text-gray-700 text-base ">{label}</p>
                 </div>
               ))}
+              <Link
+                href={clutch.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-center hover:underline"
+              >
+                <p className="text-[theme(color.brand.blue)] font-bold text-2xl md:text-3xl">
+                  {clutch.rating}
+                </p>
+                <p className="text-gray-700 text-base">
+                  on Clutch ({clutch.count} {clutch.countLabel})
+                </p>
+              </Link>
+              <div className="text-center">
+                <p className="text-[theme(color.brand.blue)] font-bold text-2xl md:text-3xl">24/7</p>
+                <p className="text-gray-700 text-base ">Availability</p>
+              </div>
             </div>
           </div>
 

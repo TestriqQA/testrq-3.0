@@ -66,7 +66,10 @@ const HomeIndustryExpert = () => {
                         return (<Link href={card.action} key={card.title}>
                             <div className='flex flex-col justify-center items-center text-center ring-sky-200 ring-1 bg-white rounded-lg p-5 md:p-5 h-55 gap-y-5 transition duration-300 transform hover:shadow-sky-200 hover:shadow-lg hover:-translate-y-2'>
                                 <span className='text-3xl bg-sky-100 p-2 rounded-xl'>{card.icon}</span>
-                                <h2 className='text-xl'>{card.title}</h2>
+                                {/* h3 under the "Industry Expertise" h2 (Batch 2 brief):
+                                    eight sibling h2s made each industry look like
+                                    its own page section. */}
+                                <h3 className='text-xl'>{card.title}</h3>
                                 <p className='text-gray-500 text-sm'>{card.detail}</p>
                             </div>
                         </Link>

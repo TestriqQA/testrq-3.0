@@ -22,6 +22,8 @@ const impactSection: {
     title: string;
     badge: string;
     description: string;
+    /** Optional one-line result shown under the description (Batch 2 brief). */
+    result?: string;
     action: string;
   }[];
 }[] = [
@@ -39,6 +41,7 @@ const impactSection: {
           badge: "Graphic design Success Story",
           description:
             "Ensured smooth UI updates and feature rollouts with a complete testing strategy across all devices and platforms.",
+          result: "Testing Canva’s web, Android and iOS releases since 2018.",
           // The real route. /canva-case-study only 301s here (redirect-map.ts),
           // and an internal link should not spend a redirect hop to arrive.
           action: "/canva-design-platform",
@@ -87,6 +90,9 @@ const HomeOurImpact = () => {
               {study.badge}
             </span>
             <p className="text-gray-500 text-sm py-2">{study.description}</p>
+            {study.result && (
+              <p className="text-sm font-semibold text-gray-800">{study.result}</p>
+            )}
           </Link>
         ))}
       </div>

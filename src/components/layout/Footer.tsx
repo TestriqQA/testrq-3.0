@@ -49,6 +49,8 @@ const coreService = [
 ];
 
 const specializedTesting = [
+  // Batch 2 brief (Dec 2026): only three pages linked here before.
+  { title: "QA Testing Services", path: "/quality-assurance-services" },
   { title: "Manual Testing", path: "/manual-testing-services" },
   { title: "Automation Testing", path: "/automation-testing-services" },
   { title: "API Testing", path: "/api-testing" },

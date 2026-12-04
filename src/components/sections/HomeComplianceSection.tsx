@@ -55,10 +55,19 @@ const HomeComplianceSection = () => {
                     <div className="w-full lg:w-1/2 relative">
                         <div className="relative z-10 p-8 rounded-3xl bg-gradient-to-br from-white to-sky-50 shadow-2xl border border-sky-100">
                             {/* Decorative graphics or can be an image */}
+                            {/* Batch 2 brief (Dec 2026): the "100% GDPR & Privacy
+                                Compliance Verified" and "SOC2 Type II Security
+                                Standard" tiles were removed — testing cannot verify
+                                a client's GDPR compliance, and there is no SOC 2
+                                Type II report behind the second (nor behind the
+                                "SOC2 Type II & GDPR" card, now "GDPR & Data
+                                Privacy"). The two ISO tiles name the standards
+                                only: whether to say "certified" or "aligned" is
+                                still open (ISO 27001 re-certification). */}
                             <div className="space-y-6">
                                 <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-sky-50">
-                                    <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">100%</div>
-                                    <div className="text-sm font-medium text-gray-800">GDPR & Privacy Compliance Verified</div>
+                                    <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-700 font-bold text-xs">ISO</div>
+                                    <div className="text-sm font-medium text-gray-800">ISO 9001 Quality Management</div>
                                 </div>
                                 <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-sky-50 ml-8">
                                     {/* blue-700: blue-600 (#155dfc) on bg-blue-100 (#dbeafe) is
@@ -68,8 +77,8 @@ const HomeComplianceSection = () => {
                                     <div className="text-sm font-medium text-gray-800">29119 Testing Methodology Applied</div>
                                 </div>
                                 <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-sky-50">
-                                    <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 font-bold">SOC</div>
-                                    <div className="text-sm font-medium text-gray-800">SOC2 Type II Security Standard</div>
+                                    <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-700 font-bold text-xs">ISO</div>
+                                    <div className="text-sm font-medium text-gray-800">ISO/IEC 27001 Information Security</div>
                                 </div>
                             </div>
                             {/* Abstract decoration */}
