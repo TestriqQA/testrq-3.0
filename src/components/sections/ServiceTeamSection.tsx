@@ -90,7 +90,7 @@ const aakashYadav: ServiceTeamPerson = {
   linkedin: "https://www.linkedin.com/in/aakashyadav9890/",
   src: "/aakash-yadav.webp",
   blurb:
-    "Works on the tooling and automation side how a suite is built so it still runs cleanly a year later.",
+    "Works on the tooling and automation side — how a suite is built so it still runs cleanly a year later.",
   knowsAbout: ["Test automation", "Automation framework design", "QA tooling"],
 };
 

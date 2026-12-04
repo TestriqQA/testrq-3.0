@@ -3,6 +3,7 @@
 import Link from "next/link";
 import React from "react";
 import { BOOKING_URL } from "@/lib/booking";
+import { platform } from "@/app/(services)/qa-outsourcing-services/reviewsData";
 import PhoneLinks from "@/components/ui/PhoneLinks";
 import {
   FaArrowRight,
@@ -10,6 +11,10 @@ import {
   FaEnvelope,
   FaCalendarAlt,
 } from "react-icons/fa";
+
+// Same Clutch figure and profile link as the review strip at the top of the
+// page, so the two never disagree.
+const clutch = platform("Clutch");
 
 const AutomationTestingReadyToEnsureQuality: React.FC = () => {
   return (
@@ -21,10 +26,13 @@ const AutomationTestingReadyToEnsureQuality: React.FC = () => {
             with Intelligent Automation?
           </h2>
           <p className="text-xl text-blue-100 max-w-4xl mx-auto leading-relaxed">
-            Transform your testing strategy with our cutting-edge automation
-            solutions. Reduce testing time by 80%, increase coverage, and
-            deliver higher quality software faster with our expert automation
-            testing services.
+            Transform your testing strategy with automation built around your
+            release cycle.{" "}
+            <Link href="/phyllo-case-study" className="text-white underline">
+              For Phyllo
+            </Link>
+            , we cut release cycles by 80%, from more than 10 days to 2, while
+            increasing coverage.
           </p>
         </div>
 
@@ -42,10 +50,11 @@ const AutomationTestingReadyToEnsureQuality: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold mb-1">
-                    80% Faster Testing Cycles
+                    Up to 80% Shorter Release Cycles
                   </h4>
                   <p className="text-blue-100 text-sm">
-                    Accelerated testing with intelligent automation frameworks
+                    Phyllo&apos;s release cycle went from more than 10 days to 2
+                    days.
                   </p>
                 </div>
               </div>
@@ -84,10 +93,11 @@ const AutomationTestingReadyToEnsureQuality: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold mb-1">
-                    Self-Healing Test Scripts
+                    Low-Maintenance Test Scripts
                   </h4>
                   <p className="text-blue-100 text-sm">
-                    Intelligent automation with minimal maintenance overhead
+                    Page Object Model and stable test data, so a UI change means
+                    one fix, not fifty.
                   </p>
                 </div>
               </div>
@@ -204,17 +214,29 @@ const AutomationTestingReadyToEnsureQuality: React.FC = () => {
                       1,200+
                     </div>
                     <div className="text-xs text-gray-500">
-                      Projects Automated
+                      Automation projects since 2010
                     </div>
                   </div>
                   <div>
                     <div className="text-lg font-bold text-green-600">80%</div>
-                    <div className="text-xs text-gray-500">Time Reduction</div>
+                    <div className="text-xs text-gray-500">
+                      Shorter release cycle (Phyllo)
+                    </div>
                   </div>
-                  <div>
-                    <div className="text-lg font-bold text-blue-600">300%</div>
-                    <div className="text-xs text-gray-500">Average ROI</div>
-                  </div>
+                  <Link
+                    href={clutch.profileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${clutch.rating} out of 5 on Clutch, from ${clutch.count} reviews — opens Clutch in a new tab`}
+                    className="block rounded-lg hover:bg-blue-50"
+                  >
+                    <div className="text-lg font-bold text-blue-600">
+                      {clutch.rating}
+                    </div>
+                    <div className="text-xs text-gray-500">
+                      Clutch rating, {clutch.count} reviews
+                    </div>
+                  </Link>
                 </div>
               </div>
             </div>
