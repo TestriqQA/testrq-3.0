@@ -73,7 +73,7 @@ export const webAppTestingServiceSchema = {
     }
     // F-44.1: FAQPage intentionally NOT in @graph — page-side
     // createFaqPageSchema(faqsForSchema) on /web-application-testing-services
-    // is the single source of truth, mirroring the WebappFAQs UI content.
+    // is the single source of truth, mirroring the visible FAQ content (web-application-testing-services/faqs.ts).
     // Removed stale generic Q&As ("what types of web apps", "how long does
     // testing take", etc.) that were NOT in the visible UI (violating
     // Google's FAQPage content-must-match-visible-UI policy).
@@ -355,8 +355,11 @@ export const desktopAppTestingSchema = {
 export const mobileAppTestingSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Global Mobile Application Testing Services 2026",
-  "description": "Expert-led mobile app testing across iOS 19 and Android 15. Specialized in 5G optimization, security penetration testing, and ISO 29119 compliance for 24,000+ device combinations.",
+  // Name matches the page's H1; the description restates the Batch 2 brief's
+  // meta description. The old one claimed "iOS 19" and "24,000+ device
+  // combinations", both removed from the page (Dec 2026).
+  "name": "Mobile App Testing Services for iOS and Android",
+  "description": "Mobile app testing services on real iOS and Android devices: functional, performance, security and release-readiness testing before every app-store submission.",
   "provider": {
     "@type": "Organization",
     "name": "Testriq QA Lab",
