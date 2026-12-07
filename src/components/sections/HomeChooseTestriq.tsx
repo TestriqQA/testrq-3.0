@@ -17,11 +17,13 @@ const HomeChooseTestriq = () => {
         )
     };
 
-    const industrySolutions = [
+    // Batch 2 brief (Dec 2026): "ensuring 99.9% uptime" removed from the SaaS
+    // card — testing does not ensure a client's uptime.
+    const industrySolutions: { icon: typeof Zap; title: string; detail: string; href?: string }[] = [
         {
             icon: Zap,
             title: 'B2B SaaS & Insurance Platforms',
-            detail: 'Expert system and API testing for multi-tenant architectures, ensuring 99.9% uptime, data integrity, and high-performance insurance software.'
+            detail: 'Expert system and API testing for multi-tenant architectures, covering data integrity and high-performance insurance software.'
         },
         {
             icon: Cpu,
@@ -31,6 +33,9 @@ const HomeChooseTestriq = () => {
         {
             icon: Users,
             title: 'Offshore QA & Augmentation',
+            // Batch 2 brief: link this card to the outsourcing page. "24/7"
+            // stays until the owner confirms or replaces it (hero counter too).
+            href: '/qa-outsourcing-services',
             detail: 'Leverage cost-effective Offshore QA Testing without sacrificing quality. Our 24/7 model seamlessly integrates with your local development teams.'
         },
     ];
@@ -56,7 +61,15 @@ const HomeChooseTestriq = () => {
                         <div className='w-12 h-12 flex items-center justify-center bg-white rounded-xl shadow-sm mb-6'>
                             <card.icon className='text-[theme(color.brand.blue)]' size={24} />
                         </div>
-                        <h3 className='text-xl font-bold text-gray-900 mb-4'>{card.title}</h3>
+                        <h3 className='text-xl font-bold text-gray-900 mb-4'>
+                            {card.href ? (
+                                <Link href={card.href} className='hover:text-[theme(color.brand.blue)] hover:underline'>
+                                    {card.title}
+                                </Link>
+                            ) : (
+                                card.title
+                            )}
+                        </h3>
                         <p className='text-gray-600 text-sm leading-relaxed'>{card.detail}</p>
                     </div>
                 ))}

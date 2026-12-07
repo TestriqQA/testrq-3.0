@@ -184,11 +184,9 @@ export const SERVICE_DIRECT_ANSWERS: Readonly<Record<string, ServiceDirectAnswer
         answer:
             "Migration testing proves that data, applications and systems still work after moving to a new platform. Testriq verifies completeness and correctness on the far side of the move, targeting the two failure modes that matter: data lost quietly in transit, and functionality that worked before and no longer does.",
     },
-    "mobile-application-testing": {
-        question: "What is mobile application testing?",
-        answer:
-            "Mobile application testing covers the fragmentation a single device can never reveal — tens of thousands of Android combinations alongside current iOS releases. Testriq tests function, performance and security across that matrix, including mobile penetration testing, because a crash in the first days costs most of the installs.",
-    },
+    // mobile-application-testing removed (Batch 2 brief, Dec 2026): the page was
+    // rewritten and opens with its own hero; the old answer's "tens of
+    // thousands of Android combinations" was one of the unsourced figures.
     "performance-testing-services": {
         question: "What is performance testing?",
         answer:
@@ -259,11 +257,8 @@ export const SERVICE_DIRECT_ANSWERS: Readonly<Record<string, ServiceDirectAnswer
         answer:
             "Usability testing observes whether real people can complete the tasks your product exists for, rather than whether a feature technically works. Testriq runs UX audits, mobile app usability sessions and user research, then reports the points where users hesitate, misread the interface or abandon the journey altogether.",
     },
-    "web-application-testing-services": {
-        question: "What is web application testing?",
-        answer:
-            "Web application testing combines manual specialists with automated frameworks to keep a platform secure, fast and resilient as it changes. Testriq covers requirements and DOM review, automated regression suites, performance and stress testing, and real-user acceptance — run continuously rather than as one phase before launch.",
-    },
+    // web-application-testing-services removed (Batch 2 brief, Dec 2026): the
+    // brief drops the "What is web application testing?" definition.
 };
 
 /** The answer for a slug, or null where the page already opens with one. */

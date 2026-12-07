@@ -110,6 +110,17 @@ const QAOutsourcingServices: React.FC = () => {
                         );
                     })}
                 </div>
+
+                {/* Batch 2 brief (Dec 2026): link the QA testing services page,
+                    which had almost no inbound links. A line rather than a ninth
+                    card, so the four-column grid stays even. */}
+                <p className="text-center text-gray-700 mt-8">
+                    See everything our{" "}
+                    <Link href="/quality-assurance-services" className="text-brand-blue font-semibold underline">
+                        QA testing services
+                    </Link>{" "}
+                    cover.
+                </p>
             </div>
         </section>
     );
