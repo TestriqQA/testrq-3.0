@@ -15,8 +15,8 @@ const QADocumentationChallenges = () => {
         },
         {
             id: 2,
-            title: "Solving the 68% Traceability Gap",
-            description: "68% of teams struggle with fragmented tools that break the link between requirements and defects.",
+            title: "Closing the Traceability Gap",
+            description: "Fragmented tools break the link between requirements, test cases and defects.",
             solution: "RTM frameworks linking test cases directly to requirement IDs for rigorous Quality Gates.",
             icon: <FaLink className="text-red-600" />,
             tag: "Requirement Mapping"
@@ -24,7 +24,7 @@ const QADocumentationChallenges = () => {
         {
             id: 3,
             title: "Scaling at AI & CI/CD Speed",
-            description: <>Documentation often lags behind the codebase in 90% of organizations utilizing <Link href="/automation-testing-services" className="text-brand-blue underline decoration-brand-blue">CI/CD pipelines</Link>.</>,
+            description: <>Documentation often lags behind the codebase in teams shipping through <Link href="/automation-testing-services" className="text-brand-blue underline decoration-brand-blue">CI/CD pipelines</Link>.</>,
             solution: "6-step maintenance process evolving with code via usage analytics to eliminate debt.",
             icon: <FaSync className="text-purple-600" />,
             tag: "Pipeline Maintenance"
@@ -39,9 +39,9 @@ const QADocumentationChallenges = () => {
         },
         {
             id: 5,
-            title: "Zero-Finding Regulatory Audits",
+            title: "Audit-Ready Regulatory Documentation",
             description: <>For MedTech & FinTech, documentation is a legal mandate <Link href="/healthcare-testing-services" className="text-brand-blue underline decoration-brand-blue">(FDA 21 CFR Part 11, HIPAA)</Link>.</>,
-            solution: "Rigorous validation protocols achieving 100% first-time FDA compliance.",
+            solution: "Validation protocols and traceability matrices written to support FDA 21 CFR Part 11 and HIPAA audits.",
             icon: <FaCheckCircle className="text-green-600" />,
             tag: "Legal Compliance"
         },

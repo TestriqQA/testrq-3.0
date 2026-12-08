@@ -138,7 +138,7 @@ const CypressTestingPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="Cypress E2E + Component Test Automation"
-    schemaDescription="Cypress E2E + component testing services — suite architecture, network stubbing, Cypress Cloud parallelisation, accessibility scanning, CI/CD integration. ISTQB-certified + ISO 9001 + ISO/IEC 27001-controlled."
+    schemaDescription="Cypress E2E + component testing services — suite architecture, network stubbing, Cypress Cloud parallelisation, accessibility scanning, CI/CD integration. Run by ISTQB-certified engineers under documented QA and information-security processes."
   />
 );
 

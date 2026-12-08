@@ -8,7 +8,6 @@ import {
   FaCheckCircle,
   FaExclamationTriangle,
   FaGlobe,
-  FaLock,
   FaFileAlt,
   FaChartLine,
   FaUsers,
@@ -25,16 +24,6 @@ const BankingComplianceSection: React.FC = () => {
       penalty: "Up to $100,000/month in fines",
       color: "from-red-500 to-pink-600",
       bgColor: "bg-red-50",
-    },
-    {
-      icon: FaLock,
-      title: "SOC2 Type II & ISO 27001",
-      fullName: "Global Security Standards",
-      description: "Maintaining strict internal controls over data security, availability, and privacy.",
-      requirements: ["Data Confidentiality", "Network Integrity", "Incident Response", "Physical Security"],
-      penalty: "Loss of institutional trust",
-      color: "from-blue-500 to-cyan-500",
-      bgColor: "bg-blue-50",
     },
     {
       icon: FaGavel,
@@ -293,13 +282,13 @@ const BankingComplianceSection: React.FC = () => {
                 Compliance Success Metrics
               </h4>
               <div className="space-y-6">
+                {/* "Audit Pass Rate 100%" and "Compliance Violations 0" removed
+                    8 Dec 2026: Testriq must not imply it guarantees a successful
+                    audit (Aakash Yadav, point 6), and neither figure had a
+                    measured basis (point 2). */}
                 <div className="flex justify-between items-center">
-                  <span>Audit Pass Rate</span>
-                  <span className="font-bold text-2xl">100%</span>
-                </div>
-                <div className="flex justify-between items-center">
-                  <span>Compliance Violations</span>
-                  <span className="font-bold text-2xl">0</span>
+                  <span>Evidence per test run</span>
+                  <span className="font-bold text-lg">Control-mapped</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span>Average Audit Preparation Time</span>

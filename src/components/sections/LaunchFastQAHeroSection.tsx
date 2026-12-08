@@ -8,6 +8,10 @@ import Link from "next/link";
 import { FaArrowRight, FaPlay, FaHome, FaChevronRight } from "react-icons/fa";
 import Lightbox from "../VideoLightBox";
 import LaunchFastQAAnimation from "./LaunchFastQAAnimation";
+import { platform } from "@/app/(services)/qa-outsourcing-services/reviewsData";
+
+// Same Clutch figure and profile link as the review strips elsewhere.
+const clutch = platform("Clutch");
 
 const LaunchFastQAHeroSection: React.FC = () => {
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
@@ -86,25 +90,35 @@ const LaunchFastQAHeroSection: React.FC = () => {
               </button>
             </div>
 
-            {/* Stats */}
+            {/* Stats. Quick Wins check (Dec 2026): "48hr" and "99.5% Launch
+                Success Rate" had no stated basis and were removed; every
+                figure here can be checked. */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-8">
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-blue-600">
-                  48hr
+                  Since 2010
                 </div>
-                <div className="text-sm text-gray-600">Rapid Turnaround</div>
+                <div className="text-sm text-gray-600">Testing software</div>
               </div>
-              <div className="text-center">
+              <Link
+                href={clutch.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${clutch.rating} out of 5 on Clutch, from ${clutch.count} reviews — opens Clutch in a new tab`}
+                className="text-center rounded-lg hover:bg-blue-50"
+              >
                 <div className="text-2xl md:text-3xl font-bold text-green-600">
-                  99.5%
+                  {clutch.rating}
                 </div>
-                <div className="text-sm text-gray-600">Launch Success Rate</div>
-              </div>
+                <div className="text-sm text-gray-600">
+                  Clutch rating, {clutch.count} reviews
+                </div>
+              </Link>
               <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-purple-600">
-                  20+
+                <div className="text-xl md:text-2xl font-bold text-purple-600">
+                  Pre-launch QA
                 </div>
-                <div className="text-sm text-gray-600">Startups Launched</div>
+                <div className="text-sm text-gray-600">For startups, MVPs and growing products</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-orange-600">

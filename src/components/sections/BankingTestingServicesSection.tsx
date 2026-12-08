@@ -49,7 +49,7 @@ const BankingTestingServicesSection: React.FC = () => {
   ];
 
   const serviceStats = [
-    { value: "100%", label: "Compliance Success Rate" },
+    { value: "Audit-ready", label: "Compliance Evidence" },
     { value: "95%", label: "Security Vulnerability Reduction" },
     { value: "80%", label: "Performance Improvement" },
     { value: "24/7", label: "Monitoring & Support" },

@@ -48,11 +48,11 @@ const ApiWhyChooseTestriq: React.FC = () => {
     },
     {
       icon: <FaAward className="w-8 h-8" />,
-      title: "ISO 27001",
-      shortTitle: "Security Standard",
+      title: "Structured Security",
+      shortTitle: "Security Practices",
       description:
         "Global security standards to protect your data with the highest level of integrity.",
-      stats: "ISO Approved",
+      stats: "Documented Controls",
       color: "purple",
       gradient: "from-purple-500 to-purple-600",
       features: [
@@ -213,10 +213,10 @@ const ApiWhyChooseTestriq: React.FC = () => {
               <div className="text-gray-700 text-sm">APIs Tested</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-green-600 mb-2">
-                99.8%
+              <div className="text-xl font-bold text-green-600 mb-2">
+                Risk-based
               </div>
-              <div className="text-gray-700 text-sm">Bug Detection</div>
+              <div className="text-gray-700 text-sm">Defect Detection</div>
             </div>
             <div>
               <div className="text-3xl font-bold text-purple-600 mb-2">
@@ -240,7 +240,7 @@ const ApiWhyChooseTestriq: React.FC = () => {
               Ready to Experience the Difference?
             </h3>
             <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
-              Join 200+ companies who trust our API testing expertise. Get
+              Join the businesses that trust our API testing expertise. Get
               started with a comprehensive API assessment and see why we&apos;re the
               preferred choice.
             </p>

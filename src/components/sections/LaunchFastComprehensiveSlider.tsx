@@ -20,7 +20,6 @@ const LaunchFastComprehensiveSlider: React.FC = () => {
       id: "rapid-functional",
       title: "Rapid Functional Testing",
       icon: <FaBolt className="text-2xl" />,
-      percentage: "98%",
       color: "blue",
       description:
         "Lightning-fast functional validation for agile development cycles",
@@ -38,7 +37,6 @@ const LaunchFastComprehensiveSlider: React.FC = () => {
       id: "performance-optimization",
       title: "Performance Optimization",
       icon: <FaRocket className="text-2xl" />,
-      percentage: "95%",
       color: "green",
       description: "Speed and scalability testing for optimal user experience",
       features: [
@@ -55,7 +53,6 @@ const LaunchFastComprehensiveSlider: React.FC = () => {
       id: "security-validation",
       title: "Security Validation",
       icon: <FaShieldAlt className="text-2xl" />,
-      percentage: "100%",
       color: "purple",
       description: "Essential security testing for secure product launches",
       features: [
@@ -72,7 +69,6 @@ const LaunchFastComprehensiveSlider: React.FC = () => {
       id: "mobile-app-testing",
       title: "Mobile App Testing",
       icon: <FaMobile className="text-2xl" />,
-      percentage: "97%",
       color: "orange",
       description: "Comprehensive mobile testing for successful app launches",
       features: [
@@ -89,7 +85,6 @@ const LaunchFastComprehensiveSlider: React.FC = () => {
       id: "web-application-testing",
       title: "Web Application Testing",
       icon: <FaDesktop className="text-2xl" />,
-      percentage: "99%",
       color: "teal",
       description:
         "Cross-browser compatibility and responsive design validation",
@@ -107,7 +102,6 @@ const LaunchFastComprehensiveSlider: React.FC = () => {
       id: "api-integration-testing",
       title: "API & Integration Testing",
       icon: <FaCloud className="text-2xl" />,
-      percentage: "96%",
       color: "indigo",
       description: "Rapid API validation and integration testing",
       features: [
@@ -236,48 +230,16 @@ const LaunchFastComprehensiveSlider: React.FC = () => {
                 <h4 className="text-lg font-semibold text-gray-900 mb-2">
                   {testingTypes[activeTab].title}
                 </h4>
-                <div className="text-3xl font-bold text-gray-900">
-                  {testingTypes[activeTab].percentage}
-                  <span className="text-lg text-gray-600"> success rate</span>
-                </div>
               </div>
 
-              {/* Progress Visualization */}
+              {/* Quick Wins check (Dec 2026): the per-tab "success rate" and
+                  "Test Coverage" percentages and the "48hr" tile had no
+                  stated basis and were removed. */}
               <div className="space-y-4">
-                <div>
-                  <div className="flex justify-between text-sm mb-2">
-                    <span className="text-gray-600">Test Coverage</span>
-                    <span
-                      className={`font-medium ${testingTypes[activeTab].color === "blue"
-                        ? "text-blue-600"
-                        : testingTypes[activeTab].color === "green"
-                          ? "text-green-600"
-                          : testingTypes[activeTab].color === "purple"
-                            ? "text-purple-600"
-                            : testingTypes[activeTab].color === "orange"
-                              ? "text-orange-600"
-                              : testingTypes[activeTab].color === "teal"
-                                ? "text-teal-600"
-                                : "text-indigo-600"
-                        }`}
-                    >
-                      {testingTypes[activeTab].percentage}
-                    </span>
-                  </div>
-                  <div className="w-full bg-gray-200 rounded-full h-3">
-                    <div
-                      className={`bg-gradient-to-r ${getProgressColor(
-                        testingTypes[activeTab].color
-                      )} h-3 rounded-full transition-all duration-1000`}
-                      style={{ width: testingTypes[activeTab].percentage }}
-                    ></div>
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-2 gap-4 mt-6">
+                <div className="grid grid-cols-2 gap-4">
                   <div className="text-center p-3 bg-white rounded-lg">
-                    <div className="text-2xl font-bold text-gray-900">48hr</div>
-                    <div className="text-sm text-gray-600">Avg Turnaround</div>
+                    <div className="text-2xl font-bold text-gray-900">Since 2010</div>
+                    <div className="text-sm text-gray-600">Testing software</div>
                   </div>
                   <div className="text-center p-3 bg-white rounded-lg">
                     <div className="text-2xl font-bold text-gray-900">24/7</div>

@@ -57,7 +57,7 @@ const SecurityTestingReadyToEnsureQuality: React.FC = () => {
               </div>
               <div className="flex items-center space-x-2 py-2">
                 <FaCheckCircle className="text-green-600" />
-                <span>100% Compliance Success</span>
+                <span>Control-mapped compliance evidence</span>
               </div>
             </div>
           </div>

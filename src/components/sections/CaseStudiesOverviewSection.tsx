@@ -182,8 +182,8 @@ const CaseStudiesOverviewSection = () => {
               <p className="text-blue-100 text-sm">Projects Completed</p>
             </div>
             <div className="text-center">
-              <div className="text-3xl font-bold mb-2">200+</div>
-              <p className="text-blue-100 text-sm">Happy Clients</p>
+              <div className="text-2xl font-bold mb-2">Multi-industry</div>
+              <p className="text-blue-100 text-sm">Clients Supported</p>
             </div>
             <div className="text-center">
               <div className="text-3xl font-bold mb-2">25+</div>

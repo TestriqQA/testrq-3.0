@@ -19,14 +19,14 @@ const CorporateQATrainingWhyChooseTestriq: React.FC = () => {
       description: (
         <>Learn from <Link href="/about-us" className="text-gray-600 hover:text-brand-blue hover:underline decoration-brand-blue">industry experts</Link> with 10+ years of experience and international certifications.</>
       ),
-      stats: "50+ Certified Instructors",
+      stats: "ISTQB-Certified Team",
     },
     {
       icon: <FaUsers className="text-3xl text-green-600" />,
-      title: "300+ Professionals Trained",
+      title: "Corporate QA Training",
       description:
-        "Join a community of QA professionals who have successfully transformed their careers with us.",
-      stats: "99.5% Success Rate",
+        "Corporate QA training and customized software testing programs, built around your team's stack and release cadence.",
+      stats: "ISTQB exam preparation",
     },
     {
       icon: <FaGraduationCap className="text-3xl text-purple-600" />,
@@ -40,7 +40,7 @@ const CorporateQATrainingWhyChooseTestriq: React.FC = () => {
       title: "Proven ROI",
       description:
         "Our training programs deliver measurable improvements in software quality and team productivity.",
-      stats: "40% Quality Improvement",
+      stats: "Defect-Detection Metrics",
     },
     {
       icon: <FaHandshake className="text-3xl text-red-600" />,
@@ -51,10 +51,10 @@ const CorporateQATrainingWhyChooseTestriq: React.FC = () => {
     },
     {
       icon: <FaGlobe className="text-3xl text-indigo-600" />,
-      title: "Global Recognition",
+      title: "ISTQB Exam Preparation",
       description:
-        "Industry-recognized certifications that are valued by employers worldwide.",
-      stats: "Globally Recognized",
+        "Testriq certificate of completion, plus ISTQB exam preparation. The ISTQB certificate itself is awarded by the exam board.",
+      stats: "ISTQB Foundation & Advanced",
     },
     {
       icon: <FaClock className="text-3xl text-teal-600" />,
@@ -69,24 +69,6 @@ const CorporateQATrainingWhyChooseTestriq: React.FC = () => {
       description:
         "Comprehensive quality checks and feedback mechanisms to ensure effective learning outcomes.",
       stats: "100% Quality Assured",
-    },
-  ];
-
-  const testimonials = [
-    {
-      quote:
-        "Testriq's training transformed our entire QA process. Our team's efficiency improved by 60% within 3 months.",
-      rating: 5,
-    },
-    {
-      quote:
-        "The hands-on approach and expert instructors made all the difference. Highly recommend for any QA team.",
-      rating: 5,
-    },
-    {
-      quote:
-        "Best investment we made for our team. The certification program is world-class and very practical.",
-      rating: 5,
     },
   ];
 
@@ -107,9 +89,8 @@ const CorporateQATrainingWhyChooseTestriq: React.FC = () => {
             </span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            With over a decade of experience in <Link href="/" className="text-gray-600 hover:text-brand-blue hover:underline decoration-brand-blue">software testing</Link> and training,
-            we&apos;ve helped hundreds of organizations build world-class QA
-            teams.
+            Testing <Link href="/" className="text-gray-600 hover:text-brand-blue hover:underline decoration-brand-blue">software</Link> since 2010, we have trained 300+ QA
+            professionals in the skills their teams use every day.
           </p>
         </div>
 
@@ -136,67 +117,36 @@ const CorporateQATrainingWhyChooseTestriq: React.FC = () => {
           ))}
         </div>
 
-        {/* Testimonials Section */}
-        <div className="bg-gradient-to-r from-brand-blue to-blue-600 rounded-2xl p-8 text-white">
-          <div className="text-center mb-12">
-            <h3 className="text-2xl md:text-3xl font-bold mb-4">
-              What Our Clients Say
-            </h3>
-            <p className="text-blue-100 max-w-2xl mx-auto">
-              Don&apos;st just take our word for it. Here&apos;s what industry
-              leaders say about our training programs.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {testimonials.map((testimonial, index) => (
-              <div
-                key={index}
-                className="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20"
-              >
-                <div className="flex items-center mb-4">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <svg
-                      key={i}
-                      className="w-5 h-5 text-yellow-400 fill-current"
-                      viewBox="0 0 20 20"
-                    >
-                      <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
-                    </svg>
-                  ))}
-                </div>
-                <p className="text-blue-600 mb-4 italic">
-                  &quot;{testimonial.quote}&quot;
-                </p>
-              </div>
-            ))}
-          </div>
-
+        {/* Training facts. The unnamed client testimonials that used to sit
+            here were removed (Quick Wins doc, Dec 2026): no named client
+            stood behind them. Add a named, verified review (e.g. from
+            Clutch) here when one exists. */}
+        <div className="bg-gradient-to-br from-gray-50 to-blue-50 rounded-2xl p-8 border border-gray-200">
           {/* Stats Section */}
-          <div className="mt-16 grid md:grid-cols-4 gap-8 text-center">
+          <div className="grid md:grid-cols-4 gap-8 text-center">
             <div className="p-6">
-              <div className="text-3xl md:text-4xl font-bold text-blue-600 mb-2">
-                300+
+              <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                Custom
               </div>
-              <div className="text-gray-600">Professionals Trained</div>
+              <div className="text-gray-600">Programs built for your team</div>
             </div>
             <div className="p-6">
               <div className="text-3xl md:text-4xl font-bold text-green-600 mb-2">
-                50+
+                15
               </div>
-              <div className="text-gray-600">Companies Served</div>
+              <div className="text-gray-600">Max Participants per Batch</div>
             </div>
             <div className="p-6">
-              <div className="text-3xl md:text-4xl font-bold text-purple-600 mb-2">
-                99.5%
+              <div className="text-2xl md:text-3xl font-bold text-purple-600 mb-2">
+                ISTQB
               </div>
-              <div className="text-gray-600">Success Rate</div>
+              <div className="text-gray-600">Exam-aligned curriculum</div>
             </div>
             <div className="p-6">
               <div className="text-3xl md:text-4xl font-bold text-orange-600 mb-2">
-                10+
+                2010
               </div>
-              <div className="text-gray-600">Years Experience</div>
+              <div className="text-gray-600">Testing Software Since</div>
             </div>
           </div>
         </div>

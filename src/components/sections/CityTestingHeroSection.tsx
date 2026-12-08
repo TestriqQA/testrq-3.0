@@ -213,8 +213,8 @@ const CityTestingHeroSection: React.FC<CityTestingHeroSectionProps> = ({ cityDat
               <div className="flex items-center">
                 <Award className="h-8 w-8 text-yellow-500 mr-3" />
                 <div>
-                  <div className="text-sm font-bold text-gray-900">ISO 27001</div>
-                  <div className="text-xs text-gray-600">Certified</div>
+                  <div className="text-sm font-bold text-gray-900">ISTQB</div>
+                  <div className="text-xs text-gray-600">Certified engineers</div>
                 </div>
               </div>
             </div>
@@ -229,8 +229,11 @@ const CityTestingHeroSection: React.FC<CityTestingHeroSectionProps> = ({ cityDat
                   <Star className="h-4 w-4 fill-current" />
                 </div>
                 <div>
-                  <div className="text-sm font-bold text-gray-900">5.0 Rating</div>
-                  <div className="text-xs text-gray-600">200+ Reviews</div>
+                  {/* Was "5.0 Rating / 200+ Reviews" — neither matched Clutch
+                      (4.8 from 8 reviews). Removed 8 Dec 2026 with the other
+                      unverified counts (Aakash Yadav, point 9). */}
+                  <div className="text-sm font-bold text-gray-900">Rated on Clutch</div>
+                  <div className="text-xs text-gray-600">Verified client reviews</div>
                 </div>
               </div>
             </div>

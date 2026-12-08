@@ -139,7 +139,7 @@ const JMeterTestingPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="Apache JMeter Performance Testing"
-    schemaDescription="Apache JMeter performance testing services — load, stress, soak, spike, scalability testing with production-shape workloads, distributed load generation, APM correlation, CI/CD integration. ISTQB-certified + ISO 9001 + ISO/IEC 27001-controlled."
+    schemaDescription="Apache JMeter performance testing services — load, stress, soak, spike, scalability testing with production-shape workloads, distributed load generation, APM correlation, CI/CD integration. Run by ISTQB-certified engineers under documented QA and information-security processes."
   />
 );
 

@@ -89,12 +89,12 @@ const AIWhyChooseTestriq: React.FC = () => {
           Testriq follows strict <Link href="/security-testing" className=" underline ">security rules</Link>. We align with ISO 27001 and GDPR to protect <Link href="/data-analysis-services" className="underline">sensitive data</Link>.
         </>
       ),
-      stats: "ISO 27001",
+      stats: "Secure Handling",
       color: "indigo",
       gradient: "from-indigo-500 to-indigo-600",
       features: [
         "NDA-Backed",
-        "ISO 27001 Certified",
+        "Structured Security Practices",
         "GDPR Compliant",
         "Data Protection",
       ],

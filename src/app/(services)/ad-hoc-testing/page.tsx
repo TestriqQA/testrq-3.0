@@ -29,9 +29,10 @@ export const revalidate = 3600;
 export async function generateMetadata(): Promise<Metadata> {
     return buildPageMetadata({
         pathname: "/ad-hoc-testing",
-        title: "Ad-Hoc Testing Services | On-Demand QA | Testriq",
+        // Quick-wins check (Dec 2026), section 2.
+        title: "Ad Hoc Testing Services: Fast QA for Hotfixes | Testriq",
         description:
-            "Rapid, on-demand QA with Testriq's ad-hoc testing. Error guessing, monkey testing, and exploratory testing for hotfix validation and fast CI/CD feedback.",
+            "Ad hoc testing for hotfixes and urgent releases: error guessing, buddy and exploratory testing by ISTQB-certified testers, with bugs logged in your tracker.",
         ogImage: {
             url: "https://www.testriq.com/OG/Ad-Hoc_Testing-og-image.webp",
             width: 2752,
@@ -64,7 +65,7 @@ export default function AdHocTestingPage() {
     const adHocFaqsForSchema = [
         {
             question: "What is ad-hoc testing and when should it be used?",
-            answer: "Ad-hoc testing is an informal, unstructured testing method where testers use domain knowledge, intuition, and error-guessing techniques to find bugs without predefined test cases. It should be used for hotfixes requiring immediate validation, mobile apps needing quick cross-device checks, agile sprints needing rapid feature feedback, or startups needing cost-effective testing. It's best combined with formal testing for the perfect balance of speed and coverage.",
+            answer: "Ad-hoc testing is informal testing without predefined test cases: experienced testers use domain knowledge, intuition and error guessing to find the bugs scripted tests miss. Use it to validate a hotfix or urgent release fast, for quick cross-device checks on mobile apps, and for rapid feedback on new features in a sprint. It's best combined with formal testing for the perfect balance of speed and coverage.",
         },
         {
             question: "What are the main types of ad-hoc testing?",

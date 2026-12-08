@@ -1,4 +1,3 @@
-import dynamic from "next/dynamic";
 import MainLayout from "@/components/layout/MainLayout";
 import type { Metadata } from "next";
 import StructuredData, {
@@ -6,7 +5,18 @@ import StructuredData, {
   createFaqPageSchema,
 } from "@/components/seo/StructuredData";
 import ServiceTeamSection from "@/components/sections/ServiceTeamSection";
-import ServiceEngagementModels from "@/components/sections/ServiceEngagementModels";
+import CorporateQATrainingHeroSection from "@/components/sections/CorporateQATrainingHeroSection";
+import CorporateQATrainingChallenges from "@/components/sections/CorporateQATrainingChallenges";
+import CorporateQATrainingReadyToTransform from "@/components/sections/CorporateQATrainingReadyToTransform";
+import CorporateQATrainingComprehensiveSlider from "@/components/sections/CorporateQATrainingComprehensiveSlider";
+import CorporateQATrainingProvenProcess from "@/components/sections/CorporateQATrainingProvenProcess";
+import CorporateQATrainingWhyChooseTestriq from "@/components/sections/CorporateQATrainingWhyChooseTestriq";
+import CorporateQATrainingModules from "@/components/sections/CorporateQATrainingModules";
+import CorporateQATrainingFAQs from "@/components/sections/CorporateQATrainingFAQs";
+import {
+  CorporateQATrainingCourseTable,
+  CorporateQATrainingFormats,
+} from "@/components/sections/CorporateQATrainingCatalogue";
 import ServiceLastUpdated from "@/components/sections/ServiceLastUpdated";
 import ServiceDirectAnswer from "@/components/sections/ServiceDirectAnswer";
 import ServiceCta from "@/components/sections/ServiceCta";
@@ -15,9 +25,9 @@ import { SERVICE_AREA_SERVED } from "@/lib/seo/target-markets";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Corporate QA Training Services Professional Software Testing",
+  title: { absolute: "Corporate QA Training for Software Testing Teams | Testriq" },
   description:
-    "Enterprise corporate QA training from Testriq: specialist quality-engineering programs aligned with ISO 29119 and ISTQB standards to upskill your team.",
+    "Corporate QA training for testing teams: manual, automation, performance and API testing programs built around your stack, on weekday or weekend schedules.",
   keywords: [
     "corporate qa training",
     "software testing training",
@@ -27,10 +37,9 @@ export const metadata: Metadata = {
     "automation testing training",
     "manual testing training",
     "performance testing training",
-    "qa certification training",
     "corporate training programs",
     "ISO 29119 training",
-    "ISTQB corporate certification",
+    "ISTQB exam preparation",
   ],
   metadataBase: new URL("https://www.testriq.com/"),
   alternates: {
@@ -41,10 +50,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.testriq.com/corporate-qa-training",
     siteName: "Testriq - Professional Software Testing Services",
-    title:
-      "Corporate QA Training Services - Professional Software Testing Training | Testriq",
+    title: "Corporate QA Training for Software Testing Teams | Testriq",
     description:
-      "Transform your team with Testriq's comprehensive Corporate QA Training services. Expert-led training programs covering manual testing, automation, performance testing, and quality assurance best practices.",
+      "Corporate QA training for testing teams: manual, automation, performance and API testing programs built around your stack, on weekday or weekend schedules.",
     images: [
       {
         url: "https://www.testriq.com/OG/Corporate QA traing OG img.webp",
@@ -59,10 +67,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@testriq",
     creator: "@testriq",
-    title:
-      "Corporate QA Training Services - Professional Software Testing Training | Testriq",
+    title: "Corporate QA Training for Software Testing Teams | Testriq",
     description:
-      "Transform your team with Testriq's comprehensive Corporate QA Training services. Expert-led training programs covering manual testing, automation, performance testing, and quality assurance best practices.",
+      "Corporate QA training for testing teams: manual, automation, performance and API testing programs built around your stack, on weekday or weekend schedules.",
     images: ["https://www.testriq.com/OG/Corporate QA traing OG twitter.webp"],
   },
   robots: {
@@ -77,102 +84,6 @@ export const metadata: Metadata = {
     },
   },
 };
-
-const CorporateQATrainingHeroSection = dynamic(
-  () => import("@/components/sections/CorporateQATrainingHeroSection"),
-  {
-    ssr: true,
-    loading: () => (
-      <div className="flex items-center justify-center h-screen bg-[theme(color.background)]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    ),
-  }
-);
-
-const CorporateQATrainingChallenges = dynamic(
-  () => import("@/components/sections/CorporateQATrainingChallenges"),
-  {
-    ssr: true,
-    loading: () => (
-      <div className="flex items-center justify-center h-screen bg-[theme(color.background)]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    ),
-  }
-);
-
-const CorporateQATrainingReadyToTransform = dynamic(
-  () => import("@/components/sections/CorporateQATrainingReadyToTransform"),
-  {
-    ssr: true,
-    loading: () => (
-      <div className="flex items-center justify-center h-screen bg-[theme(color.background)]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    ),
-  }
-);
-
-const CorporateQATrainingComprehensiveSlider = dynamic(
-  () => import("@/components/sections/CorporateQATrainingComprehensiveSlider"),
-  {
-    ssr: true,
-    loading: () => (
-      <div className="flex items-center justify-center h-screen bg-[theme(color.background)]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    ),
-  }
-);
-
-const CorporateQATrainingProvenProcess = dynamic(
-  () => import("@/components/sections/CorporateQATrainingProvenProcess"),
-  {
-    ssr: true,
-    loading: () => (
-      <div className="flex items-center justify-center h-screen bg-[theme(color.background)]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    ),
-  }
-);
-
-const CorporateQATrainingWhyChooseTestriq = dynamic(
-  () => import("@/components/sections/CorporateQATrainingWhyChooseTestriq"),
-  {
-    ssr: true,
-    loading: () => (
-      <div className="flex items-center justify-center h-screen bg-[theme(color.background)]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    ),
-  }
-);
-
-const CorporateQATrainingModules = dynamic(
-  () => import("@/components/sections/CorporateQATrainingModules"),
-  {
-    ssr: true,
-    loading: () => (
-      <div className="flex items-center justify-center h-screen bg-[theme(color.background)]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    ),
-  }
-);
-
-const CorporateQATrainingFAQs = dynamic(
-  () => import("@/components/sections/CorporateQATrainingFAQs"),
-  {
-    ssr: true,
-    loading: () => (
-      <div className="flex items-center justify-center h-screen bg-[theme(color.background)]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    ),
-  }
-);
 
 const corporateQATrainingServiceSchema = {
   "@context": "https://schema.org",
@@ -234,7 +145,7 @@ export default function CorporateQATrainingPage() {
     },
     {
       question: "How do you measure the ROI of corporate software QA training?",
-      answer: "We measure ROI through 'Defect Detection Efficiency' and 'Time-to-Market' metrics. By following ISO 29119 standards, companies often reduce post-release bugs by 30-60%. This results in significantly lower maintenance costs.",
+      answer: "We measure ROI through 'Defect Detection Efficiency' and 'Time-to-Market' metrics, compared before and after the training. Following ISO 29119 practices, the aim is fewer post-release bugs and lower maintenance costs.",
     },
     {
       question: "Do you offer ISTQB certification for teams?",
@@ -246,7 +157,7 @@ export default function CorporateQATrainingPage() {
     },
     {
       question: "What is the difference between Manual vs. Automation testing training?",
-      answer: "Manual testing training focuses on exploratory techniques, UX, and human-centric edge cases. Automation training focuses on building scalable test automation frameworks and integrating them into your CI/CD pipeline for rapid feedback.",
+      answer: "Manual testing training focuses on exploratory techniques, UX, and human-centric edge cases. Our training focuses on building scalable test automation frameworks and integrating them into your CI/CD pipeline for rapid feedback.",
     },
   ];
 
@@ -260,6 +171,7 @@ export default function CorporateQATrainingPage() {
       <MainLayout>
         <CorporateQATrainingHeroSection />
         <ServiceDirectAnswer slug="corporate-qa-training" />
+        <CorporateQATrainingCourseTable />
         <CorporateQATrainingChallenges />
         <CorporateQATrainingComprehensiveSlider />
         <CorporateQATrainingProvenProcess />
@@ -267,7 +179,7 @@ export default function CorporateQATrainingPage() {
         <CorporateQATrainingModules />
         <ServiceTeamSection />
         <ServiceLastUpdated slug="corporate-qa-training" />
-        <ServiceEngagementModels />
+        <CorporateQATrainingFormats />
         <CorporateQATrainingFAQs />
         <CorporateQATrainingReadyToTransform />
         <ServiceCta slug="corporate-qa-training" />

@@ -88,11 +88,11 @@ const DesktopReadyToEnsureQuality: React.FC = () => {
                   </div>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-extrabold text-gray-900 mb-1">
-                    99.9%
+                  <div className="text-xl font-extrabold text-gray-900 mb-1">
+                    Risk-based
                   </div>
                   <div className="text-sm text-gray-600">
-                    Bug Detection Rate
+                    Defect Detection
                   </div>
                 </div>
                 <div className="text-center">

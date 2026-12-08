@@ -74,7 +74,7 @@ const AzureTestingSolutions: React.FC = () => {
             ],
             color: "emerald",
             gradient: "from-emerald-600 to-teal-500",
-            metric: "SOC2/HIPAA Ready",
+            metric: "HIPAA Ready",
         },
         {
             icon: <FaMicrochip className="w-8 h-8" />,

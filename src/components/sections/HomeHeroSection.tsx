@@ -1,5 +1,5 @@
 import React from "react";
-import { FaArrowRight, FaHome } from "react-icons/fa";
+import { FaArrowRight, FaHome, FaCheckCircle } from "react-icons/fa";
 import ImageSlider from "../ImageSlider";
 import ImageMarquee from "../ImageMarque";
 import { FaCertificate } from "react-icons/fa6";
@@ -34,16 +34,19 @@ const Hero = () => {
                   ISTQB Certified
                 </span>
               </div>
+              {/* ISO 9001 / ISO 27001 badges replaced 8 Dec 2026: Testriq holds
+                  neither certificate (Aakash Yadav, point 1). Plain check icon,
+                  not a certificate icon, so the chips do not imply one. */}
               <div className="inline-flex items-center bg-brand-blue px-5 py-2 rounded-full gap-2">
-                <FaCertificate className="text-white" />
+                <FaCheckCircle className="text-white" />
                 <span className="text-white text-base md:text-sm">
-                  ISO 9001
+                  Quality-Focused QA
                 </span>
               </div>
               <div className="inline-flex items-center bg-brand-blue px-5 py-2 rounded-full gap-2">
-                <FaCertificate className="text-white" />
+                <FaCheckCircle className="text-white" />
                 <span className="text-white text-base md:text-sm">
-                  ISO 27001
+                  Structured Security
                 </span>
               </div>
             </div>

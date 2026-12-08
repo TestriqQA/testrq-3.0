@@ -70,7 +70,7 @@ const BankingHeroSection: React.FC = () => {
 
             {/* Description */}
             <p className="text-xl text-gray-600 leading-relaxed max-w-2xl">
-              Threat actors target financial services at <span className="font-semibold">300x the rate</span> of other industries. With data breaches costing an average of <span className="font-semibold">5.85 million USD</span>, our QA strategies are designed to safeguard multi-billion dollar transaction ecosystems and ensure <span className="font-semibold">100% audit pass rates</span> for your institution.
+              Threat actors target financial services at <span className="font-semibold">300x the rate</span> of other industries. With data breaches costing an average of <span className="font-semibold">5.85 million USD</span>, our QA strategies are designed to safeguard multi-billion dollar transaction ecosystems and produce <span className="font-semibold">audit-ready evidence</span> for your institution.
             </p>
 
             {/* Key Benefits */}

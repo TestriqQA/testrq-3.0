@@ -88,7 +88,7 @@ const CompatibilityTestingHeroSection: React.FC = () => {
                                 <div className="text-[10px] text-gray-500 font-bold uppercase tracking-widest">Market Reach</div>
                             </div>
                             <div className="text-center">
-                                <div className="text-2xl font-bold text-green-600">ISO</div>
+                                <div className="text-2xl font-bold text-green-600">ISTQB</div>
                                 <div className="text-[10px] text-gray-500 font-bold uppercase tracking-widest">Certified QA</div>
                             </div>
                         </div>

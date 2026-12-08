@@ -16,7 +16,7 @@ const TelecomHeroSection: React.FC = () => {
     "Telecom App QA Specialists",
     (<><Link href="/blog/post/continuous-regression-testing-ensuring-quality-in-agile-devops">Agile Testing Processes</Link></>),
     "Security & Compliance Ready",
-    (<><Link href="/blog/post/robotic-safety-testing-meeting-iso-10218-13482-and-beyond">ISO 27001 Certified</Link></>),
+    "Structured Security Practices",
   ];
 
   return (

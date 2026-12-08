@@ -138,7 +138,7 @@ const PlaywrightTestingPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="Playwright Cross-Browser E2E Test Automation"
-    schemaDescription="Playwright cross-browser E2E test automation services — framework setup, multi-browser config, network interception, parallel sharding, migration from Selenium / Cypress, visual + accessibility testing. ISTQB-certified + ISO 9001 + ISO/IEC 27001-controlled."
+    schemaDescription="Playwright cross-browser E2E test automation services — framework setup, multi-browser config, network interception, parallel sharding, migration from Selenium / Cypress, visual + accessibility testing. Run by ISTQB-certified engineers under documented QA and information-security processes."
   />
 );
 

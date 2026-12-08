@@ -122,11 +122,6 @@ const SapWhyChooseTestriq: React.FC = () => {
                                     <td className="px-8 py-6 text-green-600 font-medium">International Consistency</td>
                                 </tr>
                                 <tr>
-                                    <td className="px-8 py-6 font-bold text-gray-900">SOC2 Type II</td>
-                                    <td className="px-8 py-6 text-gray-600">Ensuring business logic and sensitive financial data remain secure and confidential.</td>
-                                    <td className="px-8 py-6 text-green-600 font-medium">Data Privacy Security</td>
-                                </tr>
-                                <tr>
                                     <td className="px-8 py-6 font-bold text-gray-900">GDPR / CCPA</td>
                                     <td className="px-8 py-6 text-gray-600">Automated data masking to protect user privacy across international borders.</td>
                                     <td className="px-8 py-6 text-green-600 font-medium">Compliance-Ready Labs</td>

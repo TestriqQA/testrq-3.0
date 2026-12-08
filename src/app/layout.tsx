@@ -82,7 +82,7 @@ export const metadata: Metadata = {
     siteName: "Testriq - Global Software Testing Services",
     title: "Pure-Play Software Testing Company & QA Services | Testriq",
     description:
-      "ISTQB Certified partner providing end-to-end QA, DevSecOps, and AI-driven quality engineering. Global reach serving US, UK, EU, India, and UAE markets.",
+      "ISTQB-certified engineers providing end-to-end QA, DevSecOps, and AI-driven quality engineering. Global reach serving US, UK, EU, India, and UAE markets.",
     // The Testriq wordmark on a 1200×630 canvas — the exact ratio every platform
     // crops to, so the mark is shown whole instead of being sliced.
     //

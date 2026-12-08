@@ -106,8 +106,8 @@ export default function TradingAppsCertificationPage() {
       answer: "The complete certification process typically takes 20-29 working days, depending on the complexity of your trading platform and current compliance status. This includes initial assessment (3-5 days), comprehensive testing (10-14 days), security and compliance audit (5-7 days), and final certification issuance (2-3 days). We provide regular updates throughout the process and work efficiently to minimize any disruption to your trading operations.",
     },
     {
-      question: "What regulatory standards and compliance requirements do you certify against?",
-      answer: "We certify against multiple financial regulatory standards including FINRA, SEC, MiFID II, KYC/AML, GDPR, CCPA, ISO 27001, SOC 2, and PCI DSS. We also ensure compliance with regional financial regulations and data localization requirements.",
+      question: "What regulatory standards and compliance requirements do you test against?",
+      answer: "We test against multiple financial regulatory standards including FINRA, SEC, MiFID II, KYC/AML, GDPR, CCPA, ISO 27001 and PCI DSS. We also ensure compliance with regional financial regulations and data localization requirements.",
     },
     {
       question: "What types of testing are included in trading app certification?",

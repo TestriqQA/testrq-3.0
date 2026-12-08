@@ -40,7 +40,7 @@ const QADocumentationComprehensiveSlider = () => {
         "Entry & Exit Criteria",
       ],
       benefits: [
-        "Reduced planning time by 50%",
+        "Shorter planning cycles",
         "Improved resource utilization",
         "Clear project roadmap",
         "Risk mitigation strategies",
@@ -81,7 +81,7 @@ const QADocumentationComprehensiveSlider = () => {
       ],
       benefits: [
         "Consistent test execution",
-        "95% requirement coverage",
+        "Requirement coverage you can trace",
         "Reduced execution errors",
         "Improved test maintenance",
       ],

@@ -63,26 +63,26 @@ const CorporateQATrainingHeroSection: React.FC = () => {
             {/* Stats */}
             <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6 pt-8">
               <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-blue-600">
-                  300+
+                <div className="text-xl md:text-2xl font-bold text-blue-600">
+                  Custom
                 </div>
                 <div className="text-sm text-gray-600">
-                  Professionals Trained
+                  Programs for your team
                 </div>
               </div>
               <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-purple-600">
-                  99.5%
+                <div className="text-xl md:text-2xl font-bold text-purple-600">
+                  ISTQB
                 </div>
                 <div className="text-sm text-gray-600">
-                  Training Success Rate
+                  Foundation &amp; Advanced exam preparation
                 </div>
               </div>
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-green-600">
-                  50+
+                  2010
                 </div>
-                <div className="text-sm text-gray-600">Companies Trained</div>
+                <div className="text-sm text-gray-600">Testing Since</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-orange-600">

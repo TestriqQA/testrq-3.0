@@ -40,7 +40,7 @@ const reasons = [
   {
     icon: FaCertificate,
     title: "Quality and security credentials",
-    body: "ISTQB-certified engineers, with ISO 9001 and ISO 27001 certification held by the company.",
+    body: "ISTQB-certified engineers, working to documented quality-management and information-security processes.",
   },
   {
     icon: FaBalanceScale,

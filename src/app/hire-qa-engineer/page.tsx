@@ -8,7 +8,7 @@ const PAGE_URL = "https://www.testriq.com/hire-qa-engineer";
 export const metadata: Metadata = {
   title: "Hire QA Engineer — ISTQB-Certified Testers, Engaged in Days",
   description:
-    "Hire ISTQB-certified QA engineers, automation engineers, performance + security engineers from Testriq — full-time, dedicated team, or on-demand. ISO 9001 + ISO/IEC 27001 controlled.",
+    "Hire ISTQB-certified QA engineers, automation engineers, performance + security engineers from Testriq — full-time, dedicated team, or on-demand. Documented QA and information-security processes.",
   keywords: [
     "Hire QA Engineer",
     "QA Engineer for Hire",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     siteName: "Testriq",
     title: "Hire QA Engineer — ISTQB-Certified Testers, Engaged in Days | Testriq",
-    description: "ISTQB-certified QA engineers — full-time, dedicated, or on-demand. ISO 9001 + 27001 controlled.",
+    description: "ISTQB-certified QA engineers — full-time, dedicated, or on-demand. Documented QA + security processes.",
     images: [{ url: "https://www.testriq.com/OG/hire-qa-engineer-og.jpg", width: 1200, height: 630, alt: "Hire QA Engineer from Testriq" }],
   },
   twitter: {
@@ -49,7 +49,7 @@ const HireQaEngineerPage: React.FC = () => (
     slug="hire-qa-engineer"
     breadcrumbName="Hire QA Engineer"
     heroTitle="Hire QA Engineer — ISTQB-Certified Talent, Engaged in Days"
-    heroDescription="Skip the 3-month hiring cycle. Testriq engineers are ISTQB-certified, vetted against a 6-area skill matrix, and onboard inside a week — full-time, dedicated team, or on-demand. ISO 9001 + ISO/IEC 27001 ISMS controls govern how their work + your data are handled."
+    heroDescription="Skip the 3-month hiring cycle. Testriq engineers are ISTQB-certified, vetted against a 6-area skill matrix, and onboard inside a week — full-time, dedicated team, or on-demand. Documented information-security controls govern how their work + your data are handled."
     whatYouGet={[
       "ISTQB-certified QA engineer matched to your stack + scale",
       "Trial period — replace inside 2 weeks if not a fit",
@@ -163,7 +163,7 @@ const HireQaEngineerPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="QA Engineer Staffing + Outsourcing"
-    schemaDescription="Hire ISTQB-certified QA engineers, automation engineers, performance engineers, and security test engineers from Testriq — full-time dedicated, dedicated team, on-demand bench, or fixed-bid project models. ISO 9001 + ISO/IEC 27001 controlled, replacement guarantee included."
+    schemaDescription="Hire ISTQB-certified QA engineers, automation engineers, performance engineers, and security test engineers from Testriq — full-time dedicated, dedicated team, on-demand bench, or fixed-bid project models. Documented QA and information-security processes, replacement guarantee included."
   />
 );
 

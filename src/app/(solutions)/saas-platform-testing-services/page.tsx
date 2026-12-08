@@ -275,8 +275,8 @@ const faqs = [
     a: "Most engagements run 8-16 weeks for the initial setup — discovery, test-strategy build-out, automation in CI, evidence-pack delivery. After that, retainer or pay-as-you-go for ongoing release-gating and audit-cycle support.",
   },
   {
-    q: "Are your testers ISTQB-certified, and do you have ISO/IEC 27001 controls of your own?",
-    a: "Yes on both — Testriq is ISTQB-certified across the lab and operates under ISO 9001 + ISO/IEC 27001 information-security controls. Customer data and test artifacts are handled accordingly.",
+    q: "Are your testers ISTQB-certified, and what information-security controls do you operate?",
+    a: "Our engineers are ISTQB-certified, and the lab operates documented quality-management and information-security processes. Customer data and test artifacts are handled accordingly.",
   },
 ];
 
@@ -327,7 +327,7 @@ const SaasPlatformTestingPage: React.FC = () => {
               <div className="lg:col-span-7">
                 <div className="inline-flex items-center bg-brand-blue px-4 py-2 rounded-full gap-2 mb-5">
                   <FaCertificate className="text-white" />
-                  <span className="text-white text-sm">ISTQB + ISO 9001 + ISO 27001 Certified Partner</span>
+                  <span className="text-white text-sm">ISTQB-Certified QA Engineers</span>
                 </div>
                 <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-5">
                   SaaS Platform <span className="text-brand-blue">Testing Services</span>
@@ -477,6 +477,17 @@ const SaasPlatformTestingPage: React.FC = () => {
                 </div>
               ))}
             </div>
+            {/* Aakash Yadav, 8 Dec 2026, point 6: say plainly where specialist
+                compliance and audit work is delivered through partners. Testriq
+                does not issue SOC 2 reports and does not guarantee an audit
+                outcome — only a licensed CPA firm can attest. */}
+            <p className="mt-6 text-sm text-gray-600 max-w-3xl">
+              Testriq tests your platform against these frameworks and produces the
+              evidence your auditor asks for. Specialist compliance and audit services
+              are delivered through our specialist partner network where applicable.
+              Testriq does not issue certifications and cannot guarantee an audit
+              outcome.
+            </p>
           </div>
         </section>
 

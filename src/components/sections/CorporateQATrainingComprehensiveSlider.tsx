@@ -57,7 +57,7 @@ const CorporateQATrainingComprehensiveSlider: React.FC = () => {
       ],
       duration: "60 Hours",
       level: "Intermediate to Expert",
-      certification: "Industry Recognized",
+      certification: "Certificate of Completion",
     },
     {
       id: 2,
@@ -75,7 +75,7 @@ const CorporateQATrainingComprehensiveSlider: React.FC = () => {
       ],
       duration: "35 Hours",
       level: "Intermediate",
-      certification: "Performance Specialist",
+      certification: "Certificate of Completion",
     },
     {
       id: 3,
@@ -93,15 +93,15 @@ const CorporateQATrainingComprehensiveSlider: React.FC = () => {
       ],
       duration: "30 Hours",
       level: "All Levels",
-      certification: "Tools Proficiency",
+      certification: "Certificate of Completion",
     },
   ];
 
   const benefits = [
     {
       icon: <FaCertificate className="text-2xl text-blue-600" />,
-      title: "Industry Certifications",
-      description: "Earn recognized certifications that boost career growth",
+      title: "Certificate & ISTQB Prep",
+      description: "Testriq certificate of completion, plus ISTQB exam preparation",
     },
     {
       icon: <FaUsers className="text-2xl text-green-600" />,
@@ -182,13 +182,16 @@ const CorporateQATrainingComprehensiveSlider: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="grid sm:grid-cols-3 gap-4 mb-6">
-                  <div className="bg-white p-4 rounded-lg text-center">
+                {/* Duration cell hidden 8 Dec 2026 until the hours are internally
+                    confirmed (Aakash Yadav, point 4); grid narrowed from 3 to 2
+                    columns to match. Restore both together. */}
+                <div className="grid sm:grid-cols-2 gap-4 mb-6">
+                  {/* <div className="bg-white p-4 rounded-lg text-center">
                     <div className="text-sm text-gray-500">Duration</div>
                     <div className="font-semibold text-gray-900">
                       {trainingModules[activeTab].duration}
                     </div>
-                  </div>
+                  </div> */}
                   <div className="bg-white p-4 rounded-lg text-center">
                     <div className="text-sm text-gray-500">Level</div>
                     <div className="font-semibold text-gray-900">

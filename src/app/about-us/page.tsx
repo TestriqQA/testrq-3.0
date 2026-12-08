@@ -6,7 +6,7 @@ import StructuredData, { aboutPageSchema, createBreadcrumbSchema } from "@/compo
 export const metadata: Metadata = {
   // `absolute` bypasses the root layout's "%s | Testriq" template,
   // which would otherwise print the brand twice (F-71).
-  title: { absolute: "About Testriq | ISO 9001 Certified Software Testing Company" },
+  title: { absolute: "About Testriq | Independent Software Testing Company" },
 
   description: "Testriq QA Lab is a globally trusted software testing company with 15+ years of experience. We provide ISTQB certified QA solutions, Automation, and Security testing.",
   keywords: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://www.testriq.com/about-us',
     siteName: 'Testriq QA Lab',
-    title: 'About Testriq | ISO 9001 Certified Software Testing Company',
+    title: 'About Testriq | Independent Software Testing Company',
     description: '15+ years of QA expertise. ISTQB-certified experts partnering with global teams to ship reliable, well-tested software.',
     images: [
       {

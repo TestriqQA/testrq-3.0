@@ -9,8 +9,8 @@ const complianceItems = [
         icon: <FaCertificate className="text-3xl text-blue-600" />,
     },
     {
-        title: "SOC2 & GDPR Readiness",
-        description: "We help you implement data privacy checks during the MVP stage. This proactive testing ensures you are prepared for future enterprise-level security audits.",
+        title: "GDPR Readiness",
+        description: "We help you build data privacy checks into the MVP stage, so your product is ready for a GDPR review. Testriq tests your product; we are not the auditor.",
         icon: <FaShieldAlt className="text-3xl text-purple-600" />,
     },
     {

@@ -58,7 +58,7 @@ const AdHocTestingApplications: React.FC = () => {
             title: "Fintech",
             desc: "High-security financial transaction validation.",
             approach: "Strict security sanity checks for regulated features.",
-            impact: "Achieved 100% compliance validation for a core module fix."
+            impact: "Regulated features re-checked after every core module fix."
         }
     ];
 

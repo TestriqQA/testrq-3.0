@@ -59,7 +59,10 @@ const SecurityTestingHeroSection: React.FC = () => {
               >
                 Krishnakant Sharma
               </Link>
-              , OSCP+ · OSCP
+              {/* Individual certificate details ("OSCP+ · OSCP") removed 8 Dec 2026:
+                  Aakash Yadav, point 7 — highlight that certified security
+                  professionals are available, without publishing an individual
+                  employees credentials. Name and role kept: /our-team is public. */}
               <br />
               Security Tester, Testriq QA Lab
               <br />

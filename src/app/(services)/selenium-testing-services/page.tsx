@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     siteName: "Testriq",
     title: "Selenium Testing Services — Selenium WebDriver Automation | Testriq",
     description:
-      "Selenium WebDriver test automation — Grid, Page Object, CI, cross-browser, framework migration. ISTQB + ISO certified.",
+      "Selenium WebDriver test automation — Grid, Page Object, CI, cross-browser, framework migration. ISTQB-certified engineers.",
     images: [{ url: "https://www.testriq.com/OG/selenium-testing-services-og.jpg", width: 1200, height: 630, alt: "Testriq Selenium Testing Services" }],
   },
   twitter: {
@@ -140,7 +140,7 @@ const SeleniumTestingPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="Selenium WebDriver Test Automation"
-    schemaDescription="Selenium WebDriver test automation services — framework architecture, Grid setup, CI/CD integration, legacy suite stabilisation, and tool migrations. ISTQB-certified + ISO 9001 + ISO/IEC 27001-controlled."
+    schemaDescription="Selenium WebDriver test automation services — framework architecture, Grid setup, CI/CD integration, legacy suite stabilisation, and tool migrations. Run by ISTQB-certified engineers under documented QA and information-security processes."
   />
 );
 

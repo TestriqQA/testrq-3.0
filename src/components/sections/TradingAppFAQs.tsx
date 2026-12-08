@@ -22,9 +22,9 @@ const TradingAppFAQs = () => {
     },
     {
       question:
-        "What regulatory standards and compliance requirements do you certify against?",
+        "What regulatory standards and compliance requirements do you test against?",
       answer:
-        (<>We certify against multiple financial regulatory standards including FINRA (<Link href="/banking-finance-industry-testing-services">Financial Industry</Link> Regulatory Authority), SEC (Securities and Exchange Commission), MiFID II (Markets in Financial Instruments Directive), KYC/AML (Know Your Customer/Anti-Money Laundering), GDPR, CCPA, ISO 27001, SOC 2, and PCI DSS. We also ensure compliance with regional financial regulations and data localization requirements.</>),
+        (<>We test against multiple financial regulatory standards including FINRA (<Link href="/banking-finance-industry-testing-services">Financial Industry</Link> Regulatory Authority), SEC (Securities and Exchange Commission), MiFID II (Markets in Financial Instruments Directive), KYC/AML (Know Your Customer/Anti-Money Laundering), GDPR, CCPA, ISO 27001 and PCI DSS. We also ensure compliance with regional financial regulations and data localization requirements.</>),
     },
     {
       question:

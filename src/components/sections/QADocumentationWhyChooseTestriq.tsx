@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { testimonials } from '@/lib/client-testimonials';
 import React from 'react';
 import { FaAward, FaShieldAlt, FaCog } from 'react-icons/fa';
 
@@ -18,7 +19,7 @@ const QADocumentationWhyChooseTestriq = () => {
             Your Trusted Partner for Professional QA Documentation
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            With over 15 years of experience and 150+ successful projects, we deliver comprehensive <Link href="/blog/post/how-to-write-secure-test-cases-2">QA documentation</Link> solutions that enhance team productivity through documentation clarity, ensure compliance with QA standards documentation, and accelerate project delivery with <Link href="/blog/post/test-execution-comprehensive-testing-implementation">structured test plans</Link> and requirements analysis.
+            Since 2010 we have written more than 2,500 QA documents, delivering comprehensive <Link href="/blog/post/how-to-write-secure-test-cases-2">QA documentation</Link> solutions that enhance team productivity through documentation clarity, ensure compliance with QA standards documentation, and accelerate project delivery with <Link href="/blog/post/test-execution-comprehensive-testing-implementation">structured test plans</Link> and requirements analysis.
 
           </p>
         </div>
@@ -38,8 +39,8 @@ const QADocumentationWhyChooseTestriq = () => {
                 <td className="p-6 text-gray-600">The bedrock of our template structure and documentation hierarchy.</td>
               </tr>
               <tr className="hover:bg-gray-50 transition-colors">
-                <td className="p-6 font-bold text-gray-900 bg-blue-50/50">SOC2 Type II</td>
-                <td className="p-6 text-gray-600">Ensuring the <Link href="/security-testing" className="text-gray-600 hover:text-brand-blue hover:underline decoration-brand-blue">data security</Link> of your private software requirements and test assets.</td>
+                <td className="p-6 font-bold text-gray-900 bg-blue-50/50">SOC 2</td>
+                <td className="p-6 text-gray-600">Documentation that supports your SOC 2 audit: test evidence for your <Link href="/security-testing" className="text-gray-600 hover:text-brand-blue hover:underline decoration-brand-blue">security controls</Link>, kept ready for your auditor.</td>
               </tr>
               <tr className="hover:bg-gray-50 transition-colors">
                 <td className="p-6 font-bold text-gray-900 bg-blue-50/50">GDPR / CCPA</td>
@@ -90,12 +91,12 @@ const QADocumentationWhyChooseTestriq = () => {
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaAward className="text-2xl text-brand-blue" />
               </div>
-              <h4 className="text-xl font-semibold text-gray-900 mb-3">Quality Certifications</h4>
+              <h4 className="text-xl font-semibold text-gray-900 mb-3">Quality Credentials</h4>
               <div className="space-y-2 text-gray-600">
-                <div>ISO 9001:2015 Certified</div>
+                <div>Quality-Focused QA Processes</div>
                 <div>ISTQB Certified Professionals</div>
-                <div><Link href="/blog/post/automated-etl-testing">Agile</Link> Testing Certified</div>
-                <div>Technical Writing Certified</div>
+                <div><Link href="/blog/post/automated-etl-testing">Agile</Link> testing capability</div>
+                <div>Technical writing capability</div>
               </div>
             </div>
 
@@ -103,12 +104,12 @@ const QADocumentationWhyChooseTestriq = () => {
               <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaShieldAlt className="text-2xl text-green-600" />
               </div>
-              <h4 className="text-xl font-semibold text-gray-900 mb-3">Compliance Standards</h4>
+              <h4 className="text-xl font-semibold text-gray-900 mb-3">Documentation That Supports Your Audits</h4>
               <div className="space-y-2 text-gray-600">
                 <div>FDA 21 CFR Part 11</div>
-                <div><Link href="/blog/post/what-is-hipaa-compliance-testing-ensuring-phi-protection-for-healthcare-apps">HIPAA Compliance</Link></div>
-                <div>SOX Requirements</div>
-                <div>GDPR Compliance</div>
+                <div><Link href="/blog/post/what-is-hipaa-compliance-testing-ensuring-phi-protection-for-healthcare-apps">HIPAA</Link></div>
+                <div>SOX</div>
+                <div>GDPR</div>
               </div>
             </div>
 
@@ -133,10 +134,13 @@ const QADocumentationWhyChooseTestriq = () => {
               <svg className="w-12 h-12 text-blue-600 mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
               </svg>
+              {/* Quick Wins doc (Dec 2026): the unnamed testimonial is replaced
+                  by Canva's named quote, copied verbatim from client-testimonials. */}
               <blockquote className="text-2xl font-medium text-gray-900 mb-6">
-                &quot;Testriq&apos;s QA documentation services transformed our testing processes. Their comprehensive quality assurance documentation and well-structured test case documentation reduced our onboarding time by 50% and significantly improved our overall QA deliverables and quality delivery.
-                &quot;
+                &quot;{testimonials.canva.quote}&quot;
               </blockquote>
+              <p className="text-gray-700 font-semibold">{testimonials.canva.name}</p>
+              <p className="text-gray-500 text-sm">{testimonials.canva.role}</p>
             </div>
           </div>
         </div>

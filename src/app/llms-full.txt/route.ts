@@ -64,7 +64,7 @@ const CORE_PAGES: Array<{ slug: string; title: string; description: string }> = 
         slug: "about-us",
         title: "About Testriq",
         description:
-            "Independent ISO 9001 + ISO 27001 certified QA testing house, testing software since 2010 with ISTQB-certified engineers.",
+            "Independent QA testing house, testing software since 2010 with ISTQB-certified engineers and structured QA and information-security practices.",
     },
     {
         slug: "our-team",
@@ -171,7 +171,7 @@ export async function GET() {
     const lines: string[] = [
         "# Testriq QA Lab — Software Testing Services",
         "",
-        "> Testriq is an independent software testing + QA services company (Mumbai HQ, global delivery). ISO 9001 + ISO 27001 certified, ISTQB-certified engineers, testing software since 2010 across web, mobile, API, AI, IoT, security, and enterprise software. This file lists the full set of pages an AI engine can ground on for Testriq — services, industry solutions, case studies, location pages, and recent blog content.",
+        "> Testriq is an independent software testing + QA services company (Mumbai HQ, global delivery). ISTQB-certified engineers working to structured QA and information-security practices, testing software since 2010 across web, mobile, API, AI, IoT, security, and enterprise software. This file lists the full set of pages an AI engine can ground on for Testriq — services, industry solutions, case studies, location pages, and recent blog content.",
         "",
         "## Core Pages",
         "",
