@@ -125,7 +125,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Chennai",
       subtitle: "QA partner for SaaS product teams, automotive engineering, and GCC operations",
       description: "Chennai's software industry spans three distinct profiles: the OMR tech corridor anchored by Zoho, Freshworks, and a wide SaaS startup base; the Sriperumbudur–Oragadam automotive belt with Hyundai, Renault-Nissan, Ford, Royal Enfield, TVS, Ashok Leyland, and emerging EV manufacturers like Ola Electric and Ather; and 300+ global capability centres operating across the OMR and Mount Poonamallee corridors. Each has different QA expectations — SaaS teams need release-rhythm automation, automotive teams need traceability and embedded-system validation, and GCCs need audit-ready artefacts for global parent reviews. Testriq's ISTQB-certified engineers work with Chennai teams to build the test coverage their stack and customers actually need: functional, automation, performance, API, and security testing aligned to your release cadence. We integrate into your Jira, Git, and CI tooling so QA runs alongside your sprints rather than blocking them.",
-      certifications: ["ISTQB Certified Engineers", "OMR & Sriperumbudur Coverage", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "OMR & Sriperumbudur Coverage", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Across SaaS, automotive, and GCC clients" },
         { number: "100%", label: "Client Satisfaction", description: "Across engagements" },
@@ -178,7 +178,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "ISTQB-Certified Engineers", stats: "100% Certified", description: "Every tester on our roster carries ISTQB certification at minimum — important when QA needs to map cleanly to enterprise audits and global parent reviews common across Chennai's GCC ecosystem." },
         { icon: "Zap", title: "48-Hour Team Activation", stats: "Fast Start", description: "From a signed engagement to a tester logging defects in your Jira: typically 48 hours. Skips the multi-month internal hiring loop that's especially expensive in Chennai's competitive SaaS and automotive QA talent market." },
         { icon: "BarChart", title: "Deep Project Experience", stats: "500K+ Test Cases", description: "15 years of QA delivery across SaaS, automotive, BFSI GCCs, healthtech, and DeepTech — covering the verticals Chennai's industry is built on." },
-        { icon: "Shield", title: "Compliance-Aware Testing", stats: "Audit Ready", description: "Test artefacts, traceability matrices, and coverage reports written to support SOC 2, PCI-DSS, GDPR, DPDP, HIPAA, ISO 27001, and automotive functional-safety review — not just to look good on a defect dashboard." },
+        { icon: "Shield", title: "Compliance-Aware Testing", stats: "Audit Ready", description: "Test artefacts, traceability matrices, and coverage reports written to support PCI-DSS, GDPR, DPDP, HIPAA, ISO 27001, and automotive functional-safety review — not just to look good on a defect dashboard." },
       ],
       testimonial: {
         text: "Testriq integrated into our Jira and CI within two days and started reporting defects from sprint one. The structured weekly metrics gave engineering leadership the quality view we previously didn't have.",
@@ -319,7 +319,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Bangalore",
       subtitle: "QA partner for Bangalore's IT services, product unicorns, and global capability centres",
       description: "Bangalore's software industry covers three distinct profiles: large IT services campuses across Electronic City and Whitefield, venture-backed product companies in Koramangala, HSR Layout, and Indiranagar, and global capability centres along the Outer Ring Road from Bellandur to Marathahalli. Each has different QA expectations — IT services teams need compliance-aligned delivery, product teams need release-rhythm automation, and GCCs need audit-ready artefacts for global parent reviews. Testriq's ISTQB-certified engineers work directly with Bangalore teams to build the test coverage their stack and customers actually need: functional, automation, performance, API, mobile, and security testing aligned to your release cadence. We integrate into your Jira, Git, and CI tooling so QA runs alongside your sprints rather than blocking them.",
-      certifications: ["ISTQB Certified Engineers", "Electronic City & ORR Coverage", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Electronic City & ORR Coverage", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Across product, IT, and GCC clients" },
         { number: "100%", label: "Client Satisfaction", description: "Across engagements" },
@@ -372,7 +372,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "ISTQB-Certified Engineers", stats: "100% Certified", description: "Every tester on our roster carries ISTQB certification at minimum — important when QA needs to map cleanly to enterprise audits and global parent reviews common across Bangalore's GCC ecosystem." },
         { icon: "Zap", title: "48-Hour Team Activation", stats: "Fast Start", description: "From a signed engagement to a tester logging defects in your Jira: typically 48 hours. Skips the multi-month internal hiring loop that's especially expensive in Bangalore's competitive QA talent market." },
         { icon: "BarChart", title: "Deep Project Experience", stats: "500K+ Test Cases", description: "15 years of QA delivery across IT services, product engineering, BFSI GCCs, fintech, healthcare, EdTech, and gaming — covering the verticals Bangalore's industry is built on." },
-        { icon: "Shield", title: "Compliance-Aware Testing", stats: "Audit Ready", description: "Test artefacts, traceability matrices, and coverage reports written to support SOC 2, PCI-DSS, GDPR, DPDP, HIPAA, and ISO 27001 audits — not just to look good on a defect dashboard." },
+        { icon: "Shield", title: "Compliance-Aware Testing", stats: "Audit Ready", description: "Test artefacts, traceability matrices, and coverage reports written to support PCI-DSS, GDPR, DPDP, HIPAA, and ISO 27001 audits — not just to look good on a defect dashboard." },
       ],
       testimonial: {
         text: "Testriq integrated into our CI/CD and Jira within two days and started reporting defects from sprint one. The structured weekly metrics gave engineering leadership the quality view we didn't have before.",
@@ -513,7 +513,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Delhi",
       subtitle: "Enterprise-Grade QA in Delhi-NCR",
       description: "Delhi-NCR is India's highest-stakes software market. Unicorn-stage startups, Fortune 500 enterprises, government digital platforms, and venture-backed scale-ups are all shipping software here - and in a market this competitive, the products that earn trust are the ones that simply work, every time, at any scale. Testriq provides enterprise-grade software testing and QA services calibrated for Delhi-NCR's velocity and complexity. Our ISTQB-certified QA engineers operate as an embedded extension of your development team - delivering structured test coverage across manual, automation, performance, security, and API testing so your releases are faster, cleaner, and built on measurable quality.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "15+", label: "Years Experience", description: "In the testing industry" },
         { number: "500,000+", label: "Test Cases", description: "Executed to date" },
@@ -652,7 +652,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Agra",
       subtitle: "Strategic QA for Agra's Modernizing Heritage and Digital Economy",
       description: "Agra is globally recognized for its heritage, but its commercial foundation is undergoing a rapid digital evolution. From massive international hospitality networks and thriving leather export manufacturers to emerging local tech startups, Agra's diverse industries increasingly rely on complex, high-traffic software. Testriq delivers elite software testing and QA services engineered specifically for Agra's modernizing business landscape. Our ISTQB-certified quality engineers integrate seamlessly into your development pipeline—bringing advanced automation, continuous QA validation, enterprise SaaS testing, and dedicated managed testing solutions.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Tourism/Exports" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -705,7 +705,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every operative deployed is an elite, credentialed software tester fusing ISO standards with profound coding capabilities." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Avoiding recruitment frustration. Within 48 hours, our technicians securely link into your Jira instances and orchestrate live tests." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 years experience analyzing highly-volatile hospitality platforms and dense industrial SaaS grids." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Injecting hardened PCI-DSS, GDPR, DPDP, and SOC2 validations natively, permanently protecting your international reputation." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Injecting hardened PCI-DSS, GDPR, DPDP validations natively, permanently protecting your international reputation." },
       ],
       testimonial: {
         text: "Agra's transition toward digital enterprise requires high-precision, international-standard QA. Testriq's ISTQB-certified squad provided day-one proficiency for our hospitality stack.",
@@ -910,7 +910,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Clock", title: "15+ Years. 500K+ Test Cases. 50+ Companies.", stats: "500K+ Test Cases", description: "Our delivery track record spans seed-stage startups to listed enterprises across SaaS, fintech, healthcare, manufacturing, and e-commerce. That depth translates to faster strategy design and fewer blind spots on your Ahmedabad project." },
         { icon: "Settings", title: "Productive Within 48 Hours", stats: "48hr Kickoff", description: "Our onboarding process - tool integration, codebase walkthrough, environment setup, initial test planning - is engineered for speed. Your QA team is executing test cases within 48 hours of engagement start, not weeks." },
         { icon: "Users", title: "Engagement Models Built for Gujarat", stats: "Custom Models", description: "Dedicated QA squads, staff augmentation, managed testing services, or project-scoped delivery - pick what fits and change it when your needs shift. Scale from one tester to a full team without procurement overhead." },
-        { icon: "CheckCircle", title: "Regulatory and Compliance Testing as Standard", stats: "GDPR/HIPAA/SOC2", description: "PCI-DSS, HIPAA, GDPR, SOC2, OWASP, ISO 27001 - our methodology aligns with the frameworks Ahmedabad's fintech, pharma, and enterprise clients require. Compliance is embedded in how we test." },
+        { icon: "CheckCircle", title: "Regulatory and Compliance Testing as Standard", stats: "GDPR/HIPAA", description: "PCI-DSS, HIPAA, GDPR, OWASP, ISO 27001 - our methodology aligns with the frameworks Ahmedabad's fintech, pharma, and enterprise clients require. Compliance is embedded in how we test." },
         { icon: "Globe", title: "Uninterrupted 24/7 Testing Coverage", stats: "Round-the-clock", description: "Your clients and users operate across time zones. Our distributed model ensures testing never pauses - overnight execution cycles, cross-timezone release support, and continuous coverage." },
       ],
       testimonial: {
@@ -1023,7 +1023,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ajmer",
       subtitle: "Engineering Reliability for Rajasthan's Heritage-Tech Hub",
       description: "Ajmer is building a digital economy on unique foundations - a globally significant pilgrimage corridor anchored by Dargah Sharif and Pushkar, and a rapidly modernising MSME sector. With Pushkar selected as a Global Tourism Destination and Rajasthan's iStart Nest incubator nurturing first-generation tech startups, Ajmer is evolving. Testriq delivers comprehensive QA and software testing services calibrated for this unique landscape. Our ISTQB-certified engineers provide the automation, manual, performance, and security expertise that Ajmer's tourism-tech platforms, e-governance systems, and MSME software providers need to release software that performs reliably under real-world pressure.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "In heritage-tech" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -1218,7 +1218,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Amritsar",
       subtitle: "Engineering Quality for Punjab's Heritage Technology Hub",
       description: "Amritsar is forging a new economic identity - layering digital technology onto its strengths as Punjab's cultural capital and India's largest land-border trade corridor. With the STPI centre incubating its first IT wave and the Industrial Policy 2026 offering massive incentives, the city is attracting investment at scale. Testriq delivers end-to-end QA and software testing services calibrated for Amritsar's emerging technology sector. Our ISTQB-certified engineers integrate into your development workflow - providing the automation, manual, performance, security, and API testing expertise that Amritsar's IT companies, e-commerce operations, digital governance platforms, and cross-border trade providers need to release software that earns market credibility.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across global markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -1271,7 +1271,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every engineer on your Amritsar engagement holds full ISTQB certification and follows ISO/IEC/IEEE 29119 standards." },
         { icon: "Zap", title: "48-Hour Onboarding", stats: "Rapid Deployment", description: "Our protocol covers tool integration, codebase orientation, and environment access within 48 hours - not weeks." },
         { icon: "BarChart", title: "Execution Depth", stats: "500K Test Cases", description: "Perfect success rate across 50+ companies, spanning e-commerce, government, trade-tech, and SaaS." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Processe structured around HIPAA, PCI-DSS, GDPR, SOC2, OWASP, and DPDPA requirements from day one." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Processe structured around HIPAA, PCI-DSS, GDPR, OWASP, and DPDPA requirements from day one." },
       ],
       testimonial: {
         text: "Testriq brings the structured methodology and execution depth that our global-facing platform demands. Deployed within 48 hours, they hit the ground running with professional discipline.",
@@ -1300,7 +1300,7 @@ export const cityData: Record<string, CityData> = {
           industry: "Trade & Logistics",
           challenge: "Validating cross-border compliance and real-time cargo tracking for the Attari-Wagah trade corridor.",
           results: [
-            "100% Compliance Adherence",
+            "Compliance-mapped test coverage",
             "Real-time Data Accuracy",
             "Reduced Supply Chain Risks",
           ],
@@ -1421,7 +1421,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Bhopal",
       subtitle: "Quality Assurance for Central India's Emerging Tech Capital",
       description: "Bhopal is rewriting Central India's technology narrative. As the capital of the first Indian state to launch a dedicated GCC Policy, the city that's building a 2,000-acre Knowledge & AI City, and a Smart City Mission pioneer, Bhopal is positioning itself as the heartland's most ambitious technology destination. From semiconductor design to autonomous driving pioneers, the software coming out of Bhopal is increasingly sophisticated and built for global competition. Testriq provides end-to-end QA and software testing services calibrated for Bhopal's emerging tech ambitions. Our ISTQB-certified engineers integrate into your development workflow - delivering the automation, manual, performance, security, and API testing expertise that Bhopal's product companies, GCC operations, and government technology platforms need to ship reliably.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across global markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -1474,7 +1474,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every engineer assigned to your Bhopal project holds full ISTQB certification and follows ISO/IEC/IEEE 29119 standards." },
         { icon: "Zap", title: "48-Hour Deployment", stats: "Rapid Onboarding", description: "Our protocol covers tool integration, codebase orientation, and initial test strategy within 48 hours - not weeks." },
         { icon: "BarChart", title: "Proven Delivery", stats: "500K Test Cases", description: "Perfect success rate across 50+ companies, from Madhya Pradesh government platforms to deep-tech startups." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Testing processes structured around HIPAA, PCI-DSS, GDPR, SOC2, OWASP, and DPDPA frameworks from day one." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Testing processes structured around HIPAA, PCI-DSS, GDPR, OWASP, and DPDPA frameworks from day one." },
       ],
       testimonial: {
         text: "Testriq functions as an embedded extension of our engineering team. Their structured methodology and speed of deployment mean fewer false starts and faster time-to-quality for our Smart City initiatives.",
@@ -1617,7 +1617,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Bhubaneswar",
       subtitle: "Elite QA for Eastern India’s Absolute Technology Powerhouse",
       description: "Bhubaneswar has aggressively transformed from a historic temple nexus into Eastern India’s absolute technology powerhouse. Fueled by the immense IT corridors of Infocity and Infovalley, heavily digitized E-Governance frameworks, and incredibly fast-scaling EdTech networks, the city’s software output dictates major regional infrastructure. When deploying huge multi-tenant SaaS structures, bridging massive citizen portals, or migrating heavy mining ledgers to the cloud, deploying untested, fragile code actively triggers catastrophic physical and financial cascades. Testriq structurally injects hyper-advanced software quality assurance directly into Bhubaneswar’s rapidly scaling commercial ecosystem. Our highly certified ISTQB testing squadrons forcefully embed natively onto your core IT pipelines—initiating totally indestructible automation grids, deeply monitored continuous CI/CD security parameters, aggressively validated SaaS cloud checks, and completely sovereign Managed QA operations.",
-      certifications: ["ISTQB Certified Engineers", "E-Gov & BFSI Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "E-Gov & BFSI Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Odisha's IT Hubs" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -1670,7 +1670,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Operate explicitly backed exclusively by certified testing professionals holding rigid global ISO validation, natively diagnosing critical backend infrastructure." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing recruitment blocks. Our intensely structured mapping grids entirely wire absolutely profound testing pods directly inside exactly 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting critical structural corporate lines and specialized regional enterprise architecture." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Wiring intensely fierce SOC2, PCI-DSS, and banking regulation penetration fundamentally within continuous loops." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Wiring intensely fierce PCI-DSS and banking regulation penetration fundamentally within continuous loops." },
       ],
       testimonial: {
         text: "In Bhubaneswar's rising Eastern IT capital, quality is non-negotiable. Testriq provided the offensive weapon we needed, securing our e-governance portals with absolute precision.",
@@ -1823,7 +1823,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Chandigarh",
       subtitle: "Leading QA Solutions in North India",
       description: "Chandigarh has quietly become one of North India's most productive tech corridors. IT parks in Mohali and Panchkula, a steady pipeline of engineering talent, and a concentration of SaaS companies and digital agencies have turned the tricity region into a serious software hub - one where the margin between a good product and a great one often comes down to quality. Testriq brings structured, ISTQB-certified QA services to Chandigarh's software ecosystem. Whether you're a SaaS company pushing weekly deploys, a fintech startup navigating compliance, or an enterprise modernizing internal platforms - we integrate with your engineering team and deliver testing that directly reduces defects, accelerates releases, and protects your user experience.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "15+", label: "Years Experience", description: "Of QA excellence" },
         { number: "500,000+", label: "Test Cases", description: "Executed across platforms" },
@@ -1883,7 +1883,7 @@ export const cityData: Record<string, CityData> = {
       reasons: [
         { icon: "TrendingUp", title: "Compounding Regression Risks", stats: "Velocity Loss", description: "Regression bugs multiply with every feature release. Without structured regression coverage - manual and automated - each release introduces a compounding risk of breaking what already works." },
         { icon: "AlertTriangle", title: "Trust Erosion Challenges", stats: "High Risk", description: "Clients and end users judge your product by its worst experience. A checkout failure, a broken dashboard filter, a mobile crash on a specific device - one bad interaction overshadows ten good ones." },
-        { icon: "Shield", title: "Compliance Requirements", stats: "Rising Stakes", description: "Compliance is table stakes for serious revenue. If your product handles payments, health data, or personal information, your buyers are asking about PCI-DSS, HIPAA, SOC2, and GDPR before they sign." },
+        { icon: "Shield", title: "Compliance Requirements", stats: "Rising Stakes", description: "Compliance is table stakes for serious revenue. If your product handles payments, health data, or personal information, your buyers are asking about PCI-DSS, HIPAA, and GDPR before they sign." },
         { icon: "Clock", title: "Performance Failures", stats: "Zero Downtime", description: "Performance failures surface at the worst moments. Product launches, promotional campaigns, investor demos - these are exactly when traffic spikes and exactly when untested infrastructure buckles." },
         { icon: "Users", title: "Talent Tradeoffs", stats: "Hiring Challenge", description: "Building an in-house QA team competes with core engineering hiring. Diverting hiring bandwidth toward QA recruitment delays your product roadmap. Testriq eliminates that tradeoff entirely." },
       ],
@@ -1970,7 +1970,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Coimbatore",
       subtitle: "Precision QA for the Manchester of South India & Pump City of Asia",
       description: "Coimbatore’s economic DNA is rooted in precision engineering. Long celebrated as the 'Manchester of South India' and the 'Pump City of Asia'—supplying over 40% of India's demand for pumps and motors—the city is now undergoing a massive technological evolution. From TIDEL Park and CHIL SEZ to massive manufacturing floors adopting Industry 4.0 automation, Coimbatore is converging hardware legacy with a fast-growing tech ecosystem. R&D hubs like Bosch (BGSW) and scaling SaaS startups are turning the city into a dominant tech powerhouse to match its industrial fame. Testriq delivers the automation, performance, security, and API testing expertise required by Coimbatore’s advanced manufacturing sectors, automotive suppliers, and expanding GCC operations, ensuring your software matches the precision engineering the city is famous for.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Manufacturing/SaaS" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -2023,7 +2023,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every professional on your Coimbatore project is a career QA engineer, bringing compliant, methodical testing to your architecture." },
         { icon: "Zap", title: "48-Hour Onboarding", stats: "Rapid Integration", description: "Bypass the 6-month local hiring cycle for niche QA skills. We integrate with your Jira, repos, and Slack within 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "Perfect success rate across 15+ years, spanning industrial IoT, automotive telematics, and enterprise IT." },
-        { icon: "Shield", title: "Compliance Baseline", stats: "Regulatory Ready", description: "Validation for GDPR, SOC2, PCI-DSS, and DPDP frameworks integrated as a standard component of our testing services." },
+        { icon: "Shield", title: "Compliance Baseline", stats: "Regulatory Ready", description: "Validation for GDPR, PCI-DSS, and DPDP frameworks integrated as a standard component of our testing services." },
       ],
       testimonial: {
         text: "Building an advanced, certified QA team locally takes months. Testriq delivered day-one productivity with ISTQB-certified experts, reducing our time-to-market and defect leakage.",
@@ -2181,7 +2181,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Dehradun",
       subtitle: "Enterprise-Grade QA for Doon Valley's Accelerating IT, EdTech, and Tourism Hub",
       description: "Dehradun is rapidly evolving from a legendary institutional center into one of North India’s most strategic IT and startup ecosystems. Anchored by expanding STPI tech parks, globally recognized educational institutions driving intense EdTech startups, and a booming digital tourism matrix, the Doon Valley is engineering powerful software. In an ecosystem heavily reliant on remote connectivity and massive multi-user gateways, unvalidated software deployment is an absolute operational risk. Testriq brings premier, enterprise-grade software quality assurance directly to Dehradun’s accelerating digital landscape. Our fully ISTQB-certified testing engineers plug effortlessly into your agile development channels—arming you with unbreakable test automation, intense continuous CI/CD pipelines, rigorously isolated SaaS validations, and managed testing grids.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Institutional Hubs" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -2234,7 +2234,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Forcefully backed exclusively by certified testing professionals holding rigid global ISO validation, executing clean architectural validation perfettamente." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing regional talent blocks. We flawlessly lock elite automation testing engineers directly onto your internal local codes within exactly 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting colossal institutional gateways and extreme localized retail clouds." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Intertwining strict DPDP, SOC2, PCI-DSS, and GDPR mechanisms intrinsically inside our flows, insulating from state-level breaches." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Intertwining strict DPDP, PCI-DSS, and GDPR mechanisms intrinsically inside our flows, insulating from state-level breaches." },
       ],
       testimonial: {
         text: "Dehradun’s transition to an IT hub demands world-class QA. Testriq provided the final defensive perimeter, securing our EdTech student gateway for a massive national roll-out.",
@@ -2381,7 +2381,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ernakulam",
       subtitle: "Quality Assurance for Kerala's Technology Powerhouse",
       description: "Ernakulam is Kerala's undisputed technology powerhouse - hosted within the Infopark and SmartCity Kochi corridor. From GCC operations for global giants to a thriving startup ecosystem nurtured by Kerala Startup Mission, the software shipping from Kakkanad to global markets demands testing that matches its ambition. Testriq delivers end-to-end QA and software testing services built for Ernakulam's pace, complexity, and global delivery standards. Our ISTQB-certified engineers embed directly into your development workflow - providing the automation, manual, performance, security, and API testing expertise that Ernakulam's product teams and GCCs need to ship with confidence.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across global markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -2434,7 +2434,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Structured methodology grounded in ISO/IEC/IEEE 29119 - not ad-hoc testing or learn-on-the-job experimentation." },
         { icon: "Zap", title: "48-Hour Onboarding", stats: "Day 1 Productive", description: "We deploy dedicated QA teams within 48 hours, covering tool access, codebase orientation, and environment integration." },
         { icon: "BarChart", title: "Proven Scale", stats: "500K Test Cases", description: "Battle-tested delivery across 50+ companies, spanning startups, mid-market product firms, and large-scale GCC operations." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Methodology aligned with HIPAA, PCI-DSS, GDPR, SOC2, and OWASP from the first engagement." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Methodology aligned with HIPAA, PCI-DSS, GDPR, and OWASP from the first engagement." },
       ],
       testimonial: {
         text: "Testriq functions as our QA engineering arm, not a staffing desk. Their distributed model provides continuous testing coverage that matches our global client delivery needs.",
@@ -2575,7 +2575,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Faridabad",
       subtitle: "Quality Assurance for NCR's Industrial Backbone & Evolving IT Tech",
       description: "Faridabad is NCR's industrial backbone - Haryana's largest city and one of India's most concentrated manufacturing corridors. But Faridabad's story is evolving. Alongside the established tractor plants, auto component factories, and heavy engineering units, a growing ecosystem of IT companies, digital product teams, and enterprise software projects is taking shape - building technology solutions for both local industries and clients nationwide. Testriq provides professional software testing and QA services designed for Faridabad's dual economy. Whether you're an industrial enterprise digitizing shop-floor operations, an IT company delivering client projects with NCR-competitive quality, or a startup building its first product - our ISTQB-certified QA engineers bring the structured testing your software needs to earn trust in production.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "95%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -2731,7 +2731,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Gandhinagar",
       subtitle: "Quality Assurance for Gujarat's Institutional & IT Capital",
       description: "Gandhinagar has evolved from Gujarat's administrative centre into a serious IT destination. Infocity's IT/ITES Special Economic Zone, a growing cluster of software companies and government technology initiatives, and the state's ambitious e-governance agenda have turned Gujarat's capital into a city where software quality carries institutional and commercial weight. Testriq delivers structured software testing and QA services designed for Gandhinagar's unique mix of government-facing platforms, IT companies operating from Infocity, and businesses building digital products for Gujarat's economy. Our ISTQB-certified QA engineers integrate with your team and bring the testing rigour that government compliance, enterprise clients, and end users all demand.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "98%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -2889,7 +2889,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ghaziabad",
       subtitle: "Strategic QA for the Gateway of UP's Industrial and Digital Transformation",
       description: "Ghaziabad is undergoing a massive industrial-to-digital transition. As the strategic 'Gateway of UP', its immense manufacturing clusters, rapidly scaling real estate developments, and expanding logistics ecosystems are fundamentally upgrading their technology stacks. In a region where heavy industry now meets smart-city infrastructure and cloud-based architecture, software reliability dictates operational survival. Testriq delivers elite software testing and QA services purpose-built for Ghaziabad’s unique commercial reality. Our ISTQB-certified quality engineers seamlessly lock into your development cycles—bringing commanding expertise in automation, continuous CI/CD validation, managed testing, and enterprise SaaS QA.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Manufacturing/Logistics" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -2942,7 +2942,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every operative deployed is an elite, credentialed software tester fusing ISO standards with profound clinical interrogation of code." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Neutralizing NCR recruitment delays. We merge elite automation squads into your internal repos within a hyper-aggressive 48-hour timeline." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 years experience managing hyper-complex logistics matrices and dense proprietary architectures." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Forcefully interlocking PCI-DSS, GDPR, DPDP, and SOC2 criteria inherently into our testing matrix, shielding you from legal exposure." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Forcefully interlocking PCI-DSS, GDPR, DPDP criteria inherently into our testing matrix, shielding you from legal exposure." },
       ],
       testimonial: {
         text: "Ghaziabad's industrial pace demands high-precision QA. Testriq perfectly bypassed local NCR talent constraints by deploying verified, highly lethal QA expertise directly into our Git branch.",
@@ -3088,7 +3088,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Gorakhpur",
       subtitle: "Strategic QA for Purvanchal's Accelerating Industrial and Tech Landscape",
       description: "Gorakhpur is rapidly evolving from a pivotal traditional rail hub into one of Purvanchal’s most aggressive technology and industrial sectors. Fuelled by massive expansions inside the Gorakhpur Industrial Development Authority (GIDA) and a sweeping regional push toward local e-governance, digital healthcare, and AgriTech, the city's commercial foundations are fundamentally digitizing. As local manufacturing complexes shift to cloud ERPs and local commerce adopts digital supply chains, software reliability dictates absolute operational survival. Testriq brings elite, enterprise-grade software testing and QA services directly to Gorakhpur's accelerating tech landscape. Our ISTQB-certified quality engineers seamlessly integrate into your development models—deploying sophisticated automation frameworks, continuous CI/CD validation pipelines, specialized SaaS QA, and unyielding managed testing structures.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across GIDA/Logistics" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -3141,7 +3141,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every operative deployed is an elite, credentialed software tester fusing ISO standards with profound clinical interrogation of code." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Neutralizing regional recruitment delays. We merge elite automation squads into your internal repos within a hyper-aggressive 48-hour timeline." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 years experience managing hyper-complex logistics APIs and dense government cloud matrices." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Forcefully interlocking PCI-DSS, GDPR, DPDP, and SOC2 criteria inherently into our testing matrix, nullifying compliance crises." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Forcefully interlocking PCI-DSS, GDPR, DPDP criteria inherently into our testing matrix, nullifying compliance crises." },
       ],
       testimonial: {
         text: "Gorakhpur's industrial pace demands high-precision QA. Testriq's ISTQB-certified squad provided day-one proficiency for our GIDA-based manufacturing dashboard.",
@@ -3287,7 +3287,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Noida & Greater Noida",
       subtitle: "Elite QA Architecture for NCR's Fastest-Growing Enterprise Tech Hubs",
       description: "Noida and Greater Noida have cemented their position as India’s fastest-growing enterprise technology hubs. From the massive IT parks and electronics manufacturing clusters in Sector 62 and YEIDA, to the surging influx of Global Capability Centers (GCCs) and emerging SaaS startups, the region is engineering world-class digital products. In an ecosystem moving at extreme velocity, your software must be fundamentally flawless to survive global market demands. Testriq brings elite software testing and QA architecture directly to Noida’s dynamic commercial landscape. Our ISTQB-certified quality engineers embed instantly into your development pipelines—deploying incredibly resilient automation, continuous CI/CD testing grids, dedicated SaaS validations, and scalable Managed Testing structures.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across GCCs/SaaS" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -3340,7 +3340,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every operative deployed is a senior test engineer formally verified in advanced global ISO processes to ruthlessly assess your architecture." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Neutralizing NCR talent churn. Our hyper-scaling frameworks aggressively inject elite automation squads onto your Git branches inside 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "Harnessing 15 fierce years of securing hyper-complex logistics APIs and massive GCC architectures." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Actively hard-wiring PCI-DSS, GDPR, DPDP, and SOC2 governance checks directly into your automated pipelines." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Actively hard-wiring PCI-DSS, GDPR, DPDP governance checks directly into your automated pipelines." },
       ],
       testimonial: {
         text: "In the high-speed Noida corridor, Testriq provided day-one proficiency. Their ISTQB-certified squad bypassed the learning curve and secured our GCC's global compliance.",
@@ -3359,7 +3359,7 @@ export const cityData: Record<string, CityData> = {
           industry: "IT Services",
           challenge: "Enforcing brutally rigid international coding compliance, securing vast VPN endpoints, and validating sensitive distributed finance applications.",
           results: [
-            "100% GDPR/SOC2 Compliance Validation",
+            "GDPR and SOC 2 compliance validation",
             "Zero VPN Boundary Vulnerabilities",
             "Verified Distributed Finance Reliability",
           ],
@@ -3485,7 +3485,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Gurgaon",
       subtitle: "Enterprise-Calibre Quality for NCR's Engineering Hub",
       description: "Gurgaon is where India's corporate ambition meets engineering velocity. Cyber City's Fortune 500 GCCs, Golf Course Road's venture-backed unicorns, and Udyog Vihar's scaled product companies collectively ship more software per square kilometre than nearly any other city in the country - and the tolerance for quality failures in this environment is effectively zero. Testriq delivers enterprise-calibre software testing and QA services built for Gurgaon's engineering intensity. Our ISTQB-certified QA engineers embed directly into your product and engineering teams - providing automation, manual, performance, security, and API testing that match the speed, standards, and scale Gurgaon's market demands.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "99%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -3539,7 +3539,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Clock", title: "15+ Years and 50+ Global Companies", stats: "500K+ Test Cases", description: "From funded startups to Fortune 500 GCCs, we've solved the testing problems Gurgaon's category leaders face." },
         { icon: "Zap", title: "Testing in Production Within 48 Hours", stats: "48hr Onboarding", description: "Eliminate the multi-week ramp-up. Our team integrates into your Jira, clones your repo, and begins execution almost immediately." },
         { icon: "Users", title: "Every Engagement Model - Single Vendor", stats: "Scale 2-25 Experts", description: "Embedded squads, staff augmentation, or project-scoped delivery. Choose the model that fits this quarter and pivot next." },
-        { icon: "Shield", title: "Compliance Pre-Aligned Methodology", stats: "ISO/SOC2/HIPAA", description: "SOC2, PCI-DSS, HIPAA, DPDPA - our methodology is pre-aligned to the compliance standards your enterprise clients demand." },
+        { icon: "Shield", title: "Compliance Pre-Aligned Methodology", stats: "ISO/HIPAA", description: "PCI-DSS, HIPAA, DPDPA - our methodology is pre-aligned to the compliance standards your enterprise clients demand." },
         { icon: "Globe", title: "24/7 Global Delivery Coverage", stats: "Continuous Support", description: "Continuous execution - overnight regressions and cross-timezone support that aligns with your global release calendar." },
       ],
       testimonial: {
@@ -3642,7 +3642,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Guwahati",
       subtitle: "Leading QA Solutions in Assam",
       description: "Guwahati's tech ecosystem is accelerating - and so are the stakes for software quality. Whether you're a fast-scaling startup out of IIT Guwahati's innovation corridor or an enterprise digitizing operations across Assam, shipping unreliable software costs you users, revenue, and credibility. Testriq delivers end-to-end QA and software testing services built for the pace and precision Guwahati's businesses demand. Our ISTQB-certified engineers embed directly into your development workflow - so you launch faster, with fewer defects, and at the quality bar your users expect.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "15+", label: "Years Experience", description: "Of QA excellence" },
         { number: "500,000+", label: "Test Cases", description: "Executed across platforms" },
@@ -3775,7 +3775,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Gwalior",
       subtitle: "Precision Engineering for Gwalior's Defence and Digital Economy",
       description: "Gwalior occupies a rare convergence in India's technology landscape - where defence research, academic innovation, and a rapidly digitising city economy intersect. Home to DRDO's Defence Research & Development Establishment and ABV-IIITM, Gwalior is evolving from a historic military stronghold into a modern technology-enabled city. As the Agra-Gwalior Expressway brings the city closer to the NCR corridor, the software being built here - for defence, governance, and enterprise markets - demands testing rigour that matches its growing ambitions. Testriq delivers end-to-end QA and software testing services engineered for Gwalior's unique mix of defence-adjacent technology and digital governance. Our ISTQB-certified engineers integrate into your development workflow - providing the automation, manual, performance, security, and API testing expertise that Gwalior's organisations need to deliver reliable, secure software.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across global markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -3828,7 +3828,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every engineer on your Gwalior project holds full ISTQB certification and follows ISO/IEC/IEEE 29119 standards." },
         { icon: "Zap", title: "48-Hour Deployment", stats: "Rapid Onboarding", description: "Our protocol covers tool access, codebase orientation, and environment integration within 48 hours - not weeks." },
         { icon: "BarChart", title: "Deep Experience", stats: "500K Test Cases", description: "Perfect success rate across 50+ companies, including defence-adjacent platforms and government systems." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Testing processes structured around HIPAA, PCI-DSS, GDPR, SOC2, OWASP, ISO 27001, DPDPA, and GIGW." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Testing processes structured around HIPAA, PCI-DSS, GDPR, OWASP, ISO 27001, DPDPA, and GIGW." },
       ],
       testimonial: {
         text: "Testriq brings a level of process rigour that matches our engineering standards. Their ability to deploy certified QA professionals within days allowed us to maintain speed while hitting our quality targets.",
@@ -3970,7 +3970,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Hyderabad",
       subtitle: "QA partner for product engineering teams, GCCs, and life sciences technology",
       description: "Hyderabad's software industry has shifted from services-only to a mix of large product engineering centres, deep-tech startups, and life sciences IT. Microsoft, Google, Amazon, Salesforce, and ServiceNow operate engineering campuses in HITEC City and Gachibowli; T-Hub at IIIT-H drives a steady startup pipeline; Genome Valley anchors a regulated life sciences IT cluster around Bharat Biotech, Dr. Reddy's, and Aurobindo. Each of these has different QA expectations — product engineering teams need release-rhythm automation and continuous testing, GCCs need compliance-aligned artefacts for global audits, and life sciences IT needs HIPAA-grade evidence trails. Testriq's ISTQB-certified engineers work with Hyderabad teams to build the testing coverage their stack and customers actually need, integrated into your Jira, Git, and CI tools.",
-      certifications: ["ISTQB Certified Engineers", "HITEC City & Genome Valley Coverage", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "HITEC City & Genome Valley Coverage", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Across SaaS, BFSI, and life sciences" },
         { number: "100%", label: "Client Satisfaction", description: "Across engagements" },
@@ -4169,7 +4169,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Indore",
       subtitle: "Engineering Excellence for Central India's Technology Capital",
       description: "Indore has become Central India's undisputed technology capital. With over 200 IT companies operating along the Super Corridor and Crystal IT Park SEZ, 27% year-on-year growth in software exports, and a product-first startup culture, Indore is an established tech city. Backed by IIT and IIM Indore, and increasingly targeted by multinational GCCs, Indore combines operational excellence with engineering depth. Testriq delivers comprehensive QA and software testing services engineered for Indore's ambitious tech ecosystem. Our ISTQB-certified engineers embed into your development workflow - providing the automation, manual, performance, security, and API testing capabilities that help Indore's product companies, IT firms, and high-growth startups release software that earns market trust.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across global markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -4222,7 +4222,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every engineer on your Indore project carries full ISTQB certification and operates under ISO/IEC/IEEE 29119 standards." },
         { icon: "Zap", title: "48-Hour Onboarding", stats: "Rapid Deployment", description: "Our protocol covers tool integration, codebase orientation, and environment access within 48 hours - not weeks." },
         { icon: "BarChart", title: "Execution Depth", stats: "500K Test Cases", description: "Perfect success rate across 50+ companies, including SaaS, fintech, B2B commerce, and enterprise IT." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Test processes integrate HIPAA, PCI-DSS, GDPR, SOC2, OWASP, and ISO 27001 validation as standard components." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Test processes integrate HIPAA, PCI-DSS, GDPR, OWASP, and ISO 27001 validation as standard components." },
       ],
       testimonial: {
         text: "Testriq operates at the maturity level the market demands. Their ability to deploy certified QA professionals within days allowed us to maintain speed while hitting our precision quality targets.",
@@ -4364,7 +4364,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Jaipur",
       subtitle: "Engineering Quality for India's Silicon Desert",
       description: "Jaipur has earned its reputation as India's Silicon Desert. With Mahindra World City SEZ hosting global delivery centres for Infosys, Wipro, and Deutsche Bank, and the iStart programme supporting over 8,000 startups, Jaipur is an established technology destination. From unicorns like CarDekho to established players like AU Small Finance Bank and Celebal Technologies, the city's tech breadth is immense. Testriq delivers end-to-end QA and software testing services engineered for Jaipur's ambitious tech ecosystem. Our ISTQB-certified engineers embed into your development workflow - providing the automation, manual, performance, security, and API testing expertise that Jaipur's product companies, GCC operations, and high-growth startups need to meet global quality benchmarks.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "In Silicon Desert" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -4417,7 +4417,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every engineer on your Jaipur project holds full ISTQB certification and follows ISO/IEC/IEEE 29119 standards." },
         { icon: "Zap", title: "48-Hour Onboarding", stats: "Rapid Deployment", description: "Our protocol covers tool integration and environment access within 48 hours - contributing from the very first sprint." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "Perfect success rate across 50+ companies, spanning fintech, automotive-tech, SaaS, and enterprise IT." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Regulatory Aligned", description: "HIPAA, PCI-DSS, GDPR, SOC2, and RBI compliance validation integrated as a standard component of our testing." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Regulatory Aligned", description: "HIPAA, PCI-DSS, GDPR, and RBI compliance validation integrated as a standard component of our testing." },
       ],
       testimonial: {
         text: "Jaipur has earned its place among India's tech capitals, and Testriq provides the QA maturity that matches that status. They've been a key partner in our scaling journey.",
@@ -4559,7 +4559,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Jalandhar",
       subtitle: "Engineering Precision for Punjab's Sports & Manufacturing Capital",
       description: "Jalandhar is redefining itself - layering digital capability onto one of India's most powerful manufacturing ecosystems. Known globally as the Sports Capital of India and a precision hub for surgical instruments, the city is undergoing a deliberate digital transformation. NIT Jalandhar anchors the technical talent pipeline, while local manufacturers migrate to D2C e-commerce via ONDC. Testriq delivers comprehensive QA and software testing services designed for Jalandhar's dual-track economy - where traditional manufacturing precision meets digital transformation. Our ISTQB-certified engineers provide the automation, manual, performance, and security expertise that Jalandhar's e-commerce platforms, ERP systems, and digital-first startups need to release software that performs reliably.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across precision markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -4753,7 +4753,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Jammu",
       subtitle: "Quality Assurance Engineered for J&K's Winter Capital",
       description: "Jammu stands at a pivotal point in its digital evolution. As the winter capital of the Union Territory of Jammu & Kashmir, the city powers a unique combination of UT government administration platforms, pilgrimage management systems serving millions of Vaishno Devi visitors annually, a growing base of IT-enabled businesses, and critical border-region logistics infrastructure. Testriq delivers structured software testing and QA services built for Jammu's operational context. Our ISTQB-certified QA engineers work remotely as an extension of your team - providing the automation, manual, performance, security, and API testing expertise that Jammu's projects demand but the local talent market can't readily supply.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "99%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -4910,7 +4910,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Jamshedpur",
       subtitle: "Quality Assurance Engineered for Jharkhand's Industrial Heart",
       description: "Jamshedpur is India's original planned industrial city - built around steel, powered by heavy engineering, and anchored by some of the country's most respected industrial groups. Today, as Jamshedpur's steel plants, mining operations, ancillary manufacturers, and utility services invest in digital transformation, the city's software is increasingly expected to meet the same exacting standards that define its industrial output. Testriq delivers professional software testing and QA services engineered for Jamshedpur's industrial and emerging technology context. Our ISTQB-certified QA engineers bring structured testing that integrates with your engineering workflows - whether you're digitizing plant operations, building enterprise platforms, or developing software products from Jharkhand's most industrially advanced city.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "95%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -5068,7 +5068,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Jodhpur",
       subtitle: "Engineering Reliability for Rajasthan's Blue City",
       description: "Jodhpur is building a unique technology identity - shaped by defence research, renewable energy, arid-zone agriculture, and a globally significant handicrafts economy now going digital. With IIT Jodhpur's DRDO-Industry-Academia Centre driving AI and defence-tech research, and the city anchoring Rajasthan's 30GW+ solar corridor, Jodhpur's tech footprint is mission-critical. Testriq delivers comprehensive QA and software testing services built for this distinctive landscape. Our ISTQB-certified engineers provide the automation, manual, performance, and security expertise that Jodhpur's defence innovators, solar energy platforms, healthcare systems, and handicraft e-commerce brands need to release software that performs under absolute pressure.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "In mission-critical tech" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -5267,7 +5267,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Kanpur",
       subtitle: "Strategic QA for Kanpur's Industrial Evolution and Deep-Tech Ecosystem",
       description: "Kanpur is executing a fierce pivot from its historic legacy as an industrial titan into a modern digital powerhouse. From the colossal leather and textile export grids upgrading their legacy supply chains, to the cutting-edge deep-tech and EdTech startups aggressively incubated around IIT Kanpur, software now dictates operational dominance. In this high-stakes convergence of heavy manufacturing and emerging code, untested software is an unacceptable financial risk. Testriq brings elite, enterprise-grade software testing and QA services directly to Kanpur's accelerating economy. Our ISTQB-certified quality engineers seamlessly interlock with your engineering teams—deploying ruthless automation matrices, continuous CI/CD testing pipelines, specialized SaaS validation, and massive managed testing structures.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Manufacturing/SaaS" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -5320,7 +5320,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every operative deployed is an elite, credentialed software tester fusing ISO standards with profound clinical interrogation of code." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Neutralizing regional talent bleed. We merge elite automation squads into your internal repos within a hyper-aggressive 48-hour timeline." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 years experience managing hyper-complex logistics APIs and dense manufacturing cloud matrices." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Forcefully interlocking PCI-DSS, GDPR, DPDP, and SOC2 criteria inherently into our testing matrix, nullifying compliance crises." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Forcefully interlocking PCI-DSS, GDPR, DPDP criteria inherently into our testing matrix, nullifying compliance crises." },
       ],
       testimonial: {
         text: "Kanpur's industrial flow demands high-precision QA. Testriq's ISTQB-certified squad provided day-one proficiency for our leather-export supply chain migration.",
@@ -5466,7 +5466,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Kochi",
       subtitle: "Quality Assurance for Kerala's Commercial & Tech Capital",
       description: "Kochi has earned its place as Kerala's commercial and financial capital - and its technology sector is now matching that stature. With Cyber Valley redefining Infopark Phase III as an AI-native township and a vibrant startup ecosystem backed by Kerala Startup Mission, Kochi's software is reaching markets that judge quality at global standards. Testriq provides comprehensive QA and software testing services designed for Kochi's dynamic, globally-connected tech sector. Our ISTQB-certified QA engineers integrate into your development process - delivering automation, manual, performance, security, and API testing capabilities that help Kochi's product teams and innovation-led startups release software that performs under real-world pressure.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across global markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -5519,7 +5519,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every engineer assigned to your Kochi project holds full ISTQB certification and operates under ISO/IEC/IEEE 29119 standards." },
         { icon: "Zap", title: "48-Hour Onboarding", stats: "Rapid Deployment", description: "Our protocol covers tool integration, environment access, and initial test design within 48 hours - not weeks." },
         { icon: "BarChart", title: "Proven Success", stats: "500K Test Cases", description: "Perfect success rate across 50+ companies, from venture-backed startups to publicly listed enterprises." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Test processes structured around HIPAA, PCI-DSS, GDPR, SOC2, and OWASP from inception." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Test processes structured around HIPAA, PCI-DSS, GDPR, and OWASP from inception." },
       ],
       testimonial: {
         text: "Testriq functions as an embedded extension of our engineering team. Their depth of execution and speed of deployment mean fewer false starts and faster time-to-quality.",
@@ -5661,7 +5661,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Kolkata",
       subtitle: "Unyielding QA for the Commercial and Technological Gateway to Eastern India",
       description: "Kolkata fundamentally commands the commercial and technological gateway to Eastern India. Housing immense IT corridors across Salt Lake Sector V and New Town Rajarhat, alongside a massive foundational legacy in heavy manufacturing, the city operates at a unique technological intersection. As traditional conglomerates violently digitize and international Global Capability Centers (GCCs) aggressively expand their eastern footprints, delivering untested, fragile software equals absolute operational failure. Testriq brings premier, unyielding software quality assurance directly to Kolkata’s expanding corporate architecture. Our elite ISTQB-certified testing engineers forcefully integrate into your agile deployment units—establishing unbreakable automation matrices, intense continuous CI/CD validation loops, dedicated multi-tenant SaaS validations, and totally sovereign Managed Testing grids.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Eastern India IT Hubs" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -5714,7 +5714,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Operate explicitly backed exclusively by certified testing professionals holding rigid global ISO validation, executing clean architectural engineering perfectly." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing recruitment blocks. We flawlessly lock elite automation testing lines directly into your internal local codes inside 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting colossal institutional gateways and extreme localized retail clouds." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Intertwining strict DPDP, SOC2, PCI-DSS, and GDPR mechanisms intrinsically inside our flows, insulating from state-level breaches." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Intertwining strict DPDP, PCI-DSS, and GDPR mechanisms intrinsically inside our flows, insulating from state-level breaches." },
       ],
       testimonial: {
         text: "Kolkata’s dense IT corridors demand world-class QA. Testriq provided the final defensive perimeter, securing our GCC data exchange with absolute international compliance.",
@@ -5860,7 +5860,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Lucknow",
       subtitle: "Elite QA for the Capital's Digital Surge and Defense Technological Expansion",
       description: "Lucknow is experiencing an unprecedented digital and infrastructural surge. As the capital seat driving the massive UP Defence Industrial Corridor, managing sprawling municipal Smart City architectures, and incubating aggressive new health-tech and e-governance projects, Lucknow's technical footprint is expanding massively. In an environment where software manages everything from sensitive civic data to cutting-edge regional startups, untested code translates into catastrophic operational failure. Testriq brings elite software testing and QA intelligence directly to Lucknow’s aggressive commercial evolution. Our fully ISTQB-certified QA engineers embed instantly into your development squads—unleashing resilient automation frameworks, aggressive continuous CI/CD pipelines, sophisticated SaaS QA, and completely managed testing oversight.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across E-Gov/Health-Tech" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -5913,7 +5913,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Forcefully backed exclusively by certified test professionals holding rigid ISO testing validations, actively prosecuting software flaws." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing regional talent blocks. We graft elite automation testing lines directly into your localized code branches strictly within a 48-hour timeline." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting colossal civic frameworks and extreme multi-node retail gateways." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Fierce wiring of DPDP, SOC2, PCI-DSS, and GDPR requirements internally into our continuous staging, insulating from public data breaches." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Fierce wiring of DPDP, PCI-DSS, and GDPR requirements internally into our continuous staging, insulating from public data breaches." },
       ],
       testimonial: {
         text: "In Lucknow's accelerating Smart City ecosystem, Testriq provided the final defensive perimeter. Their ISTQB-certified squad secured our municipal transit APIs flawlessly.",
@@ -6059,7 +6059,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ludhiana",
       subtitle: "Engineering Quality for the Manchester of India",
       description: "Ludhiana is India's manufacturing powerhouse in transition. Known as Punjab's industrial capital - contributing over 50% of the state's output - its textile, hosiery, and auto component industries are undergoing a sweeping digital transformation. Thousands of MSMEs are adopting ERP systems, launching D2C e-commerce brands, and pivoting to EV component manufacturing. Testriq provides end-to-end QA and software testing services built for Ludhiana's industrial-digital economy. Our ISTQB-certified engineers integrate into your development workflow - delivering the automation, manual, performance, and security expertise that Ludhiana's manufacturing technology platforms, D2C operations, and emerging tech startups need to ship reliable software.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "In industrial tech" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -6254,7 +6254,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Madurai",
       subtitle: "Engineering Resilience for the Athens of the East & ELCOT IT Parks",
       description: "Madurai is engineering a powerful transformation. Revered as the 'Athens of the East', the city is rapidly establishing itself as Southern Tamil Nadu's premier industrial and technology hub. Driven by the Madurai-Tuticorin Industrial Corridor, the city's legacy in textiles and automotive parts is now intersecting with digital technology. The ELCOT IT Parks at Vadapalanji and Ilandhaikulam are surging, hosting global giants like Honeywell (ER&D) and HCLTech alongside disruptive tech startups. Testriq delivers world-class QA to Madurai’s accelerating digital economy. Our ISTQB-certified engineers provide the automation, performance, security, and specialized SaaS testing required by ELCOT-based firms, automotive MSMEs, healthcare networks (AIIMS), and agri-tech innovators, ensuring your software is as robust as the city itself.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Manufacturing/IT" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -6307,7 +6307,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every professional on your Madurai project is a career QA engineer, bringing compliant, methodical testing to your stack." },
         { icon: "Zap", title: "48-Hour Onboarding", stats: "Rapid Integration", description: "Bypass the 6-month local hiring cycle for niche QA skills. We integrate with your Jira, repos, and Slack within 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "Perfect success rate across 15+ years, spanning industrial ERPs, healthcare, SaaS products, and enterprise IT." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Validation for HIPAA, GDPR, SOC2, and DPDPA frameworks integrated as standard for the city's expanding healthcare and IT sectors." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Validation for HIPAA, GDPR, and DPDPA frameworks integrated as standard for the city's expanding healthcare and IT sectors." },
       ],
       testimonial: {
         text: "Building an advanced QA team locally pulls focus from core product engineering. Testriq delivered day-one productivity, reducing our defect leakage and time-market significantly.",
@@ -6449,7 +6449,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Mangalore",
       subtitle: "India's Emerging 'Silicon Beach' IT Hub",
       description: "Mangalore is no longer just coastal Karnataka's commercial capital - it's emerging as India's Silicon Beach. With the 'Beyond Bengaluru' initiative channelling IT investment into the city, a new IT park in Derebail attracting Global Capability Centres, and a talent pipeline fed by NITK Surathkal and Manipal University, the software coming out of Mangalore is increasingly complex and high-stakes. Testriq delivers end-to-end QA and software testing services engineered for Mangalore's accelerating tech ambitions. Our ISTQB-certified engineers integrate directly into your development workflow - providing the automation, manual, performance, security, and API testing expertise that Mangalore's product teams and GCCs need to ship confidently.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across global markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -6502,7 +6502,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Practitioners who bring structured methodology grounded in ISO/IEC/IEEE 29119 - not trial-and-error testing." },
         { icon: "Zap", title: "48-Hour Onboarding", stats: "Day 1 Ready", description: "We deploy dedicated QA teams within 48 hours, covering tool access, codebase orientation, and environment setup." },
         { icon: "BarChart", title: "Proven Scale", stats: "500K Test Cases", description: "Battle-tested delivery across 50+ companies, from early-stage startups to large enterprises and GCCs." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Test processes aligned with HIPAA, PCI-DSS, GDPR, SOC2, and OWASP from the very first sprint." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Test processes aligned with HIPAA, PCI-DSS, GDPR, and OWASP from the very first sprint." },
       ],
       testimonial: {
         text: "Testriq functions as our QA engineering arm, not a staffing agency. Their integration into our DevOps pipeline was seamless, and the quality of reporting is outstanding.",
@@ -6644,7 +6644,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Meerut",
       subtitle: "Precision QA for a Global Manufacturing Giant and Transit Transformation Hub",
       description: "Meerut is rapidly advancing beyond its legendary legacy as a global sports and manufacturing powerhouse. Driven by massive infrastructural boosts like the Delhi-Meerut RRTS and an explosive surge in local B2B digitization, Meerut's massive traditional production lines are aggressively linking into the global cloud. In this high-velocity shift from scattered manufacturing to unified digital networks, unverified software is a direct threat to heavy regional logistics. Testriq brings elite software validation and advanced QA testing directly into Meerut’s fast-scaling industrial frameworks. Our fully ISTQB-certified quality engineers cleanly fuse with your internal development channels—initiating unbreakable automation, advanced continuous CI/CD pipelines, specialized SaaS QA, and completely sovereign Managed Testing grids.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Sports/Export Hubs" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -6697,7 +6697,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Forcefully backed exclusively by certified test professionals holding rigid ISO testing validations, actively prosecuting software flaws." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing regional talent blocks. We graft elite automation testing lines directly into your localized code branches strictly within a 48-hour timeline." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting colossal transit frameworks and extreme multi-node retail gateways." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Fierce wiring of DPDP, SOC2, PCI-DSS, and GDPR requirements internally into our continuous staging, insulating from public data breaches." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Fierce wiring of DPDP, PCI-DSS, and GDPR requirements internally into our continuous staging, insulating from public data breaches." },
       ],
       testimonial: {
         text: "In Meerut’s rapid manufacturing transition to the cloud, Testriq provided the final defensive perimeter. Their ISTQB-certified squad secured our factory management SaaS flawlessly.",
@@ -6843,7 +6843,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Moradabad",
       subtitle: "Securing the Digital Export Rails of India's Iconic 'Brass City'",
       description: "Moradabad, universally recognized as the 'Brass City', commands a massive share of the global handicrafts export market. As traditional artisanal manufacturing fiercely modernizes, the integration of complex B2B e-commerce platforms, deep-level cloud ERPs, and heavy international logistics grids is fundamentally altering the regional economy. When your digital architecture connects physical manufacturing in Moradabad directly to corporate buyers across Europe and North America, software failure is not an option. Testriq brings elite software validation and advanced QA testing directly into Moradabad’s aggressive export frameworks. Our fully ISTQB-certified quality engineers cleanly fuse with your internal development channels—initiating unbreakable automation arrays, advanced continuous CI/CD pipelines, specialized SaaS QA, and completely sovereign Managed Testing grids.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Global Export Links" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -6896,7 +6896,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Forcefully backed exclusively by certified test professionals holding rigid ISO testing validations, actively prosecuting software flaws via clinical methodology." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing regional talent blocks. We graft elite automation testing lines directly into your localized code branches strictly inside a ferocious 48-hour timeline." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting colossal transit frameworks and extreme multi-node retail gateways." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Fierce wiring of DPDP, SOC2, PCI-DSS, and EU GDPR requirements fundamentally into our logic, defending from public regulatory fines." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Fierce wiring of DPDP, PCI-DSS, and EU GDPR requirements fundamentally into our logic, defending from public regulatory fines." },
       ],
       testimonial: {
         text: "Moradabad’s global metalwork export relies entirely on digital supply chains. Testriq provided the final defensive perimeter, securing our buyer-facing multi-currency SaaS flawlessly.",
@@ -7042,7 +7042,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Mumbai",
       subtitle: "Elite QA for the Financial and Commercial Heart of India",
       description: "Mumbai unequivocally dictates the financial and commercial trajectory of India. From the colossal banking networks and aggressive FinTech unicorns scaling out of Bandra Kurla Complex (BKC) to the massive OTT streaming empires managing global media distribution from Andheri, and across the Navi Mumbai belt of Vashi, Belapur and Airoli where IT parks and global capability centres run their own engineering floors, Mumbai’s digital footprint is immense. When developing high-frequency trading algorithms, massive multi-tenant banking clouds, or global media delivery networks, software defects are not operational inconveniences—they are catastrophic financial liabilities. Testriq permanently completely injects elite, enterprise-grade software quality assurance strictly into Mumbai’s hyper-aggressive technical landscape. Our deeply verified ISTQB-certified testing architects integrate instantly inside your agile sprints—deploying totally indestructible test automation, advanced continuous CI/CD security checks, intensely guarded SaaS validations, and flawlessly managed QA controls.",
-      certifications: ["ISTQB Certified Engineers", "BFSI Compliance Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "BFSI Compliance Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Mumbai's Financial Grids" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -7095,7 +7095,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Operate explicitly backed exclusively by certified testing professionals holding rigid global ISO validation, natively diagnosing critical backend infrastructure." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing recruitment blocks. Our intensely structured mapping grids entirely wire absolutely profound testing pods directly inside exactly 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting critical trading networks and sensitive regional enterprise architecture." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Wiring intensely fierce RBI, SOC2, PCI-DSS, and banking regulation penetration fundamentally within continuous loops." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Wiring intensely fierce RBI, PCI-DSS, and banking regulation penetration fundamentally within continuous loops." },
       ],
       testimonial: {
         text: "In Mumbai’s relentless market, speed is everything. Testriq provided the offensive weapon we needed, securing our multi-tenant banking cloud with zero latency and total compliance.",
@@ -7241,7 +7241,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Nagpur",
       subtitle: "Elite QA for the Logistical and Technological Epicenter of India",
       description: "Sitting at the exact geographical epicenter of India, Nagpur is fundamentally transforming central logistics, massive aviation shipping tech, and sprawling IT development. Dominated by the scale of MIHAN (Multi-modal International Cargo Hub) and the massive operational influx of global IT service providers, Nagpur’s digital infrastructure powers colossal physical economies. When operating software that tracks thousands of international air-freight parameters, bridges smart-city governance, or handles highly complex supply chain ERPs, deploying untested code is a critical corporate liability. Testriq permanently deploys elite, globally verified software quality assurance explicitly directly onto Nagpur’s expanding enterprise grid. Our rigorously certified ISTQB testing engineers connect effortlessly securely exactly into your operational workflows—arming your CI/CD pipelines with indestructible test automation natively, intensely isolating massive SaaS migrations cleanly, and providing unyielding Managed Testing pipelines successfully.",
-      certifications: ["ISTQB Certified Engineers", "MIHAN Logistics Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "MIHAN Logistics Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Nagpur's Logistics Nets" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -7294,7 +7294,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Operate explicitly backed exclusively by certified testing professionals holding rigid global ISO validation, natively diagnosing critical backend infrastructure." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing recruitment blocks. Our intensely structured mapping grids entirely wire absolutely profound testing pods directly inside exactly 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting critical logistics networks and sensitive regional enterprise architecture." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Wiring intensely fierce SOC2, PCI-DSS, and banking regulation penetration fundamentally within continuous loops." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Wiring intensely fierce PCI-DSS and banking regulation penetration fundamentally within continuous loops." },
       ],
       testimonial: {
         text: "In Nagpur's logistical hub, zero-latency is the metric of success. Testriq provided the offensive weapon we needed, securing our aviation freight tracking API with zero data fracture.",
@@ -7440,7 +7440,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Nashik",
       subtitle: "Elite QA for the Industrial and Agricultural Powerhouse of Maharashtra",
       description: "Nashik operates as a fierce industrial powerhouse bridging Maharashtra's technological networks. Dominated by the massive manufacturing corridors of Ambad and Satpur, exploding AgriTech integrations, and specialized aerospace hubs, Nashik's corporate infrastructure is aggressively digitizing. As heritage manufacturing units forcibly migrate to complex multi-tenant SaaS ERPs, and smart-sensor IoT grids connect factory floors to global clouds, releasing untested, unstable software architectures guarantees severe operational shutdowns. Testriq structurally injects hyper-advanced software quality assurance directly into Nashik’s heavy corporate ecosystem. Our ISTQB-certified testing squadrons forcefully embed natively onto your core IT pipelines—initiating totally indestructible automation grids, deeply monitored continuous CI/CD security parameters, aggressively validated SaaS cloud checks, and completely sovereign Managed QA logic.",
-      certifications: ["ISTQB Certified Engineers", "AgriTech QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "AgriTech QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Nashik's Industrial Hubs" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -7493,7 +7493,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Operate explicitly backed exclusively by certified testing professionals holding rigid global ISO validation, natively diagnosing critical backend infrastructure." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing recruitment blocks. Our intensely structured mapping grids entirely wire absolutely profound testing pods directly inside exactly 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting critical structural corporate lines and specialized regional enterprise architecture." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Wiring intensely fierce SOC2, PCI-DSS, and banking regulation penetration fundamentally within continuous loops." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Wiring intensely fierce PCI-DSS and banking regulation penetration fundamentally within continuous loops." },
       ],
       testimonial: {
         text: "In Nashik’s heavy industrial ecosystem, stability is the absolute metric. Testriq provided the offensive weapon we needed, securing our smart factory IoT nodes with zero latency and total precision.",
@@ -7638,7 +7638,7 @@ export const cityData: Record<string, CityData> = {
       title: "Professional Software Testing Services in Navi Mumbai",
       subtitle: "Leading QA Solutions in Maharashtra",
       description: "Transform your software quality with our comprehensive testing services in Navi Mumbai. We provide expert manual testing, automation testing, performance testing, and quality assurance solutions to businesses across Maharashtra.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "97%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -7830,7 +7830,7 @@ export const cityData: Record<string, CityData> = {
       title: "Professional Software Testing Services in Noida",
       subtitle: "Leading QA Solutions in Uttar Pradesh",
       description: "Transform your software quality with our comprehensive testing services in Noida. We provide expert manual testing, automation testing, performance testing, and quality assurance solutions to businesses across Uttar Pradesh.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "97%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -8022,7 +8022,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Patna",
       subtitle: "Leading QA Solutions in Bihar",
       description: "Patna is rewriting its tech story. With Bihar's push toward digital governance, a surge in homegrown startups, and enterprises modernizing legacy systems, the demand for dependable software has never been higher - and neither has the cost of releasing it broken. Testriq provides end-to-end software testing and QA services purpose-built for Patna's business environment. From early-stage products needing their first structured test cycle to mature platforms requiring continuous regression and performance coverage, our ISTQB-certified QA engineers plug into your workflow and deliver measurable quality outcomes - starting within days.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "15+", label: "Years Experience", description: "Of QA excellence" },
         { number: "500,000+", label: "Test Cases", description: "Executed across platforms" },
@@ -8160,7 +8160,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Pune",
       subtitle: "QA partner for Pune's IT corridors, automotive engineering, and EdTech",
       description: "Pune's software industry spans three distinct profiles: large IT services campuses across Hinjewadi and Kharadi, automotive engineering centres tied to Tata Motors, Bajaj, Mahindra, and KPIT, and a growing EdTech and SaaS ecosystem with national reach. Each of these has different testing demands — automotive teams need strict traceability and embedded-system validation, IT services GCCs need compliance-aligned QA processes, and EdTech products need performance testing for academic-cycle traffic spikes. Testriq's ISTQB-certified engineers work directly with Pune product teams to build the test coverage their stack actually needs: functional, automation, performance, API, and security testing aligned to your release rhythm. We integrate into your Jira, Git, and CI workflows so QA runs alongside your sprints rather than blocking them.",
-      certifications: ["ISTQB Certified Engineers", "Hinjewadi & Kharadi Coverage", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Hinjewadi & Kharadi Coverage", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Across Pune's IT and product clients" },
         { number: "100%", label: "Client Satisfaction", description: "Across engagements" },
@@ -8213,7 +8213,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "ISTQB-Certified Engineers", stats: "100% Certified", description: "Every tester on our roster carries ISTQB certification at minimum. For Pune's BFSI GCCs and ISO-aligned enterprises, this matters when QA needs to map cleanly to audit and compliance expectations." },
         { icon: "Zap", title: "48-Hour Team Activation", stats: "Fast Start", description: "From a signed engagement to a tester actively logging defects in your Jira: typically 48 hours. We skip the multi-month internal hiring loop that's especially hard in Pune's tight QA talent market." },
         { icon: "BarChart", title: "Deep Project Experience", stats: "500K+ Test Cases", description: "15 years of QA delivery across automotive tech, EdTech, BFSI, SaaS, healthcare, and enterprise IT — including the regional verticals Pune is built on." },
-        { icon: "Shield", title: "Compliance-Aware Testing", stats: "Audit Ready", description: "Test artefacts, coverage reports, and traceability matrices written to support SOC 2, PCI-DSS, GDPR, DPDP, and ISO 27001 audits — not just to make a defect dashboard look good." },
+        { icon: "Shield", title: "Compliance-Aware Testing", stats: "Audit Ready", description: "Test artefacts, coverage reports, and traceability matrices written to support PCI-DSS, GDPR, DPDP, and ISO 27001 audits — not just to make a defect dashboard look good." },
       ],
       testimonial: {
         text: "Testriq's team was integrated into our Jira and CI within two days and started reporting defects from the first sprint. The structured weekly metrics gave our engineering leadership a clear quality view that we didn't have before.",
@@ -8358,7 +8358,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Raipur",
       subtitle: "Leading QA Solutions in Chhattisgarh",
       description: "Raipur is in the middle of a significant digital shift. As Chhattisgarh's capital transitions from an industrial and administrative hub into a growing centre for IT services, digital platforms, and smart city infrastructure, the software being built here carries real operational weight - and the quality bar is rising fast. Testriq delivers professional software testing and QA services designed for Raipur's evolving business landscape. From government-facing applications that demand uptime and compliance to startup products racing toward product-market fit, our ISTQB-certified QA engineers bring the testing rigour and speed your project needs - without the overhead of building a QA function from scratch.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "15+", label: "Years Experience", description: "Of QA excellence" },
         { number: "500,000+", label: "Test Cases", description: "Executed securely" },
@@ -8495,7 +8495,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Rajkot",
       subtitle: "Quality Assurance for Saurashtra's Commercial & Industrial Hub",
       description: "Rajkot is Saurashtra's commercial engine - a city where manufacturing precision, entrepreneurial ambition, and industrial innovation have long defined the business culture. Now, as Rajkot's SMEs, engineering firms, and export-driven businesses digitize their operations and build customer-facing platforms, the quality standards that define their physical products must extend to their software. Testriq delivers professional software testing and QA services built for Rajkot's business reality. Whether you're an industrial automation company building IoT-connected factory platforms, an SME launching its first digital product, or an IT services firm delivering client projects - our ISTQB-certified QA engineers bring structured testing that eliminates guesswork and delivers measurable software quality.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "94%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -8652,7 +8652,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ranchi",
       subtitle: "Quality Assurance Engineered for Jharkhand's Administrative Nerve Centre",
       description: "Ranchi is Jharkhand's administrative nerve centre - a state capital driving an ambitious digital governance agenda for one of India's most resource-rich and geographically diverse states. From tribal welfare disbursement platforms and mineral resource management systems to citizen service portals and a growing base of IT-enabled businesses, Ranchi's software serves populations and institutions where reliability has direct human and economic impact. Testriq delivers structured software testing and QA services built for Ranchi's governance-led and emerging-tech context. Our ISTQB-certified QA engineers provide the automation, manual, performance, security, and API testing expertise that Ranchi's digital programs need - without the challenges of recruiting specialized QA talent locally.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "94%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -8806,7 +8806,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Secunderabad",
       subtitle: "Strategic QA for the Twin City's Industrial and Commercial Evolution",
       description: "Secunderabad is undergoing a profound digital transformation. As the historic twin city to Hyderabad, it serves as the operational backbone for South Central Railway, a massive defence cantonment, and sprawling industrial zones like Cherlapally and Bolarum. Today, these foundational sectors—alongside a rapidly expanding landscape of logistics startups and modernizing retail enterprises—are increasingly driven by complex software ecosystems. Testriq delivers elite software testing and QA services tailored to Secunderabad's unique industrial and commercial evolution. Our ISTQB-certified quality engineers seamlessly lock into your development cycles—bringing deep expertise in automation, continuous CI/CD validation, managed testing, and enterprise SaaS QA.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Industrial/Logistics" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -8859,7 +8859,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Exclusively supported by career test engineers bearing full ISTQB credentials, instituting globally recognized methodologies." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Deployment", description: "Avoid tech recruitment delays. Our squads connect to your repos and commence testing within 48 precise hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "Harnessing 15+ years of experience in complex logistics software and sophisticated smart-manufacturing APIs." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Proactively engrained validations for SOC2, DPDP, and ISO into our core testing sequences, de-risking your posture." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Global Standards", description: "Proactively engrained validations for DPDP and ISO into our core testing sequences, de-risking your posture." },
       ],
       testimonial: {
         text: "Secunderabad's industrial pace demands immediate, high-fidelity QA. Testriq injected veteran, ISTQB-certified expertise into our logistics pipeline without the usual friction of local hiring.",
@@ -9004,7 +9004,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Shimla",
       subtitle: "Quality Assurance Engineered for Himachal's Hill Capital",
       description: "Shimla is building a quiet but meaningful digital footprint. As Himachal Pradesh's state capital, the city anchors a growing ecosystem of government e-governance platforms, tourism-tech ventures, horticulture supply chain applications, and IT-enabled services - all operating in an environment where reliable digital infrastructure is both a challenge and a competitive necessity. Testriq delivers structured software testing and QA services designed for Shimla's distinctive needs. Our ISTQB-certified QA engineers bring professional testing discipline without requiring local QA recruitment.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "99%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -9160,7 +9160,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Surat",
       subtitle: "Quality Assurance Engineered for Surat's Commercial Pace",
       description: "Surat is a city built on trade, speed, and precision. The world's diamond cutting capital, India's largest textile market, and one of the country's fastest-growing urban economies - Surat's business DNA is defined by high-volume transactions, tight margins, and zero tolerance for errors that slow down commerce. As Surat's diamond traders, textile exporters, logistics operators, and new-generation entrepreneurs digitize their operations, software quality becomes a direct extension of business credibility. Testriq delivers ISTQB-certified software testing and QA services engineered for Surat's pace - structured, efficient, and focused on the defects that cost real money.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "97%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -9322,7 +9322,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Udaipur",
       subtitle: "Engineering Quality for Rajasthan's Lake City",
       description: "Udaipur's economy is powered by a unique convergence found nowhere else in India - a global mining powerhouse, a luxury tourism capital, a stone industry representing 70% of India's output, and a growing startup ecosystem. With Hindustan Zinc headquartered here and the city serving as a Smart City Project Management Consultant for five other cities, Udaipur's tech ambitions are immense. Testriq delivers comprehensive QA and software testing services designed for this distinctive economy. Our ISTQB-certified engineers provide the automation, manual, performance, and security expertise that Udaipur's mining tech platforms, luxury hospitality systems, D2C brands (like Beyoung and GoodDot), and emerging startups need to release software that matches the premium reputation of the Lake City.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "In premium-grade tech" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -9516,7 +9516,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Vadodara",
       subtitle: "Quality Assurance for Gujarat's Industrial & Engineering Hub",
       description: "Vadodara occupies a unique position in Gujarat's tech landscape - a city where heavyweight industrial corporations, a steady flow of engineering graduates, and a maturing IT services sector converge. From petrochemical enterprises digitizing process control systems to software companies delivering for national and international clients, Vadodara's software output carries both operational and commercial stakes. Testriq provides structured software testing and QA services tailored for Vadodara's business mix. Our ISTQB-certified QA engineers work as an extension of your team - delivering manual, automation, performance, security, and API testing that reduces defects, accelerates releases, and meets the quality standard your industry demands.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "96%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -9687,7 +9687,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Trivandrum",
       subtitle: "Quality Assurance for Kerala's Capital and Tech Nerve Centre",
       description: "Trivandrum occupies a position in India's technology landscape that no other city can replicate - as the state capital, the home of Technopark, and the headquarters of ISRO's Vikram Sarabhai Space Centre. When software built in Trivandrum fails, the consequences range from lost enterprise deals to compromised space mission systems. Testriq provides comprehensive QA and software testing services calibrated for Trivandrum's distinctive mix of enterprise IT, space and defence technology, and high-growth product companies. Our ISTQB-certified engineers integrate into your engineering workflow - bringing the automation, manual, performance, security, and API testing depth that Trivandrum's mission-critical software demands.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across global markets" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -9740,7 +9740,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Every engineer assigned to your Trivandrum project holds full ISTQB certification and operates under ISO/IEC/IEEE 29119 standards." },
         { icon: "Zap", title: "48-Hour Deployment", stats: "Rapid Integration", description: "Our deployment protocol covers tool access, orientation, and initial test strategy execution within 48 hours of engagement kickoff." },
         { icon: "BarChart", title: "Proven Delivery", stats: "500K Test Cases", description: "Demonstrated capability across 50+ companies, including enterprise IT, product firms, and government platforms." },
-        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Testing processes built around HIPAA, PCI-DSS, GDPR, SOC2, OWASP, and DPDPA frameworks as standard practice." },
+        { icon: "Shield", title: "Compliance Ready", stats: "Audit-Grade", description: "Testing processes built around HIPAA, PCI-DSS, GDPR, OWASP, and DPDPA frameworks as standard practice." },
       ],
       testimonial: {
         text: "Testriq functions as an embedded extension of our engineering team. Their structured methodology and speed of deployment mean fewer false starts and faster time-to-quality for our enterprise clients.",
@@ -9902,7 +9902,7 @@ export const cityData: Record<string, CityData> = {
       title: "Professional Software Testing Services in Abu Dhabi",
       subtitle: "Leading QA Solutions in UAE",
       description: "Transform your software quality with our comprehensive testing services in Abu Dhabi. We provide expert manual testing, automation testing, performance testing, and quality assurance solutions to businesses across the UAE.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "99%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -10092,7 +10092,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Sharjah",
       subtitle: "Securing the Cultural, Educational, and Logistical Heart of the UAE",
       description: "As the renowned cultural and educational capital of the UAE, Sharjah operates a deeply complex digital ecosystem merging massive academic tech ecosystems, immense free zone logistics, and powerful cultural archival systems. House to University City and the SAIF Zone, the underlying software architectures driving this emirate command absolute stability.",
-      certifications: ["ISTQB Certified Engineers", "EdTech & Logistics QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "EdTech & Logistics QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Sharjah's Ecosystem" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -10287,7 +10287,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ras Al Khaimah",
       subtitle: "Securing the Industrial Powerhouse and Adventure Frontier of the UAE",
       description: "Functioning as an absolute titan of heavy industry and explosive adventure tourism, Ras Al Khaimah commands an intensely rigorous commercial software landscape. Housing one of the largest global manufacturing hubs natively alongside RAKEZ and managing the extreme high-altitude logistics of Jebel Jais, the digital architecture here holds extreme weight.",
-      certifications: ["ISTQB Certified Engineers", "RAKEZ & Industrial QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "RAKEZ & Industrial QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Northern Emirates" },
         { number: "100%", label: "Success Rate", description: "In industrial delivery" },
@@ -10483,7 +10483,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ar Rams",
       subtitle: "Precision QA for the Northern Emirate’s Maritime and Industrial Hub",
       description: "Ar Rams firmly anchors the northern industrial corridor of Ras Al Khaimah, successfully transitioning from a historic maritime center into a highly advanced digital logistics and manufacturing hub. Driven heavily by the neighboring expansions of RAK Maritime City, colossal manufacturing endpoints, and growing free-zone corporate infrastructures, the commercial software deployed here fundamentally manages massive physical assets. When operating heavy industrial IoT sensors, executing zero-latency maritime shipping APIs, or transitioning legacy trade networks onto SaaS clouds, releasing unstable code guarantees total operational paralysis.",
-      certifications: ["ISTQB Certified Engineers", "Maritime & Industrial QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Maritime & Industrial QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across the Northern Corridor" },
         { number: "100%", label: "Success Rate", description: "In technical delivery" },
@@ -10678,7 +10678,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Umm Al Quwain",
       subtitle: "Securing the Future of Agile Startups and Industrial Growth in the UAE",
       description: "Experiencing explosive growth as a targeted hub for SMEs and rapid industrial expansion, Umm Al Quwain (UAQ) relies heavily on completely seamless digital infrastructure. Hosting the highly competitive UAQ Free Trade Zone (UAQ FTZ) designed for agile startups, alongside rapidly expanding coastal eco-tourism platforms and light manufacturing supply chains, the custom software governing this fast-paced emirate must execute flawlessly.",
-      certifications: ["ISTQB Certified Engineers", "UAQ FTZ & Industrial QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "UAQ FTZ & Industrial QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Northern Emirates" },
         { number: "100%", label: "Success Rate", description: "In industrial delivery" },
@@ -10873,7 +10873,7 @@ export const cityData: Record<string, CityData> = {
       title: "Professional Software Testing Services in Al Jazirah Al Hamra",
       subtitle: "Leading QA Solutions in UAE",
       description: "Transform your software quality with our comprehensive testing services in Al Jazirah Al Hamra. We provide expert manual testing, automation testing, performance testing, and quality assurance solutions to businesses across the UAE.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "87%", label: "Client Satisfaction", description: "High client retention rate" },
@@ -11064,7 +11064,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Toronto",
       subtitle: "Engineering Reliability for the Financial & AI Nucleus of Canada",
       description: "Commanding North America’s fastest-growing tech corridor and serving as Canada’s absolute financial nucleus, Toronto enforces an aggressively high standard for digital infrastructure. From massive 'Big Five' Bay Street banking ledgers and pioneering AI platforms at the MaRS Discovery District to scaling MedTech SaaS, the software deployed here actively maps billions in global capital. When handling immense concurrent financial transaction volumes, migrating sprawling health informatics databases, or launching highly complex machine learning APIs, releasing entirely untested architecture structurally threatens absolute institutional collapse.",
-      certifications: ["ISTQB Certified Engineers", "FinTech & AI QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "FinTech & AI QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Toronto's Financial & Tech Corridor" },
         { number: "100%", label: "Success Rate", description: "In enterprise delivery" },
@@ -11259,7 +11259,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Vancouver",
       subtitle: "Engineering Reliability for the West Coast’s 'Silicon Valley North'",
       description: "Commanding the West Coast as 'Silicon Valley North,' Vancouver operates an extremely sophisticated digital economy heavily driving global Digital Media, pioneering GreenTech IoT, and hyper-competitive Enterprise SaaS. Fusing massive trans-Pacific e-commerce logistics with cutting-edge VFX animation rendering pipelines, the underlying software architecture deployed here cannot afford a single microsecond of latency. When managing immense global B2B cloud architectures, streaming heavily parallelized entertainment data, or syncing complex environmental telemetry, releasing flawed backend code structurally crashes essential commercial scaling.",
-      certifications: ["ISTQB Certified Engineers", "Digital Media & VFX QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Digital Media & VFX QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Digital Media & GreenTech Hubs" },
         { number: "100%", label: "Success Rate", description: "In West Coast enterprise delivery" },
@@ -11454,7 +11454,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Montreal",
       subtitle: "Engineering Precision for AAA Gaming, AI, and Aerospace Tech",
       description: "Serving as a phenomenal global epicenter for AAA Video Game development, cutting-edge Artificial Intelligence, and highly complex Aerospace engineering, Montreal's software landscape operates on an entirely distinct level of technical severity. From massive gaming engines rendering billions of polygons locally, to deep-learning neural nets at MILA, and critical aviation telemetry tracking spanning North America, the architecture deployed here absolutely cannot fail. When managing hyper-concurrent gaming server loads, migrating highly sensitive aerospace logistics, or deploying bilingual B2B corporate SaaS, releasing fragile code fundamentally paralyzes critical production.",
-      certifications: ["ISTQB Certified Engineers", "AAA Gaming & Aerospace QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "AAA Gaming & Aerospace QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Gaming & Aerospace Sectors" },
         { number: "100%", label: "Success Rate", description: "In high-concurrent gaming delivery" },
@@ -11649,7 +11649,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Los Angeles",
       subtitle: "Elite Media & Tech Ecosystem QA for Hollywood, Silicon Beach, and Aerospace",
       description: "Dominating global entertainment content and pushing the absolute limits of aerospace innovation, Los Angeles operates a truly staggering digital economy. From the massive Hollywood media streaming architectures beaming 4K video to millions globally, to Silicon Beach’s hyper-viral consumer SaaS applications, and the incredibly complex telemetry driving SoCal's aerospace sector, the software deployed here requires flawless, uninterruptible execution. When managing highly volatile localized streaming surges, integrating deep automotive EV logistics, or defending strict CCPA consumer data within massive social networks, deploying brittle code guarantees critical systemic failure on a highly public stage.",
-      certifications: ["ISTQB Certified Engineers", "Hollywood & Aerospace QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Hollywood & Aerospace QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Media & Tech Sectors" },
         { number: "100%", label: "Success Rate", description: "In high-volume streaming delivery" },
@@ -11844,7 +11844,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Chicago",
       subtitle: "Elite B2B & Logistical QA for Global Trading, Freight, and Industrial IoT",
       description: "Serving as the definitive industrial and logistical nexus of North America, Chicago’s technological infrastructure powers monumental physical and financial distribution. From the immense global freight networks routing through the Midwest to the hyper-speed commodities trading ledgers at the CME Group, the underlying software architecture deployed here cannot afford a single microsecond of latency. When managing immensely complex supply chain APIs, migrating sensitive InsurTech databases, or syncing heavy Industrial IoT sensors on factory floors, deploying brittle code guarantees critical enterprise-level logistical and financial collapse.",
-      certifications: ["ISTQB Certified Engineers", "Industrial & FinTech QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Industrial & FinTech QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Logistics & FinTech" },
         { number: "100%", label: "Success Rate", description: "In high-speed trading validation" },
@@ -11897,7 +11897,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Award", title: "100% Certified", stats: "ISTQB Engineers", description: "Operate explicitly backed exclusively by certified testing professionals holding rigid global ISO validation, natively diagnosing critical backend infrastructure." },
         { icon: "Zap", title: "48-Hour Staffing", stats: "Rapid Integration", description: "Bypassing recruitment blocks. Our intensely structured mapping grids entirely wire absolutely profound testing pods directly inside exactly 48 hours." },
         { icon: "BarChart", title: "Proven Depth", stats: "500K Test Cases", description: "15 fierce years protecting critical structural SaaS engines and specialized logistics architecture." },
-        { icon: "Shield", title: "Compliance Ready", stats: "HIPAA & SOC 2", description: "Wiring intensely fierce regulatory penetration protocols essentially strongly within continuous internal testing loops." },
+        { icon: "Shield", title: "Compliance Ready", stats: "HIPAA", description: "Wiring intensely fierce regulatory penetration protocols essentially strongly within continuous internal testing loops." },
       ],
       testimonial: {
         text: "Testriq\"s team in Chicago delivered exceptional results. Their attention to detail and proactive approach significantly improved our logistics software quality. Highly recommended!",
@@ -12039,7 +12039,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Manchester",
       subtitle: "Elite E-commerce & Media Hub QA for MediaCityUK, Retail Tech, and Advanced Manufacturing",
       description: "Exploding as one of Europe’s most aggressive technology epicenters, Manchester is redefining digital manufacturing, global fast-fashion retail tech, and massive broadcast media. From the intense live streaming architectures rooted in MediaCityUK to the hyper-scaling E-commerce APIs routing billions in retail transactions globally, the software deployed across this Northern powerhouse cannot afford a fraction of a second of latency. When managing incredibly heavy concurrent shopper checkouts, streaming uncompressed 4K media data, or syncing Advanced Manufacturing IoT ledgers, deploying fragile backend code fundamentally triggers devastating reputational and financial collapse.",
-      certifications: ["ISTQB Certified Engineers", "Manchester E-commerce & Media QA Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Manchester E-commerce & Media QA Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Manchester E-commerce & Media" },
         { number: "100%", label: "Success Rate", description: "In hyper-scaling retail delivery" },
@@ -12234,7 +12234,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Edinburgh",
       subtitle: "Elite FinTech & Data Science Hub QA for Wealth Management, Travel Tech, and AI Scale-ups",
       description: "Operating as the definitive financial capital of Scotland and an elite European hub for data science and AI, Edinburgh’s digital infrastructure governs monumental global capital. From the incredibly heavy asset management mainframes utilized by legacy banks to the hyper-scaling Travel Tech APIs and Big Data informatics platforms engineered around the university cluster, the software deployed here demands absolute, unyielding precision. When managing immensely complex multi-currency banking transitions, syncing incredibly dense AI databases, or securing strict FCA banking compliance architectures natively, deploying brittle code guarantees critical enterprise-level financial and regulatory collapse.",
-      certifications: ["ISTQB Certified Engineers", "Edinburgh FinTech & Data Science Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Edinburgh FinTech & Data Science Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "In Edinburgh FinTech & Travel Tech" },
         { number: "100%", label: "Success Rate", description: "In mission-critical wealth management" },
@@ -12429,7 +12429,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Sydney",
       subtitle: "Elite APAC SaaS Hub & FinTech QA for APRA Compliance, PropTech, and Neo-Banking",
       description: "Commanding the entire Asia-Pacific digital economy and housing Australia’s premier tech unicorns, Sydney’s sprawling IT infrastructure requires absolutely flawless systemic execution. From the massively scaling global B2B SaaS platforms built along the harbor to the immense banking mainframes enforcing APRA compliance across the 'Big Four,' the software generated here reaches millions of users instantly. When managing intensely complex Open Banking APIs, scaling media-heavy PropTech architectures natively, or syncing vast e-commerce logistics, releasing under-tested, brittle code guarantees permanent reputational and financial destruction.",
-      certifications: ["ISTQB Certified Engineers", "Sydney APAC SaaS Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Sydney APAC SaaS Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across APAC FinTech & SaaS" },
         { number: "100%", label: "Success Rate", description: "In APRA-compliant banking delivery" },
@@ -12624,7 +12624,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Melbourne",
       subtitle: "Elite HealthTech, Sports Tech & Superannuation QA for Australia’s Innovation Capital",
       description: "Fueling Australia’s incredible explosion in biological informatics and massive digital enterprise expansion, Melbourne’s custom software infrastructure dictates massive institutional success. From the incredibly secure HealthTech APIs routing through the Parkville Biomedical Precinct to the immense concurrent ticketing ledgers driving global Sports Tech during international events, the underlying code utilized here must perform flawlessly under unprecedented volume. When governing immensely dense Superannuation financial databases, syncing massive EdTech streaming environments, or launching heavy B2B Enterprise SaaS globally, relying on fragile development cycles guarantees severe systemic and regulatory failure.",
-      certifications: ["ISTQB Certified Engineers", "Melbourne HealthTech Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Melbourne HealthTech Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across HealthTech & Sports Tech" },
         { number: "100%", label: "Success Rate", description: "In mission-critical event delivery" },
@@ -12819,7 +12819,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Brisbane",
       subtitle: "Elite Industrial IoT, AgTech & Smart City QA for Queensland’s Tech Explosion",
       description: "Accelerating rapidly as Queensland’s premier innovation hub, Brisbane is dictating the global future of Industrial IoT, agricultural logistics, and immense civic tech. From the incredible data networks driving massive autonomous mining rigs (METS) deep in the outback to the hyper-scaling AgTech APIs and expanding Smart City infrastructure natively preparing for global events, the software governing this physical scale must perform flawlessly. When managing deeply sensitive IoT telemetry, syncing vast agricultural drone ledgers, or launching high-volume government services, trusting fragile backend code effectively triggers catastrophic physical and economic halts.",
-      certifications: ["ISTQB Certified Engineers", "Brisbane METS Tech Experts", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Brisbane METS Tech Experts", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across Mining & AgTech Sectors" },
         { number: "100%", label: "Success Rate", description: "In critical industrial delivery" },
@@ -13209,7 +13209,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Wellington",
       subtitle: "Political Epicenter & Creative Technology Powerhouse",
       description: "Serving as New Zealand’s political epicenter and its universally recognized creative technology powerhouse, Wellington’s digital architecture is absolutely unforgiving. From the heavily encrypted GovTech platforms managing national civic identities to the hyper-scaling VFX rendering environments and Game Development pipelines dominating 'Wellywood,' the software developed here demands militant stability. When managing immensely sensitive public sector transitions, syncing massive multi-nodal digital media rendering data, or securing strict national cybersecurity frameworks natively, deploying brittle code guarantees critical systemic and political collapse.",
-      certifications: ["ISTQB Certified Engineers", "NZ Government Security Clearance Ready", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "NZ Government Security Clearance Ready", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Across GovTech & Creative Sectors" },
         { number: "100%", label: "Success Rate", description: "In critical civic delivery" },
@@ -13658,7 +13658,7 @@ export const cityData: Record<string, CityData> = {
         { icon: "Clock", title: "15+ Years of Cross-Industry Delivery", stats: "500K+ Test Cases", description: "Over 500,000 test cases across 50+ companies - from bootstrapped startups to enterprise accounts. Our pattern recognition means faster test design, fewer missed defects, and practical recommendations grounded in real-world delivery." },
         { icon: "Settings", title: "Testing Starts in Days, Not Months", stats: "48hr Kickoff", description: "Our structured onboarding integrates your QA team with your tools, codebase, and communication channels within 48 hours. No prolonged ramp-up. No disruption to your development rhythm." },
         { icon: "Users", title: "Right-Sized Engagement Models", stats: "Custom Models", description: "Need one embedded tester for ongoing sprints? A five-person squad for a product launch? Project-based testing before a client delivery? We offer dedicated teams, staff augmentation, and scoped engagements - all designed to flex with your actual needs." },
-        { icon: "CheckCircle", title: "Global Compliance Standards Built In", stats: "GDPR/HIPAA/SOC2", description: "PCI-DSS, GDPR, HIPAA, SOC2, OWASP - our testing methodology aligns with the compliance frameworks your international clients and regulators expect. Compliance is woven into how we test, not sold as an extra." },
+        { icon: "CheckCircle", title: "Global Compliance Standards Built In", stats: "GDPR/HIPAA", description: "PCI-DSS, GDPR, HIPAA, OWASP - our testing methodology aligns with the compliance frameworks your international clients and regulators expect. Compliance is woven into how we test, not sold as an extra." },
         { icon: "Globe", title: "24/7 Coverage for Distributed Teams", stats: "Round-the-clock", description: "Goa's remote-first companies often collaborate across time zones. Our distributed model delivers continuous testing coverage - overnight regression runs, cross-timezone handoffs, and always-available QA support." },
       ],
       testimonial: {
@@ -13766,7 +13766,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ajman",
       subtitle: "Leading QA Solutions in UAE",
       description: "Ajman is rapidly evolving into a massive digital and commercial hub in the UAE, driving powerful operations through the Ajman Free Zone (AFZ), heavily expanding property tech, and rapidly executing visionary digital government initiatives. As complex corporate enterprise ledgers, maritime logistics APIs, and citizen-facing E-Governance portals aggressively scale across the emirate, deploying unstable or untested software architecture introduces catastrophic financial and operational risk.\n\nTestriq structurally injects uncompromising, enterprise-grade software quality assurance strictly into Ajman's expanding commercial grid. Our deeply verified ISTQB-certified testing squadrons forcefully embed natively onto your core IT pipelinesÔÇöinitiating entirely indestructible automation architecture, heavily monitored continuous CI/CD security parameters, aggressively validated multi-tenant SaaS cloud checks, and completely sovereign Managed QA logic. We unequivocally guarantee that the vital software defining Ajman's commercial output operates with absolute precision, total structural security, and zero latency.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K+", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -13935,7 +13935,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Al Ain",
       subtitle: "Leading QA Solutions in UAE",
       description: "Al Ain is rapidly advancing beyond its heritage as the UAE’s Garden City, firmly establishing itself as a powerhouse for advanced Healthcare tech, colossal EdTech hubs, and precision aerospace manufacturing. As the city deeply integrates smart technology into massive regional medical networks, expanding university portals, and complex AgriTech supply chains, deploying heavily untested or entirely unstable software architecture introduces catastrophic operational and civic risk.\n\nTestriq structurally injects absolutely uncompromising, elite software quality assurance explicitly into Al Ain’s specialized digital ecosystem. Our heavily verified ISTQB-certified testing units powerfully embed natively onto your internal IT pipelines—triggering entirely indestructible automation matrices, deeply assessed continuous CI/CD security parameters, fiercely validated multi-tenant SaaS cloud checks, and completely sovereign Managed QA operations. We unequivocally guarantee that the crucial software defining Al Ain's institutional output functions with absolute clarity, absolute data security, and flawless precision.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -14104,7 +14104,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Al Dhannah",
       subtitle: "Leading QA Solutions in UAE",
       description: "Al Dhannah physically commands the absolute center of the UAE’s downstream hydrocarbon, petrochemical, and massive refining ecosystem. Dominated fundamentally by titanic energy conglomerates and sprawling maritime shipping ports, this highly strategic industrial city operates exclusively on complex digital infrastructures. When managing highly volatile industrial IoT sensors on active refineries, tracking massive global maritime logistics APIs safely, or migrating crucial enterprise energy ledgers onto dynamic SaaS networks, releasing untested software inevitably triggers devastating global commercial cascades.\n\nTestriq permanently deploys incredibly rigorous, enterprise-grade software quality assurance strictly into Al Dhannah’s incredibly specialized energy grid. Our entirely ISTQB-certified testing squadrons forcefully embed natively onto your core IT pipelines—initiating highly specialized automation grids, aggressively validating continuous CI/CD security parameters effectively, severely stress-testing massive SaaS cloud operations, and securely managing end-to-end QA pipelines logically. We unequivocally guarantee that the internal software driving Al Dhannah's titanic industrial output operates with flawless precision, absolute cyber resilience, and zero API latency.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -14273,7 +14273,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Dibba Al Hisn",
       subtitle: "Leading QA Solutions in UAE",
       description: "Commanding a highly critical geographical exclave of Sharjah along the UAE’s strategic east coast, Dibba Al Hisn operates a totally unique economy defined by cross-border maritime logistics, rich heritage eco-tourism, and complex long-distance E-Governance networks connecting back to the primary Emirate. When the digital platforms governing critical customs tracking lines securely, bridging isolated citizen software legitimately, or booking highly competitive global tourism safely are compromised due to failing testing standards natively, the physical ramifications are immediate and devastating.\n\nTestriq structurally injects uncompromising, enterprise-grade software quality assurance cleanly and explicitly into Dibba Al Hisn’s precise commercial framework. Our highly verified ISTQB testing squads vigorously embed natively alongside your internal dev teams—initiating highly resilient automated grids, securely tracking continuous CI/CD pipelines correctly, stress-testing massive long-distance SaaS cloud structures solidly, and establishing completely sovereign Managed QA logic natively. We strictly guarantee that the specific external APIs securely defining Dibba Al Hisn’s regional connection physically operate optimally, efficiently, and with zero security leaks comprehensively.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -14442,7 +14442,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Dhaid (Al Dhaid)",
       subtitle: "Leading QA Solutions in UAE",
       description: "Commanding the absolute center of the UAE's highly strategic desert crossroads, Dhaid operates as the definitive inland capital for advanced national AgriTech, critical cross-country supply line logistics, and deeply specialized Eco-Tourism. As immense state-backed smart farming matrices actively scale alongside massive centralized freight APIs, deploying inherently fractured or completely untested software physically jeopardizes highly sensitive agricultural supply chains and major national trade routes.\n\nTestriq structurally injects uncompromising, enterprise-grade software quality assurance natively into Dhaid's specific inland infrastructure. Our totally verified ISTQB-certified testing squadrons forcefully embed natively onto your core operational IT pipelines\u2014initiating entirely indestructible automation architecture, heavily monitored continuous CI/CD security arrays, aggressively validated multi-tenant SaaS cloud checks, and completely sovereign Managed QA operations. We unequivocally guarantee that the vital software defining Dhaid's agricultural IoT and inland commercial shipping operates flawlessly, precisely, and securely.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -14611,7 +14611,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Fujairah",
       subtitle: "Leading QA Solutions in UAE",
       description: "Commanding the UAE's highly strategic eastern seaboard, Fujairah stands as an absolute titan in global maritime logistics, petrochemical bunkering, and heavy manufacturing. Operating outside the Strait of Hormuz, the massive Port of Fujairah and the highly active Free Zone natively rely on enormously complex tracking APIs and B2B trade SaaS to manage literally thousands of physical supply chain variables globally. When deploying software that strictly controls immense terminal logic, petrochemical distribution, or international trade ledgers, releasing fragile code fundamentally threatens global maritime operations.\n\nTestriq structurally forces perfectly impenetrable software quality assurance decisively into Fujairah's massive commercial infrastructure. Our comprehensively vetted ISTQB testing squadrons vigorously embed organically alongside your internal dev teams\u2014initiating highly resilient automated regression grids, securely tracking continuous CI/CD pipelines correctly, stress-testing massive maritime SaaS cloud structures solidly, and establishing completely sovereign Managed QA logic gracefully. We strictly guarantee that the specific APIs, ERPs, and B2B portals defining Fujairah's immense regional trade operate optimally, precisely, and with zero latency comprehensively.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -14780,7 +14780,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Ghayathi",
       subtitle: "Leading QA Solutions in UAE",
       description: "Situated deeply within the crucial Al Dhafra region, Ghayathi functions as a vital operational artery for the UAE's massive western oil, gas, and heavy industrial sectors. Driving complex desert logistics networks, expansive industrial housing SaaS, and highly secured civic IT grids, the commercial software executed here directly sustains remote multi-billion-dollar energy supply chains. When governing real-time transport APIs across deep desert corridors or running strictly monitored E-Governance enterprise platforms, releasing fundamentally unstable code triggers absolute operational paralysis.\n\nTestriq structurally forces perfectly impenetrable software quality assurance decisively into Ghayathi's unique industrial and civic network. Our comprehensively vetted ISTQB testing squads vigorously embed organically alongside your internal dev teams\u2014initiating highly resilient automated regression grids, securely tracking continuous CI/CD pipelines correctly, stress-testing massive localized SaaS cloud structures solidly, and establishing completely sovereign Managed QA logic gracefully. We strictly guarantee that the specific APIs, transport ERPs, and community portals defining Ghayathi's immense regional support grid operate optimally, precisely, and flawlessly.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -14949,7 +14949,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Hatta",
       subtitle: "Leading QA Solutions in UAE",
       description: "Commanding the absolute heart of the Hajar Mountains, Hatta represents Dubai's most aggressive frontier for sustainable eco-tourism, advanced smart energy grids, and high-altitude infrastructure. Operating uniquely as a geographically isolated exclave, the commercial software governing Hatta's massive multi-national tourism platforms, hydroelectric IoT sensors, and critical civic portals must fundamentally operate perfectly. When managing extreme seasonal surges in hospitality SaaS or tracking vital real-time data for regional power grids, deploying internally untested code practically guarantees total systemic failure.\n\nTestriq structurally injects uncompromising, enterprise-grade software quality assurance aggressively into Hatta's unique mountain and tourism infrastructure. Our highly verified ISTQB testing squads vigorously embed natively alongside your internal dev teams\u2014initiating highly resilient automated regression grids, securely tracking continuous CI/CD pipelines correctly, stress-testing massive localized SaaS cloud structures solidly, and establishing completely sovereign Managed QA logic gracefully. We strictly guarantee that the specific E-Governance portals, hospitality bookings, and smart energy APIs defining Hatta's massive eco-expansion operate optimally, precisely, and with zero latency comprehensively.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -15118,7 +15118,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Jebel Ali",
       subtitle: "Leading QA Solutions in UAE",
       description: "Commanding the absolute pinnacle of Middle Eastern trade, Jebel Ali operates as one of the most powerful logistical and manufacturing engines on the planet. Housing the world's largest man-made harbor and managing over 8,000 global corporate giants within JAFZA, the incredible volume of physical supply chain traffic here mandates utterly unbreakable software architecture. When managing staggering international tracking APIs, securing deeply integrated B2B Free Zone networks, or automating massive heavy industrial ledgers, deploying fundamentally untested code cleanly promises total global supply chain paralysis.\n\nTestriq permanently deploys incredibly rigorous, enterprise-grade software quality assurance strictly into Jebel Ali's massive international grid. Our comprehensively vetted ISTQB testing squads vigorously embed organically alongside your internal dev teams\u2014initiating highly resilient automated regression grids, securely tracking continuous CI/CD pipelines correctly, stress-testing massive localized custom SaaS structures solidly, and establishing completely sovereign Managed QA logic gracefully. We unequivocally guarantee that the vital APIs, ERPs, and Free Zone portals defining Jebel Ali's global inter-modal logistics operate optimally, securely, and seamlessly.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -15287,7 +15287,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Kalba",
       subtitle: "Leading QA Solutions in UAE",
       description: "Commanding the UAE's beautiful eastern seaboard, Kalba is undergoing an extraordinary commercial transformation driven by the massive Kalba Eco-Tourism project, advanced marine conservation tech, and extensive exclave infrastructure. Operating strictly as a vital coastal hub connecting back to mainland Sharjah through heavy mountain corridors, the custom software governing Kalba's international eco-lodges, complex E-Governance nodes, and critical environmental IoT sensors simply cannot fail. When managing extreme multi-national tourism surges or long-distance civic APIs, deploying fragile backend code physically fractures coastal operations natively.\n\nTestriq permanently deploys incredibly rigorous, enterprise-grade software quality assurance strictly into Kalba's expanding coastal tech ecosystem. Our comprehensively vetted ISTQB testing squadrons vigorously embed organically alongside your internal dev teams\u2014initiating highly resilient automated regression grids, securely tracking continuous CI/CD pipelines correctly, stress-testing massive localized custom SaaS structures solidly, and establishing completely sovereign Managed QA logic gracefully. We unequivocally guarantee that the vital civic portals, eco-tourism APIs, and marine IoT networks defining Kalba's rapid development operate optimally, securely, and seamlessly.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },
@@ -15456,7 +15456,7 @@ export const cityData: Record<string, CityData> = {
       title: "Software Testing & QA Services in Liwa Oasis",
       subtitle: "Leading QA Solutions in UAE",
       description: "Stretching across the dramatic edge of the Empty Quarter, Liwa Oasis commands a highly rigorous operational footprint blending ultra-luxury global tourism, advanced desert agriculture (AgriTech), and massive international event management. Operating deep inside the Al Dhafra region, the incredibly specific commercial software powering high-end desert resorts, vast date farming IoT telemetry, and high-concurrency event APIs for the Moreeb Dune festivals must execute flawlessly under harsh remote conditions. When deploying extreme remote logistics or handling premium international hospitality SaaS, failing to strictly validate the code architecture guarantees absolute operational collapse.\n\nTestriq permanently injects incredibly tough, enterprise-grade software quality assurance strictly into Liwa Oasis's highly unique desert infrastructure. Our comprehensively vetted ISTQB testing squadrons vigorously embed organically alongside your internal dev teams\u2014initiating highly resilient automated regression grids, securely tracking continuous CI/CD pipelines correctly, stress-testing massive localized custom SaaS structures solidly, and establishing completely sovereign Managed QA logic gracefully. We unequivocally guarantee that the vital hospitality tech, AgriTech IoT, and remote event portals defining Liwa's massive global draw operate optimally, securely, and seamlessly.",
-      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "ISO 27001 Certified"],
+      certifications: ["ISTQB Certified Engineers", "Agile QA Expertise", "Structured Security Practices"],
       stats: [
         { number: "500K", label: "Test Cases Executed", description: "Successfully delivered QA projects" },
         { number: "100%", label: "Success Rate", description: "In project delivery" },

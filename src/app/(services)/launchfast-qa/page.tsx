@@ -22,10 +22,11 @@ import ServiceCta from "@/components/sections/ServiceCta";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Launch-Fast QA Services for Companies",
-
+  // Quick Wins check (Dec 2026): title and description from the brief.
+  // absolute, so the layout template does not add a second "| Testriq".
+  title: { absolute: "Pre-Launch QA Testing for Startups and MVPs | Testriq" },
   description:
-    "Launch-Fast QA for startups and MVPs: agile QA, rapid testing sprints, and 24/7 support to accelerate your release cycle with investor-ready quality.",
+    "Pre-launch QA for startups and MVPs, scoped to your app: functional, regression and performance checks in sprints, so your first release ships with fewer bugs.",
   keywords: [
     "Launch-Fast QA",
     "rapid QA testing services",
@@ -49,9 +50,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.testriq.com/launchfast-qa",
     siteName: "Testriq - LaunchFast QA Services",
-    title: "Launch-Fast QA Services for Companies | Testriq",
+    title: "Pre-Launch QA Testing for Startups and MVPs | Testriq",
     description:
-      "Rapid QA testing designed for startup MVP success. Agile integration, 24/7 support, and investor-ready traceability to accelerate your launch.",
+      "Pre-launch QA for startups and MVPs, scoped to your app: functional, regression and performance checks in sprints, so your first release ships with fewer bugs.",
     images: [
       {
         url: "https://www.testriq.com/OG/Launch-Fast-QA-Service-og.webp",
@@ -65,9 +66,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@testriq",
     creator: "@testriq",
-    title: "Launch-Fast QA Services for Companies | Testriq",
+    title: "Pre-Launch QA Testing for Startups and MVPs | Testriq",
     description:
-      "Rapid QA testing designed for startup MVP success. Agile integration, 24/7 support, and investor-ready traceability to accelerate your launch.",
+      "Pre-launch QA for startups and MVPs, scoped to your app: functional, regression and performance checks in sprints, so your first release ships with fewer bugs.",
     images: ["https://www.testriq.com/OG/Launch_Fast_QA-Twitter.webp"],
   },
   robots: {

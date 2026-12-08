@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   // `absolute` bypasses the root layout's "%s | Testriq" template,
   // which would otherwise print the brand twice (F-71).
   title: { absolute: "Banking & Finance Testing Services | BFSI QA | Testriq" },
-  description: "Protect your financial ecosystem with Testriq’s BFSI testing services: 100% audit pass rates, SOC 2 compliance testing and bank-grade security.",
+  description: "Protect your financial ecosystem with Testriq’s BFSI testing services: audit-ready evidence, SOC 2 compliance testing and bank-grade security.",
   keywords: [
     "banking testing solutions",
     "BFSI QA services",

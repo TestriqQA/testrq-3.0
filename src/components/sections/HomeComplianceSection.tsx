@@ -67,7 +67,7 @@ const HomeComplianceSection = () => {
                             <div className="space-y-6">
                                 <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-sky-50">
                                     <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-700 font-bold text-xs">ISO</div>
-                                    <div className="text-sm font-medium text-gray-800">ISO 9001 Quality Management</div>
+                                    <div className="text-sm font-medium text-gray-800">Quality-Focused QA Processes</div>
                                 </div>
                                 <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-sky-50 ml-8">
                                     {/* blue-700: blue-600 (#155dfc) on bg-blue-100 (#dbeafe) is
@@ -78,7 +78,7 @@ const HomeComplianceSection = () => {
                                 </div>
                                 <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-sky-50">
                                     <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-700 font-bold text-xs">ISO</div>
-                                    <div className="text-sm font-medium text-gray-800">ISO/IEC 27001 Information Security</div>
+                                    <div className="text-sm font-medium text-gray-800">Structured Information Security</div>
                                 </div>
                             </div>
                             {/* Abstract decoration */}

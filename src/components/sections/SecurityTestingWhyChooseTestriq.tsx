@@ -130,8 +130,8 @@ const SecurityTestingWhyChooseTestriq: React.FC = () => {
               <div className="text-gray-600 font-medium">Security Issues Found</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-green-600 mb-2">100%</div>
-              <div className="text-gray-600 font-medium">Compliance Success</div>
+              <div className="text-xl md:text-2xl font-bold text-green-600 mb-2">Control-mapped</div>
+              <div className="text-gray-600 font-medium">Compliance Evidence</div>
             </div>
           </div>
         </div>
@@ -239,8 +239,8 @@ const SecurityTestingWhyChooseTestriq: React.FC = () => {
               <div className="bg-white w-16 h-16 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
                 <span className="text-2xl">📜</span>
               </div>
-              <h4 className="font-semibold text-gray-900 mb-2">Security Certifications</h4>
-              <p className="text-sm text-gray-600">ISO 27001 certified</p>
+              <h4 className="font-semibold text-gray-900 mb-2">Security Practices</h4>
+              <p className="text-sm text-gray-600">Structured information-security practices</p>
             </div>
           </div>
         </div>

@@ -139,7 +139,7 @@ const AppiumTestingPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="Appium Mobile Test Automation"
-    schemaDescription="Appium mobile test automation services — iOS XCUITest + Android UiAutomator2 driver setup, real-device + emulator coverage, cloud device farms, CI/CD integration, native + hybrid + mobile-web flows. ISTQB-certified + ISO 9001 + ISO/IEC 27001-controlled."
+    schemaDescription="Appium mobile test automation services — iOS XCUITest + Android UiAutomator2 driver setup, real-device + emulator coverage, cloud device farms, CI/CD integration, native + hybrid + mobile-web flows. Run by ISTQB-certified engineers under documented QA and information-security processes."
   />
 );
 

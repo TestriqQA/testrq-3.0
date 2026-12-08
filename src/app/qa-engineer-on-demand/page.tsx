@@ -8,7 +8,7 @@ const PAGE_URL = "https://www.testriq.com/qa-engineer-on-demand";
 export const metadata: Metadata = {
   title: "QA Engineer On-Demand — Flexible Capacity Without the Headcount",
   description:
-    "QA engineer on-demand by Testriq — flex-up + flex-down QA capacity against a pre-qualified bench. Pay for hours used, not headcount carried. ISO 9001 + ISO/IEC 27001 controlled.",
+    "QA engineer on-demand by Testriq — flex-up + flex-down QA capacity against a pre-qualified bench. Pay for hours used, not headcount carried. Documented QA and information-security processes.",
   keywords: [
     "QA Engineer On-Demand",
     "On-Demand QA",
@@ -49,13 +49,13 @@ const QaEngineerOnDemandPage: React.FC = () => (
     slug="qa-engineer-on-demand"
     breadcrumbName="QA Engineer On-Demand"
     heroTitle="QA Engineer On-Demand — Flexible Capacity, No Headcount Commitment"
-    heroDescription="Pre-purchase QA hours against the Testriq bench, then burn them flexibly across multiple specialisations as work demands — manual, automation, mobile, performance, security. Ideal for orgs with bursty release cycles, post-launch maintenance, or QA capacity that varies week-to-week. ISO 9001 + ISO/IEC 27001 controlled."
+    heroDescription="Pre-purchase QA hours against the Testriq bench, then burn them flexibly across multiple specialisations as work demands — manual, automation, mobile, performance, security. Ideal for orgs with bursty release cycles, post-launch maintenance, or QA capacity that varies week-to-week. Documented QA and information-security processes."
     whatYouGet={[
       "Pre-qualified bench — engineers available within 24-48 hours",
       "Hours bank — buy in 80 / 160 / 320 hour increments",
       "Burn across specialisations (manual + auto + perf + security)",
       "No engineer-headcount commitment — flex up + down weekly",
-      "ISO 27001 ISMS controls + NDAs cover all bench engineers",
+      "Documented information-security controls + NDAs cover all bench engineers",
     ]}
     engagementModels={[
       {
@@ -129,7 +129,7 @@ const QaEngineerOnDemandPage: React.FC = () => (
       },
       {
         title: "Compliance + ISMS by default",
-        description: "Every bench engineer is under our ISO 27001 ISMS — NDAs, data residency, access provisioning, off-boarding all documented. No engineer-by-engineer compliance overhead for you.",
+        description: "Every bench engineer is under our documented information-security process — NDAs, data residency, access provisioning, off-boarding all written down. No engineer-by-engineer compliance overhead for you.",
       },
       {
         title: "Predictable budget, variable consumption",
@@ -163,7 +163,7 @@ const QaEngineerOnDemandPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="QA Engineer On-Demand / Flexible Capacity"
-    schemaDescription="QA engineer on-demand services by Testriq — pre-purchase hours bank, burn across manual + automation + mobile + performance + security specialisations as work demands. ISO 9001 + ISO/IEC 27001 controlled. Predictable budget + variable consumption + 24-48 hour response."
+    schemaDescription="QA engineer on-demand services by Testriq — pre-purchase hours bank, burn across manual + automation + mobile + performance + security specialisations as work demands. Documented QA and information-security processes. Predictable budget + variable consumption + 24-48 hour response."
   />
 );
 

@@ -142,7 +142,7 @@ const PostmanTestingPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="Postman API Testing"
-    schemaDescription="Postman API testing services — collection design, environment + variable strategy, Newman CI integration, OpenAPI / Pact contract testing, mock servers, production monitors. ISTQB-certified + ISO 9001 + ISO/IEC 27001-controlled."
+    schemaDescription="Postman API testing services — collection design, environment + variable strategy, Newman CI integration, OpenAPI / Pact contract testing, mock servers, production monitors. Run by ISTQB-certified engineers under documented QA and information-security processes."
   />
 );
 

@@ -249,7 +249,7 @@ const RoboticWhyChooseTestriq: React.FC = () => {
               Ready to Validate Robotic Excellence?
             </h3>
             <p className="text-gray-600">
-              Join 200+ companies who trust our robotic testing expertise. Get
+              Join the businesses that trust our robotic testing expertise. Get
               started with a comprehensive robotic system assessment and ensure
               your robots are reliable and safe.
             </p>

@@ -13,8 +13,11 @@
 //     subject). Not on /our-team as an individual profile, so the link points
 //     at the team page itself rather than a 404 anchor.
 //
-// The "15+ Years" / "100% Audit" stat cards are deliberately untouched — they
-// are on the owner-decision hold list in docs/seo-audit/fix-backlog.md (C-5/C-6).
+// The "100% Audit / Compliance success" card was removed 8 Dec 2026: Aakash Yadav
+// (point 6) ruled that Testriq must not suggest it guarantees a successful audit,
+// and the figure had no measured basis (point 2). "15+ Years" is still on the
+// owner-decision hold list in docs/seo-audit/fix-backlog.md (C-5/C-6) — the
+// founding year (2010 vs "17+ years") is unresolved, so it is left alone.
 
 import Link from "next/link";
 import React, { useState } from "react";
@@ -150,8 +153,8 @@ const CyberSecurityHeroSection: React.FC = () => {
                             </div>
                             <div className="w-px h-10 bg-gray-200"></div>
                             <div>
-                                <div className="text-2xl font-bold text-gray-900">100% Audit</div>
-                                <div className="text-sm text-gray-500 font-medium">Compliance success</div>
+                                <div className="text-2xl font-bold text-gray-900">Audit-ready</div>
+                                <div className="text-sm text-gray-500 font-medium">Evidence packs</div>
                             </div>
                         </div>
                     </div>

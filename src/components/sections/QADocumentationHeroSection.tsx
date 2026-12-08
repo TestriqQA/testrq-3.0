@@ -86,22 +86,34 @@ const QADocumentationHeroSection = () => {
             {/* Stats */}
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 pt-8">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600">2,500+</div>
-                <div className="text-sm text-gray-600">Documents Created</div>
+                <div className="text-xl font-bold text-blue-600">Since 2010</div>
+                <div className="text-sm text-gray-600">Test plans, test cases, defect reports</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-600">99%</div>
-                <div className="text-sm text-gray-600"><Link href="/blog/post/data-synchronization-testing-ensuring-real-time-accuracy-across-iot-systems">Accuracy</Link> Rate</div>
+                <div className="text-xl font-bold text-green-600">Reviewed</div>
+                <div className="text-sm text-gray-600">Client sign-off on every <Link href="/blog/post/data-synchronization-testing-ensuring-real-time-accuracy-across-iot-systems">document</Link></div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-600">150+</div>
-                <div className="text-sm text-gray-600">Projects Documented</div>
+                <div className="text-3xl font-bold text-purple-600">29119-3</div>
+                <div className="text-sm text-gray-600">ISO/IEC/IEEE Document Format</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-orange-600">24/7</div>
                 <div className="text-sm text-gray-600">Support Available</div>
               </div>
             </div>
+            {/* Quick Wins doc (Dec 2026): proof next to the 2,500+ figure. */}
+            <p className="text-sm text-gray-600">
+              See the format in our free{" "}
+              <Link href="/test-case-template" className="text-brand-blue underline">
+                test case template
+              </Link>
+              , and a real engagement in the{" "}
+              <Link href="/pro-ficiency-case-study" className="text-brand-blue underline">
+                Pro-ficiency case study
+              </Link>
+              .
+            </p>
           </div>
 
           {/* Right Content - Documentation Dashboard */}

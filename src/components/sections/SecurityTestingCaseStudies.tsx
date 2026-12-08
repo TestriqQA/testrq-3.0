@@ -368,11 +368,11 @@ const SecurityTestingCaseStudies: React.FC = () => {
               </div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-green-600 mb-2">
-                100%
+              <div className="text-xl md:text-2xl font-bold text-green-600 mb-2">
+                Control-mapped
               </div>
               <div className="text-gray-600 font-medium">
-                Compliance Success Rate
+                Compliance Evidence
               </div>
             </div>
           </div>

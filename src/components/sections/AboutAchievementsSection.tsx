@@ -38,8 +38,8 @@ const AboutAchievementsSection = () => {
       icon: FaStar,
       title: "Project Success",
       description:
-        "99.8% project success rate with zero critical bugs in production",
-      stats: "99.8% Success Rate",
+        "Structured, risk-based test coverage agreed with you before execution",
+      stats: "Risk-based coverage",
       color: "bg-purple-500",
     },
     {
@@ -89,7 +89,7 @@ const AboutAchievementsSection = () => {
           </h2>
           <p className="text-gray-700 text-lg max-w-3xl mx-auto">
             Our award-winning QA team, with 40+ professional certifications and
-            a 99.8% project success rate, delivers software testing services
+            structured, risk-based test coverage, delivers software testing services
             trusted by clients in 15+ countries. We&apos;re consistently rated 5
             stars for quality, agility, and customer satisfaction across
             fintech, healthcare, SaaS, and more.

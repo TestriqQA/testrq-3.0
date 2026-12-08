@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   // which would otherwise print the brand twice (F-71).
   title: { absolute: "QA Process — How Testriq Delivers Software Quality" },
   description:
-    "Testriq's 6-phase QA process — Discovery, Strategy, Test Planning, Execution, Reporting, Closure. Risk-first, evidence-based, ISTQB + ISO 9001 + ISO 27001 certified.",
+    "Testriq's 6-phase QA process — Discovery, Strategy, Test Planning, Execution, Reporting, Closure. Risk-first, evidence-based, run by ISTQB-certified engineers.",
   keywords: [
     "QA Process",
     "Software Testing Process",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     siteName: "Testriq",
     title: "QA Process — How Testriq Delivers Software Quality | Testriq",
     description:
-      "6-phase QA process — Discovery, Strategy, Planning, Execution, Reporting, Closure. Risk-first + evidence-based + ISTQB + ISO 9001 + ISO 27001 certified.",
+      "6-phase QA process — Discovery, Strategy, Planning, Execution, Reporting, Closure. Risk-first + evidence-based + ISTQB-certified engineers.",
     images: [
       {
         url: "https://www.testriq.com/OG/qa-process-og.jpg",
@@ -208,7 +208,7 @@ const principles = [
   {
     title: "ISTQB-certified people, ISO-controlled processes",
     description:
-      "Testers are ISTQB-certified; the lab itself operates under ISO 9001 + ISO/IEC 27001. Customer data and test artifacts are handled accordingly.",
+      "Testers are ISTQB-certified; the lab operates documented quality-management and information-security processes. Customer data and test artifacts are handled accordingly.",
   },
 ];
 
@@ -300,7 +300,7 @@ const QaProcessPage: React.FC = () => {
             <div className="max-w-3xl">
               <div className="inline-flex items-center bg-brand-blue px-4 py-2 rounded-full gap-2 mb-5">
                 <FaCertificate className="text-white" />
-                <span className="text-white text-sm">ISTQB + ISO 9001 + ISO 27001 Certified</span>
+                <span className="text-white text-sm">ISTQB-Certified QA Engineers</span>
               </div>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-5">
                 Our <span className="text-brand-blue">QA Process</span> — How Testriq Delivers Software Quality

@@ -1,6 +1,13 @@
 // F-21.1 — Converted to Server Component. Audited for zero interactive APIs.
 import Link from "next/link";
 import React from "react";
+
+import { platform } from "@/app/(services)/qa-outsourcing-services/reviewsData";
+import { testimonials } from "@/lib/client-testimonials";
+
+// Same Clutch figure and profile link as the review strips elsewhere.
+const clutch = platform("Clutch");
+const quote = testimonials.ragnar;
 import {
   FaAward,
   FaDesktop,
@@ -13,8 +20,8 @@ const DesktopWhyChooseTestriq: React.FC = () => {
       icon: <FaAward className="w-8 h-8" />,
       title: <Link href="healthcare-testing-services" className="text-[theme(color.brand.blue)] underline">Enterprise Experts</Link>,
       description:
-        "With over 10 years of experience, we specialize in WPF and WinForms testing. We focus specifically on high-stakes requirements for the financial and industrial sectors.",
-      stats: "10+ Years Experience",
+        "Testing software since 2010, we specialize in WPF and WinForms testing. We focus specifically on high-stakes requirements for the financial and industrial sectors.",
+      stats: "Since 2010",
     },
     {
       icon: <FaDesktop className="w-8 h-8" />,
@@ -82,79 +89,68 @@ const DesktopWhyChooseTestriq: React.FC = () => {
           ))}
         </div>
 
-        {/* Comparison Section */}
+        {/* Proof section. Quick Wins review (Dec 2026): the "Testriq vs
+            Traditional" comparison had no source, and the 98.5% rating card and
+            the unnamed "Senior Developer, Tech Startup" quote could not be
+            checked. Replaced with facts a reader can verify. */}
         <div className="bg-gradient-to-r from-gray-50 to-blue-50 rounded-2xl p-8 lg:p-12">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Left Content */}
             <div>
               <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                Testriq vs Traditional Testing
+                Proof You Can Check
               </h3>
 
-              <div className="space-y-6">
-                {[
-                  {
-                    feature: (
-                      <Link href="blog/post/performance-testing-for-ai-applications" className="text-[theme(color.brand.blue)] underline">
-                        Testing Speed
-                      </Link>
-                    ),
-                    testriq: "24-48 hours",
-                    traditional: "1-2 weeks",
-                    advantage: "10x faster",
-                  },
-                  {
-                    feature: (
-                      <Link href="blog/post/cross-platform-regression-testing-ensuring-consistency-across-devices-os" className="text-[theme(color.brand.blue)] underline">
-                        Platform Coverage
-                      </Link>
-                    ),
-                    testriq: "15+ platforms",
-                    traditional: "3-5 platforms",
-                    advantage: "3x more coverage",
-                  },
-                  {
-                    feature: (
-                      <Link href="blog/post/bug-discovery-find-hidden-defects-with-heuristic-exploratory-testing" className="text-[theme(color.brand.blue)] underline">
-                        Bug Detection Rate
-                      </Link>
-                    ),
-                    testriq: "99.8%",
-                    traditional: "85-90%",
-                    advantage: "15% higher",
-                  },
-                  {
-                    feature: "Cost Efficiency",
-                    testriq: "40% less cost",
-                    traditional: "Standard pricing",
-                    advantage: "40% savings",
-                  },
-                ].map((comparison, index) => (
-                  <div
-                    key={index}
-                    className="flex items-center justify-between p-4 bg-white rounded-lg shadow-sm"
-                  >
-                    <div className="flex-1">
-                      <div className="font-semibold text-gray-900 mb-1">
-                        {comparison.feature}
-                      </div>
-                      <div className="text-sm text-gray-600">
-                        Testriq:{" "}
-                        <span className="text-[theme(color.brand.blue)] font-semibold">
-                          {comparison.testriq}
-                        </span>{" "}
-                        vs Traditional:{" "}
-                        <span className="text-gray-500">
-                          {comparison.traditional}
-                        </span>
-                      </div>
-                    </div>
-                    <div className="text-green-600 font-semibold text-sm">
-                      {comparison.advantage}
-                    </div>
+              <ul className="space-y-4">
+                <li className="p-4 bg-white rounded-lg shadow-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Since 2010</div>
+                  <div className="text-sm text-gray-600">
+                    Desktop application testing across different operating
+                    environments, for businesses in multiple industries.
                   </div>
-                ))}
-              </div>
+                </li>
+                <li className="p-4 bg-white rounded-lg shadow-sm">
+                  <div className="font-semibold text-gray-900 mb-1">
+                    {clutch.rating} on Clutch
+                  </div>
+                  <div className="text-sm text-gray-600">
+                    From {clutch.count} {clutch.countLabel}.{" "}
+                    <a
+                      href={clutch.profileUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[theme(color.brand.blue)] underline"
+                    >
+                      Read the reviews on Clutch
+                    </a>
+                  </div>
+                </li>
+                <li className="p-4 bg-white rounded-lg shadow-sm">
+                  <div className="font-semibold text-gray-900 mb-1">Related work</div>
+                  <div className="text-sm text-gray-600">
+                    <Link href="/worksocial-case-study" className="text-[theme(color.brand.blue)] underline">
+                      WorkSocial
+                    </Link>
+                    : compatibility testing on Mac desktops.
+                  </div>
+                </li>
+              </ul>
+
+              <p className="mt-6 text-sm text-gray-600">
+                Further reading:{" "}
+                <Link href="/blog/post/cross-platform-regression-testing-ensuring-consistency-across-devices-os" className="text-[theme(color.brand.blue)] underline">
+                  cross-platform regression testing
+                </Link>
+                ,{" "}
+                <Link href="/blog/post/bug-discovery-find-hidden-defects-with-heuristic-exploratory-testing" className="text-[theme(color.brand.blue)] underline">
+                  finding hidden defects with exploratory testing
+                </Link>{" "}
+                and{" "}
+                <Link href="/blog/post/performance-testing-for-ai-applications" className="text-[theme(color.brand.blue)] underline">
+                  performance testing
+                </Link>
+                .
+              </p>
             </div>
 
             {/* Right Content - Visual */}
@@ -162,53 +158,35 @@ const DesktopWhyChooseTestriq: React.FC = () => {
               <div className="bg-white rounded-2xl p-8 shadow-lg">
                 <div className="text-center mb-6">
                   <h4 className="text-xl font-bold text-gray-900 mb-2">
-                    Client Satisfaction
+                    Client Reviews
                   </h4>
                   <div className="text-4xl font-bold text-[theme(color.brand.blue)] mb-2">
-                    98.5%
+                    {clutch.rating}
                   </div>
-                  <div className="text-gray-600">Average Rating</div>
+                  <a
+                    href={clutch.profileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-600 underline hover:text-[theme(color.brand.blue)]"
+                  >
+                    on Clutch, from {clutch.count} {clutch.countLabel}
+                  </a>
                 </div>
 
-                {/* Rating Bars */}
-                <div className="space-y-4">
-                  {[
-                    { label: "Quality", percentage: 99 },
-                    { label: "Speed", percentage: 98 },
-                    { label: "Communication", percentage: 97 },
-                    { label: "Support", percentage: 99 },
-                  ].map((rating, index) => (
-                    <div key={index}>
-                      <div className="flex justify-between text-sm text-gray-600 mb-1">
-                        <span>{rating.label}</span>
-                        <span>{rating.percentage}%</span>
-                      </div>
-                      <div className="w-full bg-gray-200 rounded-full h-2">
-                        <div
-                          className="bg-gradient-to-r from-[theme(color.brand.blue)] to-blue-400 h-2 rounded-full transition-all duration-1000"
-                          style={{ width: `${rating.percentage}%` }}
-                        ></div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Testimonial */}
-                <div className="mt-6 p-4 bg-blue-50 rounded-lg">
-                  <p className="text-sm text-gray-700 italic mb-2">
-                    &quot;Testriq&apos;s desktop testing services exceeded our
-                    expectations. Their thorough approach and quick turnaround
-                    helped us launch on time.&quot;
-                  </p>
-                  <div className="text-xs text-gray-600">
-                    - Senior Developer, Tech Startup
-                  </div>
-                </div>
+                {/* Named client quote, verbatim from the homepage. */}
+                <figure className="mt-6 p-4 bg-blue-50 rounded-lg">
+                  <blockquote className="text-sm text-gray-700 italic mb-2">
+                    &ldquo;{quote.quote}&rdquo;
+                  </blockquote>
+                  <figcaption className="text-xs text-gray-600">
+                    — {quote.name}, {quote.role}
+                  </figcaption>
+                </figure>
               </div>
 
               {/* Floating Badge */}
               <div className="absolute -top-4 -right-4 bg-[theme(color.brand.blue)] text-white px-4 py-2 rounded-full text-sm font-semibold">
-                Trusted by 200+ Companies
+                Testing software since 2010
               </div>
             </div>
           </div>

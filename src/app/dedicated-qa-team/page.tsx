@@ -8,7 +8,7 @@ const PAGE_URL = "https://www.testriq.com/dedicated-qa-team";
 export const metadata: Metadata = {
   title: "Dedicated QA Team — Outsourced QA Function That Owns the Outcome",
   description:
-    "Dedicated QA team by Testriq — a fully-managed QA function: QA Lead, automation engineers, manual testers, performance + security specialists. ISO 9001 + ISO/IEC 27001 controlled.",
+    "Dedicated QA team by Testriq — a fully-managed QA function: QA Lead, automation engineers, manual testers, performance + security specialists. Documented QA and information-security processes.",
   keywords: [
     "Dedicated QA Team",
     "Outsourced QA Team",
@@ -53,7 +53,7 @@ const DedicatedQaTeamPage: React.FC = () => (
       { label: "Managed Testing Services", href: "/managed-testing-services" },
     ]}
     heroTitle="Dedicated QA Team — Outsourced QA Function That Owns the Outcome"
-    heroDescription="A self-sufficient Testriq pod that owns your QA function end-to-end: dedicated QA Lead, automation engineers, manual testers, performance + security specialists, all working as one unit. You get a quality outcome — coverage, evidence, release-gating — without managing individual engineers. ISO 9001 + ISO/IEC 27001 ISMS controlled."
+    heroDescription="A self-sufficient Testriq pod that owns your QA function end-to-end: dedicated QA Lead, automation engineers, manual testers, performance + security specialists, all working as one unit. You get a quality outcome — coverage, evidence, release-gating — without managing individual engineers. Documented information-security controls."
     whatYouGet={[
       "Dedicated QA Lead — your single point of contact + accountability",
       "Right-sized pod (4-12 engineers typical) covering specialisations",
@@ -136,8 +136,8 @@ const DedicatedQaTeamPage: React.FC = () => (
         description: "Dedicated pods at Testriq have run SOC 2 / IEC 62443 / FDA Part 11 audit cycles. The evidence-pack discipline + auditor-interaction muscle memory transfers to your engagement on day one.",
       },
       {
-        title: "ISO 9001 + ISO/IEC 27001 ISMS",
-        description: "Documented quality + information-security management. For fintech, healthcare, regulated manufacturing — vendor-risk reviews clear in days because the controls are documented + audited annually.",
+        title: "Documented Quality + Security Management",
+        description: "Documented quality + information-security management. For fintech, healthcare, regulated manufacturing — vendor-risk reviews clear in days because the controls are written down and reviewed internally.",
       },
     ]}
     faqs={[
@@ -167,7 +167,7 @@ const DedicatedQaTeamPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="Dedicated QA Team / Outsourced QA Function"
-    schemaDescription="Dedicated QA team services by Testriq — a fully-managed QA pod that owns the QA function end-to-end: dedicated QA Lead, automation + manual + performance + security engineers. ISO 9001 + ISO/IEC 27001 controlled with audit-cycle muscle memory for SOC 2 / IEC 62443 / FDA Part 11."
+    schemaDescription="Dedicated QA team services by Testriq — a fully-managed QA pod that owns the QA function end-to-end: dedicated QA Lead, automation + manual + performance + security engineers. Documented QA and information-security processes, with audit-cycle muscle memory for SOC 2 / IEC 62443 / FDA Part 11."
   />
 );
 

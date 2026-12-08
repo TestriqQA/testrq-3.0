@@ -255,8 +255,8 @@ const CaseStudiesTestimonialsSection = () => {
             </h3>
             <p className="text-blue-100 max-w-2xl mx-auto">
               Our client testimonials reflect consistent excellence across
-              industries. Join hundreds of satisfied clients who have
-              transformed their software quality.
+              industries. Join the businesses that have transformed their
+              software quality with us.
             </p>
           </div>
 
@@ -266,8 +266,8 @@ const CaseStudiesTestimonialsSection = () => {
               <p className="text-blue-100 text-sm">Average Rating</p>
             </div>
             <div className="text-center">
-              <div className="text-3xl font-bold mb-2">200+</div>
-              <p className="text-blue-100 text-sm">Client Reviews</p>
+              <div className="text-2xl font-bold mb-2">Multi-industry</div>
+              <p className="text-blue-100 text-sm">Clients Supported</p>
             </div>
             <div className="text-center">
               <div className="text-3xl font-bold mb-2">95%</div>

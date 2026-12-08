@@ -211,10 +211,10 @@ const AutomationTestingReadyToEnsureQuality: React.FC = () => {
                 <div className="grid grid-cols-3 gap-4 text-center">
                   <div>
                     <div className="text-lg font-bold text-purple-600">
-                      1,200+
+                      Since 2010
                     </div>
                     <div className="text-xs text-gray-500">
-                      Automation projects since 2010
+                      Automation across diverse apps and tech stacks
                     </div>
                   </div>
                   <div>

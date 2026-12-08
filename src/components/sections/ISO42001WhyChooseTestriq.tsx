@@ -16,7 +16,7 @@ const ISO42001WhyChooseTestriq: React.FC = () => {
   const benefits = [
     {
       icon: <FaCertificate className="w-8 h-8" />,
-      title: "ISTQB & ISO Certified Experts",
+      title: "ISTQB-Certified Experts",
       shortTitle: "Certified Expertise",
       description:
         "Our QA team holds ISTQB certifications and deep domain expertise in AI/ML testing. We understand both the technical intricacies of AI systems and the compliance framework of ISO/IEC 42001:2023.",

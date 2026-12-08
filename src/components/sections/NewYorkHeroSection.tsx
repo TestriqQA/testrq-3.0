@@ -52,7 +52,7 @@ const NewYorkHeroSection: React.FC = () => {
             </span>
             <span className="inline-flex items-center px-4 py-2 bg-white text-brand-blue border border-brand-blue rounded-full text-sm font-medium">
               <FaShieldAlt className="mr-2" aria-hidden="true" />
-              ISO 27001 Certified
+              Structured Security Practices
             </span>
           </div>
 

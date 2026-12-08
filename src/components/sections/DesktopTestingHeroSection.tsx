@@ -5,6 +5,10 @@ import { FaArrowRight, FaDesktop, FaPlay, FaHome, FaChevronRight } from "react-i
 import Link from "next/link";
 import Lightbox from "../VideoLightBox";
 import DesktopTestingAnimation from "./DesktopTestingAnimation";
+import { platform } from "@/app/(services)/qa-outsourcing-services/reviewsData";
+
+// Same Clutch figure and profile link as the review strips elsewhere.
+const clutch = platform("Clutch");
 
 const DesktopTestingHeroSection: React.FC = () => {
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
@@ -78,12 +82,13 @@ const DesktopTestingHeroSection: React.FC = () => {
               </button>
             </div>
 
-            {/* Stats */}
+            {/* Stats. Quick Wins review (Dec 2026): counts say what they are
+                counted from; the unsourced "24 hr Average Turnaround" is gone
+                and the Clutch rating (linked) takes its place. */}
             <div className="flex flex-wrap justify-center xl:justify-start gap-6">
               {[
-                ["100+", "Desktop Apps Tested"],
-                ["99.8%", "Bug Detection Rate"],
-                ["24 hr", "Average Turnaround"],
+                ["Since 2010", "Desktop testing across operating environments"],
+                ["Risk-based", "Defect Detection"],
               ].map(([stat, label], index) => (
                 <div key={index} className="text-center">
                   <div className="text-2xl font-bold text-[theme(color.brand.blue)]">
@@ -92,6 +97,20 @@ const DesktopTestingHeroSection: React.FC = () => {
                   <div className="text-sm text-gray-600">{label}</div>
                 </div>
               ))}
+              <a
+                href={clutch.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${clutch.rating} out of 5 on Clutch, from ${clutch.count} ${clutch.countLabel} — opens Clutch in a new tab`}
+                className="text-center rounded-lg hover:bg-blue-50"
+              >
+                <div className="text-2xl font-bold text-[theme(color.brand.blue)]">
+                  {clutch.rating}
+                </div>
+                <div className="text-sm text-gray-600">
+                  Clutch rating, {clutch.count} reviews
+                </div>
+              </a>
             </div>
           </div>
 

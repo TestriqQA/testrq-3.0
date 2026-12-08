@@ -58,7 +58,7 @@ const ApiTestingHeroSection: React.FC = () => {
             <div className="flex flex-wrap justify-center xl:justify-start gap-6">
               {[
                 ["200+", "APIs Tested"],
-                ["99.8%", "Bug Detection Rate"],
+                ["Risk-based", "Defect Detection"],
                 ["24 hr", "Average Turnaround"],
                 ["24/7", "Support Available"],
               ].map(([value, label], i) => (

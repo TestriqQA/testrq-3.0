@@ -59,7 +59,7 @@ const CompatibilityTestingAdvantageSection: React.FC = () => {
                             {[
                                 "30+ Years of Independent QA Leadership",
                                 "Dedicated Real Device Labs",
-                                "ISO-Certified Testing Processes",
+                                "Standards-Aligned Testing Processes",
                                 "Transparent Execution Methodology"
                             ].map((point, i) => (
                                 <div key={i} className="flex items-center gap-4">

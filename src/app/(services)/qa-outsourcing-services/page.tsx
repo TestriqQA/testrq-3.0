@@ -33,7 +33,7 @@ export const metadata: Metadata = buildPageMetadata({
     pathname: "qa-outsourcing-services",
     title: "QA Outsourcing Services for US, UK & EU Teams | Testriq",
     description:
-        "Outsource QA to an ISTQB-certified team that overlaps your working day: dedicated, managed or on-demand models, NDA and ISO 27001 controls, a written test plan in your first week.",
+        "Outsource QA to an ISTQB-certified team that overlaps your working day: dedicated, managed or on-demand models, NDA-backed engagements, a written test plan in your first week.",
     keywords: [
         "qa outsourcing services",
         "software testing outsourcing",

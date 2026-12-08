@@ -57,7 +57,7 @@ const TDMHeroSection: React.FC = () => {
                         <div className="flex flex-wrap justify-center xl:justify-start gap-6">
                             {[
                                 ["15+", "Years Experience"],
-                                ["100%", "Compliance Rate"],
+                                ["Compliance", "Mapped Data Masking"],
                                 ["AI", "Synthetic Data"],
                                 ["Self-Service", "Provisioning"],
                             ].map(([value, label], i) => (

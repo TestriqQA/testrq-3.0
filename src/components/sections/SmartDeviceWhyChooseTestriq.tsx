@@ -32,11 +32,11 @@ const SmartDeviceWhyChooseTestriq: React.FC = () => {
       icon: <FaAward className="w-8 h-8" />,
       title: "Compliance-First Methodology",
       description:
-        "Mapping all hardware documentation to ISO 29119-3. We ensure integrity for health tech (HIPAA) and smart home devices (GDPR/SOC2) through rigorous auditing.",
-      achievement: "ISO 29119-3 Certified",
+        "Mapping all hardware documentation to ISO 29119-3. We ensure integrity for health tech (HIPAA) and smart home devices (GDPR) through rigorous auditing.",
+      achievement: "ISO 29119-3 Aligned",
       capabilities: [
         "HIPAA Compliance",
-        (<Link key={2} href="/qa-documentation-services" className="text-gray-600 hover:text-brand-blue hover:underline">SOC2 Type II Audit</Link>),
+        (<Link key={2} href="/qa-documentation-services" className="text-gray-600 hover:text-brand-blue hover:underline">Audit-Ready Documentation</Link>),
         "GDPR/CCPA Data QA",
         "Result Logging Auth",
       ],

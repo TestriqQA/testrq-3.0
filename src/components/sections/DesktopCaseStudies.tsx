@@ -311,8 +311,8 @@ const DesktopCaseStudies: React.FC = () => {
             },
             {
               icon: <FaCheckCircle className="w-6 h-6" />,
-              number: "200+",
-              label: "Happy Clients",
+              number: "Multi-industry",
+              label: "Clients Supported",
             },
           ].map((stat, index) => (
             <div key={index} className="text-center">
