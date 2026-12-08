@@ -33,9 +33,9 @@ const MatrimonialAppFAQs = () => {
         "The complete certification process typically takes 12-18 working days, depending on the complexity of your app and current compliance status. This includes initial assessment (2-3 days), comprehensive testing (7-10 days), security audit (3-5 days), and final certification issuance (1-2 days). We provide regular updates throughout the process and work efficiently to minimize any disruption to your operations.",
     },
     {
-      question: "What standards and regulations do you certify against?",
+      question: "What standards and regulations do you test against?",
       answer:
-        "We certify against multiple international standards including ISO 27001 (Information Security Management), ISO 27701 (Privacy Information Management), GDPR (General Data Protection Regulation), CCPA (California Consumer Privacy Act), SOC 2 (Service Organization Control), and OWASP security guidelines. We also ensure compliance with regional data localization requirements and industry-specific matrimonial platform standards.",
+        "We test against multiple international standards including ISO 27001 (Information Security Management), ISO 27701 (Privacy Information Management), GDPR (General Data Protection Regulation), CCPA (California Consumer Privacy Act), and OWASP security guidelines. We also ensure compliance with regional data localization requirements and industry-specific matrimonial platform standards.",
     },
     {
       question: "What types of testing are included in the certification?",

@@ -25,9 +25,9 @@ export const revalidate = 3600;
 export async function generateMetadata(): Promise<Metadata> {
   return buildPageMetadata({
     pathname: "/desktop-application-testing-services",
-    title: "Desktop Application Testing Services | Testriq",
+    title: "Desktop Application Testing Services | Windows & Mac | Testriq",
     description:
-      "Desktop application testing services from Testriq: installer, performance and security QA across Windows, macOS and Linux for enterprise software.",
+      "Desktop application testing company for Windows, macOS and Linux apps: installer, compatibility, performance and security testing by ISTQB-certified engineers.",
     ogImage: {
       url: "https://www.testriq.com/OG/Desktop-Application-Service-OG.webp",
       width: 1200,

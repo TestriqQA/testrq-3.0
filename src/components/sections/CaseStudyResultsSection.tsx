@@ -87,38 +87,10 @@ const CaseStudyResultsSection: React.FC<CaseStudyResultsSectionProps> = ({
           </div>
         </div>
 
-        {/* Results Summary */}
-        <div className="bg-gradient-to-r from-[theme(color.brand.blue)] to-blue-600 rounded-2xl p-8 text-white">
-          <div className="text-center">
-            <h3 className="text-2xl font-bold mb-4">Results Summary</h3>
-            <p className="text-blue-100 text-lg max-w-4xl mx-auto leading-relaxed mb-8">
-              The comprehensive testing strategy not only resolved immediate
-              challenges but also established a robust foundation for future
-              growth and scalability. The client now enjoys improved system
-              reliability, enhanced user experience, and significant cost
-              savings.
-            </p>
-
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-2xl font-bold mb-1">100%</div>
-                <div className="text-blue-200 text-sm">Client Satisfaction</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl font-bold mb-1">24/7</div>
-                <div className="text-blue-200 text-sm">System Reliability</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl font-bold mb-1">Zero</div>
-                <div className="text-blue-200 text-sm">Critical Issues</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl font-bold mb-1">Ongoing</div>
-                <div className="text-blue-200 text-sm">Partnership</div>
-              </div>
-            </div>
-          </div>
-        </div>
+        {/* Quick-wins check (Dec 2026): the hard-coded "Results Summary"
+            (100% satisfaction, zero critical issues…) was identical on all 19
+            case studies, so it was removed. The case's own metrics above come
+            from its CMS entry. */}
       </div>
     </section>
   );

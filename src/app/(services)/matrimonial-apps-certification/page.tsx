@@ -198,10 +198,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "What standards and regulations do you certify against?",
+      name: "What standards and regulations do you test against?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We certify against multiple international standards including ISO 27001 (Information Security Management), ISO 27701 (Privacy Information Management), GDPR (General Data Protection Regulation), CCPA (California Consumer Privacy Act), SOC 2 (Service Organization Control), and OWASP security guidelines. We also ensure compliance with regional data localization requirements and industry-specific matrimonial platform standards.",
+        text: "We test against multiple international standards including ISO 27001 (Information Security Management), ISO 27701 (Privacy Information Management), GDPR (General Data Protection Regulation), CCPA (California Consumer Privacy Act), and OWASP security guidelines. We also ensure compliance with regional data localization requirements and industry-specific matrimonial platform standards.",
       },
     },
   ],

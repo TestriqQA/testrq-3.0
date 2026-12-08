@@ -19,6 +19,7 @@ import QAServicesFAQs, { qaServicesFaqs } from "@/components/sections/QAServices
 import ServiceEngagementModels from "@/components/sections/ServiceEngagementModels";
 import ServiceLastUpdated from "@/components/sections/ServiceLastUpdated";
 import ServiceCta from "@/components/sections/ServiceCta";
+import ServiceDirectAnswer from "@/components/sections/ServiceDirectAnswer";
 
 export const revalidate = 3600;
 
@@ -90,6 +91,8 @@ export default function QualityAssuranceServicesPage() {
       />
       <MainLayout>
         <QAServicesHeroSection />
+        {/* Quick-wins check (Dec 2026): "What are QA testing services?" answer. */}
+        <ServiceDirectAnswer slug="quality-assurance-services" />
         <QAServicesCoverageSection />
         <QAServicesProcessSection />
         {/* Batch 2 brief: proof sections after "How We Work". */}

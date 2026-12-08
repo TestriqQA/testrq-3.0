@@ -186,38 +186,9 @@ const CaseStudyTechnologiesSection: React.FC<
           </div>
         </div>
 
-        {/* Technology Impact */}
-        <div className="mt-16 bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl p-8 text-white">
-          <div className="text-center">
-            <h3 className="text-2xl font-bold mb-4">Technology Impact</h3>
-            <p className="text-gray-300 text-lg max-w-4xl mx-auto leading-relaxed mb-8">
-              Our carefully selected technology stack enabled us to deliver
-              comprehensive testing coverage, reduce manual effort, and achieve
-              exceptional results in record time.
-            </p>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[theme(color.brand.blue)] mb-2">
-                  80%
-                </div>
-                <div className="text-gray-300">Automation Coverage</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[theme(color.brand.blue)] mb-2">
-                  50%
-                </div>
-                <div className="text-gray-300">Time Reduction</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[theme(color.brand.blue)] mb-2">
-                  99%
-                </div>
-                <div className="text-gray-300">Accuracy Rate</div>
-              </div>
-            </div>
-          </div>
-        </div>
+        {/* Quick-wins check (Dec 2026): the hard-coded "Technology Impact"
+            figures (80% / 50% / 99%) were identical on every case study and
+            were removed. */}
       </div>
     </section>
   );

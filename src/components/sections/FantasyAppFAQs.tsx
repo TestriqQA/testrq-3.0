@@ -20,9 +20,9 @@ const FantasyAppFAQs = () => {
         "The full process typically takes 12–18 working days. This includes assessment (2–3 days), comprehensive testing (7–10 days), security audit (3–5 days), and certification issuance (1–2 days). Timelines may vary depending on your app’s features, complexity, and current compliance level.",
     },
     {
-      question: "What regulations and standards do you certify against?",
+      question: "What regulations and standards do you test against?",
       answer:
-        "We certify fantasy apps against ISO 27001 (Security), ISO 27701 (Privacy), GDPR, CCPA, OWASP, and SOC 2 standards. We also validate fairness algorithms, KYC compliance, payment integration security, and region-specific data localization policies to meet gaming authority expectations.",
+        "We test fantasy apps against ISO 27001 (Security), ISO 27701 (Privacy), GDPR, CCPA and OWASP standards. We also validate fairness algorithms, KYC compliance, payment integration security, and region-specific data localization policies to meet gaming authority expectations.",
     },
     {
       question: "What types of testing are included in the certification?",

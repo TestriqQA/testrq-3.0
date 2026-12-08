@@ -70,12 +70,12 @@ const AzureTestingWhyTrust: React.FC = () => {
             title: "Enterprise-Grade Security",
             shortTitle: "Security & Compliance",
             description:
-                "We map our testing methodologies to global standards (ISO 27001, SOC2, HIPAA), providing compliance-driven Azure testing.",
+                "We map our testing methodologies to global standards (ISO 27001, HIPAA), providing compliance-driven Azure testing.",
             metric: "Global Compliance",
             color: "emerald",
             gradient: "from-emerald-600 to-teal-500",
             features: [
-                "ISO 27001 / SOC2",
+                "ISO 27001",
                 "HIPAA Compliance",
                 "Network Pen Testing",
                 "IAM Configuration",

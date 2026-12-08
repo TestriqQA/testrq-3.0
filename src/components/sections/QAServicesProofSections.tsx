@@ -2,6 +2,10 @@
 // (Dec 2026) adds to /quality-assurance-services after "How We Work": named
 // client quotes with the review-score strip, and recent QA work. The page had
 // no proof section; everything here is already published elsewhere on the site.
+//
+// Quick-wins check (Dec 2026): the Digiboxx quote is swapped for Kanishka's,
+// one of the four case-study quotes credited to a named client person, and
+// Phyllo is added to the recent work.
 import React from "react";
 
 import { testimonials } from "@/lib/client-testimonials";
@@ -20,7 +24,7 @@ export function QAServicesClientQuotes() {
           }
         />
         <div className="grid gap-6 lg:grid-cols-3">
-          {[testimonials.canva, testimonials.ragnar, testimonials.digiboxx].map((t) => (
+          {[testimonials.canva, testimonials.ragnar, testimonials.kanishka].map((t) => (
             <ClientQuote key={t.name} {...t} />
           ))}
         </div>
@@ -60,6 +64,12 @@ export function QAServicesRecentWork() {
               focus: "A mobile app on a strict deadline",
               text: "Structured QA from requirements to execution; the client rated the engagement 5 out of 5.",
               href: "/kanishka-mobile-app",
+            },
+            {
+              client: "Phyllo",
+              focus: "API test automation",
+              text: "More than 5,000 API test cases automated; release cycles came down from more than 10 days to two.",
+              href: "/phyllo-case-study",
             },
           ]}
         />

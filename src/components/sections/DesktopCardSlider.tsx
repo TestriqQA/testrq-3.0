@@ -18,7 +18,7 @@ export default function CardSlider() {
       days: "Phase 1",
       quote: "OS & Dependency Analysis",
       content:
-        "We analyze OS dependencies and verify registry requirements based on your application&rsquo;s specific architecture.",
+        "We analyze OS dependencies and verify registry requirements based on your application’s specific architecture.",
       icon: (
         <svg
           className="w-7 h-10 md:w-10 text-white"
@@ -300,24 +300,6 @@ export default function CardSlider() {
               </div>
             </div>
 
-            <div className="mt-4 bg-white rounded-3xl p-4">
-              <div className="flex justify-between items-center">
-                <p className="text-lg font-semibold text-gray-600">
-                  Overall Progress
-                </p>
-                <p
-                  className={`text-md font-semibold mt-1 text-${cards[activeCard].colordark}`}
-                >
-                  {cards[activeCard].progress}
-                </p>
-              </div>
-              <div className="w-full mt-2 bg-gray-200 rounded-full h-3.5">
-                <div
-                  className={`bg-${cards[activeCard].colordark} h-3.5 rounded-full`}
-                  style={{ width: cards[activeCard].progress }}
-                ></div>
-              </div>
-            </div>
             <div className="flex justify-center text-center">
               <Link href={`blog/post${cards[activeCard].action}`}
                 className={`mt-4 w-md bg-${cards[activeCard].colordark
@@ -362,7 +344,7 @@ export default function CardSlider() {
                     {card.keyTitle}
                   </h3>
                   <div>
-                    {cards[activeCard].keys.map((item, idx) => (
+                    {card.keys.map((item, idx) => (
                       <div
                         key={idx}
                         className="flex flex-row items-center mt-2"
@@ -376,24 +358,6 @@ export default function CardSlider() {
                   </div>
                 </div>
 
-                <div className="mt-4 bg-white rounded-3xl p-4">
-                  <div className="flex justify-between items-center">
-                    <p className="text-lg font-semibold text-gray-600">
-                      Overall Progress
-                    </p>
-                    <p
-                      className={`text-md font-semibold mt-1 text-${card.colordark}`}
-                    >
-                      {cards[activeCard].progress}
-                    </p>
-                  </div>
-                  <div className="w-full mt-2 bg-gray-200 rounded-full h-3.5">
-                    <div
-                      className={`bg-${card.colordark} h-3.5 rounded-full`}
-                      style={{ width: card.progress }}
-                    ></div>
-                  </div>
-                </div>
                 <button
                   className={`mt-4 w-full bg-${card.colordark
                     } text-white py-2 rounded-lg hover:bg-${cards[

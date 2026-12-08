@@ -1,5 +1,6 @@
 // F-21.1 — Converted to Server Component. Audited for zero interactive APIs.
 import React from "react";
+import Link from "next/link";
 import { FaCheckCircle, FaTimesCircle, FaLightbulb, FaExchangeAlt } from "react-icons/fa";
 
 const AdHocTestingWhatIs: React.FC = () => {
@@ -91,6 +92,13 @@ const AdHocTestingWhatIs: React.FC = () => {
                             <p className="text-xs text-amber-800 leading-relaxed italic">
                                 * Ad-hoc testing is more random and reactive, while exploratory testing is more systematic and goal-oriented.
                                 Both are informal, but exploratory has more structure and documentation.
+                            </p>
+                            <p className="mt-2 text-xs text-amber-800 leading-relaxed">
+                                Need the structured version? See our{" "}
+                                <Link href="/exploratory-testing" className="font-semibold underline">
+                                    exploratory testing services
+                                </Link>
+                                .
                             </p>
                         </div>
                     </div>

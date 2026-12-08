@@ -255,7 +255,7 @@ const QADocumentationProvenTestingProcess = () => {
               </div>
               <h4 className="text-xl font-semibold text-gray-900 mb-3">Proven Methodology</h4>
               <p className="text-gray-600">
-                Our 6-step process has been refined through 150+ successful documentation projects,
+                Our 6-step process has been refined on documentation projects since 2010,
                 ensuring consistent quality and efficient delivery.
               </p>
             </div>

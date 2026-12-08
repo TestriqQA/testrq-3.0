@@ -197,6 +197,13 @@ export const SERVICE_DIRECT_ANSWERS: Readonly<Record<string, ServiceDirectAnswer
         answer:
             "QA documentation turns testing activity into evidence someone else can audit. Testriq produces test plans, cases and reports aligned to ISO/IEC/IEEE 29119-3 — which in regulated sectors such as healthcare, finance and automotive is not paperwork but the record that lets you keep operating.",
     },
+    // Quick-wins check (Dec 2026): the only one of the six quick-win pages with
+    // no "What is…" answer. Text from that brief, section 3.1.
+    "quality-assurance-services": {
+        question: "What are QA testing services?",
+        answer:
+            "QA testing services are outsourced software testing done by a specialist team: functional, regression, automation, performance, security and accessibility testing, run against your release dates. Testriq does only QA, so the testers work inside your sprints and tracker rather than as a side service of a development company.",
+    },
     "regression-testing": {
         question: "What is regression testing?",
         answer:
