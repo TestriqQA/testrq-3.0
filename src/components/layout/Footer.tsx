@@ -49,6 +49,8 @@ const coreService = [
 ];
 
 const specializedTesting = [
+  // Batch 2 brief (Dec 2026): only three pages linked here before.
+  { title: "QA Testing Services", path: "/quality-assurance-services" },
   { title: "Manual Testing", path: "/manual-testing-services" },
   { title: "Automation Testing", path: "/automation-testing-services" },
   { title: "API Testing", path: "/api-testing" },
@@ -160,8 +162,10 @@ const Footer = () => {
             {/* Certification Badges */}
             <div className='space-y-2'>
               <div className='flex flex-wrap items-center gap-2'>
-                <Image title="ISO 9001 Certification Badge" src="/Footer_Images/ISO-9001-100x40-1.png" alt='ISO 9001 Certified' width={120} height={100} />
-                <Image title="ISO 27001 Certification Badge" src="/Footer_Images/ISO-27001-100x40-1.png" alt='ISO 27001 Certified' width={120} height={100} />
+                {/* ISO 9001 and ISO 27001 badges removed 8 Dec 2026: Testriq holds neither
+                    certificate (Aakash Yadav, QA Lead). Do not restore them without a
+                    valid certificate. The ISTQB chip below is about individual
+                    engineers and is accurate. */}
                 <div className="inline-flex items-center bg-brand-blue px-3 py-2 rounded gap-2 h-10">
                   <FaCertificate className="text-white" />
                   <span className="text-white text-sm font-semibold">ISTQB Certified Engineers</span>

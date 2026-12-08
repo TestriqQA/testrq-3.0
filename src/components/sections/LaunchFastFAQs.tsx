@@ -107,16 +107,16 @@ const LaunchFastFAQs: React.FC = () => {
         {/* Quick Facts */}
         <div className="mt-12 grid md:grid-cols-3 gap-6">
           <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-            <div className="text-2xl font-bold text-blue-600 mb-2">48hr</div>
-            <div className="text-gray-600">Average Turnaround</div>
+            <div className="text-2xl font-bold text-blue-600 mb-2">Since 2010</div>
+            <div className="text-gray-600">Testing software</div>
           </div>
           <div className="bg-white p-6 rounded-lg shadow-sm text-center">
             <div className="text-2xl font-bold text-green-600 mb-2">24/7</div>
             <div className="text-gray-600">Support Available</div>
           </div>
           <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-            <div className="text-2xl font-bold text-purple-600 mb-2">300+</div>
-            <div className="text-gray-600">Successful Launches</div>
+            <div className="text-xl font-bold text-purple-600 mb-2">Pre-launch QA</div>
+            <div className="text-gray-600">For startups, MVPs and growing products</div>
           </div>
         </div>
       </div>

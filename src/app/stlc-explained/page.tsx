@@ -413,7 +413,7 @@ const StlcExplainedPage: React.FC = () => {
           <div className="max-w-4xl mx-auto px-6 lg:px-12 text-center">
             <h2 className="text-3xl font-bold mb-4">From theory to production — let Testriq run STLC for you</h2>
             <p className="text-white/85 text-lg mb-7 max-w-2xl mx-auto">
-              ISTQB-certified testers, ISO 9001 + ISO/IEC 27001 controlled processes, evidence-grade outputs from phase 1 through phase 6.
+              ISTQB-certified testers, documented QA and information-security processes, evidence-grade outputs from phase 1 through phase 6.
             </p>
             <Link
               href="/contact-us"

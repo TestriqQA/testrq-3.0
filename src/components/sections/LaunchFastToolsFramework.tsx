@@ -293,26 +293,8 @@ const LaunchFastToolsFramework: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-white p-6 rounded-xl text-center shadow-sm">
-              <div className="text-2xl font-bold text-blue-600 mb-2">50+</div>
-              <div className="text-sm text-gray-600">Testing Tools</div>
-            </div>
-            <div className="bg-white p-6 rounded-xl text-center shadow-sm">
-              <div className="text-2xl font-bold text-green-600 mb-2">15+</div>
-              <div className="text-sm text-gray-600">CI/CD Platforms</div>
-            </div>
-            <div className="bg-white p-6 rounded-xl text-center shadow-sm">
-              <div className="text-2xl font-bold text-purple-600 mb-2">25+</div>
-              <div className="text-sm text-gray-600">Frameworks</div>
-            </div>
-            <div className="bg-white p-6 rounded-xl text-center shadow-sm">
-              <div className="text-2xl font-bold text-orange-600 mb-2">
-                100%
-              </div>
-              <div className="text-sm text-gray-600">Agile Integration</div>
-            </div>
-          </div>
+          {/* Quick Wins check (Dec 2026): the 50+ / 15+ / 25+ / 100% tool
+              stats had no stated basis and were removed. */}
         </div>
 
         {/* Technology Expertise */}

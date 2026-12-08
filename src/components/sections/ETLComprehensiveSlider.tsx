@@ -88,9 +88,9 @@ const ETLComprehensiveSlider: React.FC = () => {
       id: "compliance",
       title: "Regulatory Compliance and Data Security",
       icon: <FaShieldAlt className="w-6 h-6" />,
-      coverage: "SOC2, ISO & GDPR Integrated",
+      coverage: "GDPR-aware test data handling",
       description:
-        "In 2026, data privacy is a multi-billion euro concern. Challenge: Healthcare and Finance sectors face average breach costs exceeding $10M. Our Solution: We integrate SOC2, ISO, and GDPR compliance into the ETL flow. Our security protocols include data masking, encryption validation, and audit logging. We ensure your migrations comply with HIPAA, SOX, and the EU Data Act.",
+        "In 2026, data privacy is a multi-billion euro concern. Challenge: Healthcare and Finance sectors face average breach costs exceeding $10M. Our Solution: We build GDPR requirements into how ETL test data is handled. Our security protocols include data masking, encryption validation, and audit logging. We ensure your migrations comply with HIPAA, SOX, and the EU Data Act.",
       features: [
         "Data Masking Protocols",
         "Encryption Validation",

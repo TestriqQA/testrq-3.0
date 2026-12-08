@@ -10,7 +10,8 @@ import { FaCheckCircle } from "react-icons/fa";
 const areas = [
   {
     name: "Functional & Regression Testing",
-    href: "/functional-testing-services",
+    // Batch 2 brief: "How we run it" goes to the regression page.
+    href: "/regression-testing",
     body:
       "Every user-facing path exercised against the acceptance criteria, then a regression suite that grows with the product so last month's fix does not quietly break next month's release.",
   },
@@ -36,7 +37,7 @@ const areas = [
     name: "Accessibility Testing",
     href: "/accessibility-testing-services",
     body:
-      "WCAG 2.1 AA audits combining automated scans with keyboard and screen-reader passes, because the issues that lose you a public-sector contract are rarely the ones a scanner finds.",
+      "WCAG 2.2 AA audits combining automated scans with keyboard and screen-reader passes, because the issues that lose you a public-sector contract are rarely the ones a scanner finds.",
   },
   {
     name: "Mobile & Cross-Platform Testing",

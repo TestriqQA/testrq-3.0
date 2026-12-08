@@ -1,11 +1,15 @@
 import Link from "next/link";
 import React from "react";
 import { BOOKING_URL } from "@/lib/booking";
+import { platform } from "@/app/(services)/qa-outsourcing-services/reviewsData";
 import {
   FaRocket,
   FaCheckCircle,
   FaCalendarAlt,
 } from "react-icons/fa";
+
+// Same Clutch figure as the review strips elsewhere on the site.
+const clutch = platform("Clutch");
 
 const QADocumentationReadyToEnsureQuality = () => {
   return (
@@ -32,7 +36,7 @@ const QADocumentationReadyToEnsureQuality = () => {
           </h2>
 
           <p className="text-xl lg:text-2xl mb-8 text-white max-w-3xl mx-auto leading-relaxed">
-            Choosing Testriq means you are partnering with a <span className="font-bold text-yellow-300">Lead Global SEO and QA Consultant</span> team. We balance technical rigor with business logic through field-tested templates and senior architects with 10+ years of experience.
+            Choosing Testriq means you are partnering with a <span className="font-bold text-yellow-300">pure-play QA</span> team. We balance technical rigor with business logic through field-tested templates and senior architects with 10+ years of experience.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center mb-12">
@@ -52,9 +56,9 @@ const QADocumentationReadyToEnsureQuality = () => {
           {/* Trust Indicators */}
           <div className="grid md:grid-cols-4 gap-8 mb-16">
             {[
-              { label: "Projects Completed", value: "150+" },
-              { label: "Client Satisfaction", value: "99%" },
-              { label: "Years Experience", value: "15+" },
+              { label: "Test Plans, Cases & Reports", value: "Structured" },
+              { label: `Clutch Rating (${clutch.count} reviews)`, value: clutch.rating },
+              { label: "Testing Software", value: "Since 2010" },
               { label: "Support Available", value: "24/7" },
             ].map((item, index) => (
               <div className="text-center" key={index}>
@@ -82,7 +86,7 @@ const QADocumentationReadyToEnsureQuality = () => {
             Trusted by leading organizations worldwide
           </p>
           <div className="flex justify-center text-center items-center flex-col md:flex-row gap-4 opacity-60 text-white">
-            <div className="text-sm ">ISO 9001 Certified</div>
+            <div className="text-sm ">Quality-Focused QA Processes</div>
             <div className="w-1 h-1 bg-white  rounded-full"></div>
             <div className="text-sm">ISTQB Professionals</div>
             <div className="w-1 h-1 bg-white rounded-full"></div>

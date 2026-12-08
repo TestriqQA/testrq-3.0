@@ -26,7 +26,7 @@ export async function generateMetadata(): Promise<Metadata> {
         pathname: "/compatibility-testing-services",
         title: "Compatibility Testing Services | Cross-Browser QA | Testriq",
         description:
-            "Validate software across browsers, OS, and devices with Testriq's compatibility testing services. ISO 29119-certified QA for global, multi-platform launches.",
+            "Validate software across browsers, OS, and devices with Testriq's compatibility testing services. QA aligned to ISO/IEC/IEEE 29119 for global, multi-platform launches.",
         ogImage: {
             url: "https://www.testriq.com/OG/Compatibility-testing-og-image.webp",
             width: 2752,
@@ -43,7 +43,7 @@ export async function generateMetadata(): Promise<Metadata> {
             "regression and compatibility testing",
             "automated compatibility testing",
             "user interface consistency",
-            "iso 29119 certified testing",
+            "iso 29119 aligned testing",
             "global qa outsourcing",
         ],
     });

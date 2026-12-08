@@ -25,7 +25,7 @@ const QAServicesHeroSection: React.FC = () => {
           </div>
 
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
-            Software Quality Assurance Services
+            QA Testing &amp; Software Quality Assurance Services
           </h1>
 
           <p className="text-lg text-gray-700">
@@ -41,6 +41,12 @@ const QAServicesHeroSection: React.FC = () => {
             your Jira, your CI pipeline, reporting against the release dates you
             already committed to. Some clients hand us a whole product; others bring
             us in for one release, one audit, or one stubborn area of the suite.
+          </p>
+
+          {/* Added by the Batch 2 page-content brief (Dec 2026). */}
+          <p className="text-lg text-gray-700">
+            Our QA testing services cover the whole release, from the first test plan
+            to the go/no-go call, and you can start with one area and widen later.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2">

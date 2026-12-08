@@ -1,3 +1,16 @@
+// DO NOT RENDER THIS SECTION.
+//
+// Every company, person, result and metric below is invented: "TechGlobal
+// Solutions", "InnovateTech Startup", "MegaCorp Enterprise", "Sarah Johnson",
+// "Michael Chen", "Dr. Emily Rodriguez", "500+ Professionals Trained",
+// "50+ Companies Transformed", "95% Client Satisfaction". No training case study
+// exists. Aakash Yadav (8 Dec 2026, point 4) ruled that corporate client
+// references, training engagements and participant numbers must not be published
+// without authorisation and supporting confirmation.
+//
+// The component is already unreferenced — /corporate-qa-training does not import
+// it. Replace the data with a real, authorised case study before using it, or
+// delete the file.
 import React from "react";
 import Link from "next/link";
 import {

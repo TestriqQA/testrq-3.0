@@ -9,7 +9,7 @@ const AdHocTestingFAQs: React.FC = () => {
     const faqs = [
         {
             question: "What is ad-hoc testing and when should it be used?",
-            answer: "Ad-hoc testing is an informal, unstructured testing method where testers use domain knowledge, intuition, and error-guessing techniques to find bugs without predefined test cases. It should be used for hotfixes requiring immediate validation, mobile apps needing quick cross-device checks, agile sprints needing rapid feature feedback, or startups needing cost-effective testing. It's best combined with formal testing for the perfect balance of speed and coverage.",
+            answer: "Ad-hoc testing is informal testing without predefined test cases: experienced testers use domain knowledge, intuition and error guessing to find the bugs scripted tests miss. Use it to validate a hotfix or urgent release fast, for quick cross-device checks on mobile apps, and for rapid feedback on new features in a sprint. It's best combined with formal testing for the perfect balance of speed and coverage.",
         },
         {
             question: "What are the main types of ad-hoc testing?",

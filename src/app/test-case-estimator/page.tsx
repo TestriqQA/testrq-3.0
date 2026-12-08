@@ -412,7 +412,7 @@ const TestCaseEstimatorPage: React.FC = () => {
         <div className="max-w-4xl mx-auto px-6 lg:px-12 text-center">
           <div className="inline-flex items-center bg-white/15 px-4 py-2 rounded-full gap-2 mb-5">
             <FaCertificate className="text-white" />
-            <span className="text-white text-sm">ISTQB + ISO 9001 + ISO 27001 Certified Partner</span>
+            <span className="text-white text-sm">ISTQB-Certified QA Engineers</span>
           </div>
           <h2 className="text-3xl font-bold mb-4">Need help turning this estimate into a real test plan?</h2>
           <p className="text-white/85 text-lg mb-7 max-w-2xl mx-auto">

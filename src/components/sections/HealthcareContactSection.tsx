@@ -317,8 +317,8 @@ const HealthcareContactSection: React.FC = () => {
     },
     {
       icon: FaCheckCircle,
-      title: "100% Compliance Rate",
-      description: "Perfect track record of achieving regulatory compliance",
+      title: "Compliance-Mapped Testing",
+      description: "Testing mapped control by control to the regulations in your scope",
     },
     {
       icon: FaClock,

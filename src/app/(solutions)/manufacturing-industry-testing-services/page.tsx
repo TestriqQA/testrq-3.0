@@ -274,7 +274,7 @@ const faqs = [
   },
   {
     q: "Are your testers ISTQB-certified and operating under documented controls?",
-    a: "Yes — Testriq is ISTQB-certified across the lab and operates under ISO 9001 + ISO/IEC 27001 information-security controls. Customer data, design documents, and test artifacts are handled accordingly under NDAs + retention policies sized to engagement type.",
+    a: "Yes — Testriq's engineers are ISTQB-certified, and the lab operates documented quality-management and information-security processes. Customer data, design documents, and test artifacts are handled accordingly under NDAs + retention policies sized to engagement type.",
   },
 ];
 
@@ -328,7 +328,7 @@ const ManufacturingIndustryTestingPage: React.FC = () => {
               <div className="lg:col-span-7">
                 <div className="inline-flex items-center bg-brand-blue px-4 py-2 rounded-full gap-2 mb-5">
                   <FaCertificate className="text-white" />
-                  <span className="text-white text-sm">ISTQB + ISO 9001 + ISO 27001 Certified Partner</span>
+                  <span className="text-white text-sm">ISTQB-Certified QA Engineers</span>
                 </div>
                 <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-5">
                   Manufacturing Industry Testing Services for <span className="text-brand-blue">Industry 4.0</span>

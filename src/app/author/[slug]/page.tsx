@@ -99,7 +99,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const brandedTitle = `${pageTitle} | Testriq`;
   const description = clip(
     author.bio ||
-      `Articles by ${author.name} on software testing, QA strategy, and quality engineering — published by Testriq, an ISTQB / ISO 9001 / ISO 27001 certified QA partner.`,
+      `Articles by ${author.name} on software testing, QA strategy, and quality engineering — published by Testriq, an independent QA partner with ISTQB-certified engineers.`,
     160
   );
   const canonicalUrl = authorPageUrl(author.slug);

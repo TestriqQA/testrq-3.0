@@ -5,7 +5,6 @@ import React, { useState } from "react";
 import {
   FaChevronLeft,
   FaChevronRight,
-  FaRocket,
   FaMobile,
   FaCloud,
 } from "react-icons/fa";
@@ -13,110 +12,78 @@ import {
 const LaunchFastCaseStudies: React.FC = () => {
   const [activeCase, setActiveCase] = useState(0);
 
-  const caseStudies = [
+  // Quick Wins check (Dec 2026): the three anonymous cases (fintech,
+  // e-commerce, SaaS) had no real project behind them, including a "SOC 2
+  // Type II certification ready" result, and were replaced by two named
+  // cases already published as case studies. Every figure below is on the
+  // linked case-study page.
+  const caseStudies: {
+    id: number;
+    title: string;
+    client: string;
+    industry: string;
+    icon: React.ReactNode;
+    challenge: React.ReactNode;
+    solution: React.ReactNode;
+    results: { metric: string; value: string; improvement: string }[];
+    timeline?: string;
+    technologies?: string[];
+    href: string;
+  }[] = [
     {
       id: 1,
-      title: "FinTech Startup MVP Launch",
-      industry: "Financial Technology",
-      icon: <FaRocket className="text-2xl" />,
+      title: "Certifying Cleverence Inventory for Odoo",
+      client: "Cleverence",
+      industry: "Warehouse & Inventory Software",
+      icon: <FaMobile className="text-2xl" />,
       challenge:
-        (<>A <Link title="fintech" href='banking-finance-industry-testing-services' className="text-[theme(color.brand.blue)] underline">fintech</Link> startup needed to launch their MVP within 6 weeks to secure Series A funding and outperform competitors in a fast-moving go-to-market race.</>),
+        (<>Cleverence needed partners to prove, in a live Odoo environment rather than a demo, that Inventory for Odoo installs cleanly, pairs reliably with Android devices and keeps stock accurate across every warehouse workflow. Certification required every mandatory phase to pass.</>),
       solution:
-        (<>We implemented LaunchFast QA with parallel testing streams, automated <Link title="regression testing" href='regression-testing' className="text-[theme(color.brand.blue)] underline">regression testing</Link>, and continuous security validation to support agile QA workflows and rapid release cycles.</>),
+        (<>We ran Cleverence&apos;s official manual certification assignment end to end: installation and configuration, master data sync, purchase receipts, deliveries and mobile cycle counts, with structured defect logging and <Link title="regression testing" href="/regression-testing" className="text-[theme(color.brand.blue)] underline">retest verification</Link>.</>),
       results: [
         {
-          metric: "Launch Timeline",
-          value: "4 weeks",
-          improvement: "33% faster than planned",
+          metric: "Certification phases",
+          value: "5 of 5",
+          improvement: "All mandatory phases passed",
         },
         {
-          metric: "Testing Coverage",
-          value: "98%",
-          improvement: "Comprehensive validation",
-        },
-        {
-          metric: "Security Issues",
+          metric: "Open defects",
           value: "0",
-          improvement: "Zero vulnerabilities found",
+          improvement: "No failed, blocked or open defects at sign-off",
+        },
+        {
+          metric: "Verdict",
+          value: "Ready for Integrators",
+          improvement: "Certificate of Proficiency issued by Cleverence",
         },
       ],
-      testimonial: {
-        quote:
-          "LaunchFast QA was instrumental in our successful Series A raise. The rapid testing cycles allowed us to launch confidently and on schedule.",
-      },
-      timeline: "6 weeks project completed in 4 weeks",
-      technologies: ["React Native", "Node.js", "PostgreSQL", "AWS"],
+      timeline: "Test execution 20–30 July 2026, final QA report 3 August 2026",
+      technologies: ["Odoo Community 18", "clv_api module", "Android"],
+      href: "/cleverence-inventory-odoo-case-study",
     },
     {
       id: 2,
-      title: "E-commerce Mobile App Launch",
-      industry: "Retail & E-commerce",
-      icon: <FaMobile className="text-2xl" />,
-      challenge:
-        (<>An <Link title="e-commerce" href='e-commerce-testing-services' className="text-[theme(color.brand.blue)] underline">e-commerce</Link> company needed to launch their <Link title="mobile app" href='mobile-application-testing' className="text-[theme(color.brand.blue)] underline">mobile app</Link> during Black Friday season with zero downtime and perfect performance.</>),
-      solution:
-        (<>Deployed LaunchFast QA with <Link title="load testing" href='blog/post/load-testing-in-performance-testing-complete-guide' className="text-[theme(color.brand.blue)] underline">load testing</Link>, device compatibility testing, and real-time performance monitoring.</>),
-      results: [
-        {
-          metric: "Launch Success",
-          value: "100%",
-          improvement: "Zero downtime during launch",
-        },
-        {
-          metric: "Performance",
-          value: "2.1s",
-          improvement: "Average load time",
-        },
-        {
-          metric: "Device Coverage",
-          value: "150+",
-          improvement: "Devices tested",
-        },
-      ],
-      testimonial: {
-        quote:
-          "The rapid testing approach ensured our app performed flawlessly during our biggest sales event. LaunchFast QA delivered exactly what we needed.",
-      },
-      timeline: "3 weeks from development to Black Friday launch",
-      technologies: ["Flutter", "Firebase", "Stripe", "Google Cloud"],
-    },
-    {
-      id: 3,
-      title: "SaaS Platform Rapid Deployment",
-      industry: "Software as a Service",
+      title: "Cutting Phyllo's Release Testing Time",
+      client: "Phyllo",
+      industry: "API Infrastructure",
       icon: <FaCloud className="text-2xl" />,
       challenge:
-        (<>A <Link title="SaaS" href='sotware-testing-guide' className="text-[theme(color.brand.blue)] underline">SaaS</Link> startup needed to launch their platform quickly to onboard their first enterprise client and validate their business model.</>),
+        (<>Phyllo, which provides a universal API for creator data, had more than 5,000 sanity and regression test cases, and its release cycles stretched beyond 10 days.</>),
       solution:
-        (<>Implemented LaunchFast QA with <Link title="API testing" href='api-testing' className="text-[theme(color.brand.blue)] underline">API testing</Link> automation, scalability validation, and enterprise security compliance testing.</>),
+        (<>We streamlined the test cases and automated the suites, with <Link title="API testing" href="/api-testing" className="text-[theme(color.brand.blue)] underline">API testing</Link> at the core, so each release could be tested quickly and repeatably.</>),
       results: [
         {
-          metric: "API Reliability",
-          value: "99.9%",
-          improvement: "Uptime achieved",
-        },
-        {
-          metric: "Scalability",
-          value: "10,000",
-          improvement: "Concurrent users supported",
-        },
-        {
-          metric: "Security Compliance",
-          value: "SOC 2",
-          improvement: "Type II certification ready",
-        },
-        {
-          metric: "Client Onboarding",
+          metric: "Release testing time",
           value: "2 days",
-          improvement: "Enterprise client activated",
+          improvement: "Down from more than 10 days",
+        },
+        {
+          metric: "Test cases",
+          value: "5,000+",
+          improvement: "Sanity and regression cases streamlined",
         },
       ],
-      testimonial: {
-        quote:
-          "LaunchFast QA helped us achieve enterprise-grade quality in startup timeframes. Our first major client was impressed with the platform stability.",
-      },
-      timeline: "5 weeks from MVP to enterprise-ready platform",
-      technologies: ["React", "Python", "Docker", "Kubernetes", "AWS"],
+      href: "/phyllo-case-study",
     },
   ];
 
@@ -141,10 +108,9 @@ const LaunchFastCaseStudies: React.FC = () => {
             <span className="text-brand-blue">Success Stories</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Discover how our LaunchFast QA services help startups and agile
-            teams achieve successful product launches, <Link title="secure funding" href='blog/post/security-validation-in-mvp-startup-qa-best-practices' className="text-[theme(color.brand.blue)] underline">secure funding</Link>, and
-            accelerate growth with go-to-market QA and investor-ready QA
-            support.
+            Two recent projects where fast, structured QA got a release ready:
+            the same discipline we bring to MVP launches, <Link title="secure funding" href='blog/post/security-validation-in-mvp-startup-qa-best-practices' className="text-[theme(color.brand.blue)] underline">funding rounds</Link> and
+            go-to-market QA.
           </p>
         </div>
 
@@ -160,7 +126,7 @@ const LaunchFastCaseStudies: React.FC = () => {
                 : "bg-gray-100 text-gray-600 hover:bg-gray-200"
                 } cursor-pointer`}
             >
-              Case Studies {study.id}
+              {study.client}
             </button>
           ))}
         </div>
@@ -203,30 +169,34 @@ const LaunchFastCaseStudies: React.FC = () => {
                   </p>
                 </div>
 
-                <div>
-                  <h4 className="text-lg font-semibold text-gray-900 mb-3">
-                    Timeline
-                  </h4>
-                  <p className="text-blue-600 font-medium">
-                    {currentCase.timeline}
-                  </p>
-                </div>
-
-                <div>
-                  <h4 className="text-lg font-semibold text-gray-900 mb-3">
-                    Technologies
-                  </h4>
-                  <div className="flex flex-wrap gap-2">
-                    {currentCase.technologies.map((tech, index) => (
-                      <span
-                        key={index}
-                        className="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-sm font-medium"
-                      >
-                        {tech}
-                      </span>
-                    ))}
+                {currentCase.timeline && (
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-3">
+                      Timeline
+                    </h4>
+                    <p className="text-blue-600 font-medium">
+                      {currentCase.timeline}
+                    </p>
                   </div>
-                </div>
+                )}
+
+                {currentCase.technologies && (
+                  <div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-3">
+                      Technologies
+                    </h4>
+                    <div className="flex flex-wrap gap-2">
+                      {currentCase.technologies.map((tech, index) => (
+                        <span
+                          key={index}
+                          className="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-sm font-medium"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
             </div>
 
@@ -253,28 +223,16 @@ const LaunchFastCaseStudies: React.FC = () => {
                     <div className="text-sm text-green-600 font-medium">
                       {result.improvement}
                     </div>
-                    {/* Progress bar for visual impact */}
-                    <div className="w-full bg-gray-200 rounded-full h-2 mt-2">
-                      <div
-                        className="bg-gradient-to-r from-blue-600 to-purple-600 h-2 rounded-full transition-all duration-1000"
-                        style={{
-                          width: `${Math.min(
-                            parseInt(result.value) || 90,
-                            100
-                          )}%`,
-                        }}
-                      ></div>
-                    </div>
                   </div>
                 ))}
               </div>
 
-              {/* Testimonial */}
-              <div className="bg-gray-50 p-4 rounded-lg">
-                <p className="text-gray-700 italic mb-4">
-                  &quot;{currentCase.testimonial.quote}&quot;
-                </p>
-              </div>
+              <Link
+                href={currentCase.href}
+                className="inline-flex items-center gap-2 font-semibold text-[theme(color.brand.blue)] underline"
+              >
+                Read the {currentCase.client} case study
+              </Link>
             </div>
           </div>
         </div>

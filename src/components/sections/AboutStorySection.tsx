@@ -159,7 +159,7 @@ const AboutStorySection = () => {
           {[
             { number: "15+", label: "Years of  Experience" },
             { number: "500K+", label: "Test Cases Executed" },
-            { number: "100+", label: "Happy Client" },
+            { number: "Multi-industry", label: "Clients Supported" },
             { number: "15+", label: "Countries Served" },
           ].map((stat, index) => (
             <div key={index} className="text-center">

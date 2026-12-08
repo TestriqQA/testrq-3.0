@@ -27,7 +27,7 @@ export const qaServicesFaqs = [
   },
   {
     q: "Can you sign an NDA and work under our security requirements?",
-    a: "Yes. We work under NDA as standard, and we are ISO 9001 and ISO 27001 certified. For teams with GDPR or sector-specific obligations we can scope access so that production personal data never leaves your environment.",
+    a: "Yes. We work under NDA as standard, and we operate documented quality-management and information-security processes. For teams with GDPR or sector-specific obligations we can scope access so that production personal data never leaves your environment.",
   },
 ];
 

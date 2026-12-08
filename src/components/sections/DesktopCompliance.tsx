@@ -27,9 +27,9 @@ const DesktopCompliance: React.FC = () => {
         },
         {
             id: "hipaa",
-            title: "HIPAA Compliance",
+            title: "HIPAA Requirements",
             description:
-                "For medical desktop software, we provide validated software quality testing that meets healthcare regulatory requirements.",
+                "For medical desktop software, we test against HIPAA requirements for protecting patient data. We test your software; we do not certify compliance.",
             icon: <FaStethoscope className="text-4xl text-red-600 mb-4" />,
         },
     ];

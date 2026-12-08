@@ -150,7 +150,7 @@ const ComparisonPage: React.FC<ComparisonPageProps> = (props) => {
 
             <div className="inline-flex items-center bg-brand-blue px-4 py-2 rounded-full gap-2 mb-5">
               <FaCertificate className="text-white" />
-              <span className="text-white text-sm">Independent comparison · ISTQB + ISO certified</span>
+              <span className="text-white text-sm">Independent comparison · ISTQB-certified engineers</span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-5">
               {props.heroTitle}

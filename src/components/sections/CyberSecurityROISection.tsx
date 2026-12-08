@@ -20,7 +20,7 @@ const CyberSecurityROISection: React.FC = () => {
         {
             title: "Regulatory Compliance",
             desc: "Ensures adherence to industry-specific regulations (GDPR, HIPAA, PCI-DSS, SOC2), avoiding penalties.",
-            impact: "100% Compliance Rate",
+            impact: "Control-mapped evidence",
             icon: <FaCheck className="text-purple-600" />,
         },
         {

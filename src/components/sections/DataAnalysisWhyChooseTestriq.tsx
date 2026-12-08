@@ -36,10 +36,6 @@ const DataAnalysisWhyChooseTestriq = () => {
       application: (<>Strict protocols for PII (<Link href="/privacy-policy" className="text-gray-600 hover:text-brand-blue hover:underline decoration-brand-blue">Personally Identifiable Information</Link>) in both Structured vs. Unstructured Data.</>)
     },
     {
-      standard: "SOC2 Type II",
-      application: (<>Ensuring enterprise-grade security for private data assets during the <Link href="/security-testing" className="text-gray-600 hover:text-brand-blue hover:underline decoration-brand-blue">ETL process</Link>.</>)
-    },
-    {
       standard: "ISO/IEC 25102",
       application: (<>Defining the quality model for data in a computer system, crucial for <Link href="/ai-application-testing" className="text-brand-blue hover:underline decoration-brand-blue">predictive analytics services</Link>.</>)
     }

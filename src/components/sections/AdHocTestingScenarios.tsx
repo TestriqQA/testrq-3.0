@@ -85,7 +85,7 @@ const AdHocTestingScenarios: React.FC = () => {
                                     <p className="text-sm text-gray-600">{scenario.why}</p>
                                 </div>
                                 <div className="pt-4 border-t border-gray-100">
-                                    <h4 className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">Real-World Case</h4>
+                                    <h4 className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">Example scenario</h4>
                                     <p className="text-sm text-gray-700 italic font-medium">&quot;{scenario.example}&quot;</p>
                                 </div>
                             </div>

@@ -14,7 +14,7 @@ const CorporateQATrainingFAQs: React.FC = () => {
     },
     {
       question: "How do you measure the ROI of corporate software QA training?",
-      answer: "We measure ROI through 'Defect Detection Efficiency' and 'Time-to-Market' metrics. By following ISO 29119 standards, companies often reduce post-release bugs by 30-60%. This results in significantly lower maintenance costs."
+      answer: "We measure ROI through 'Defect Detection Efficiency' and 'Time-to-Market' metrics, compared before and after the training. Following ISO 29119 practices, the aim is fewer post-release bugs and lower maintenance costs."
     },
     {
       question: "Do you offer ISTQB certification for teams?",

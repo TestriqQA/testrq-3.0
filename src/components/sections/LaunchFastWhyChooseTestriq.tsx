@@ -10,6 +10,10 @@ import {
   FaClock,
 } from "react-icons/fa";
 import Link from "next/link";
+import { platform } from "@/app/(services)/qa-outsourcing-services/reviewsData";
+
+// Same Clutch figure and profile link as the review strips elsewhere.
+const clutch = platform("Clutch");
 
 const LaunchFastWhyChooseTestriq: React.FC = () => {
   const [hoveredCard, setHoveredCard] = useState<number | null>(null);
@@ -100,7 +104,7 @@ const LaunchFastWhyChooseTestriq: React.FC = () => {
         "Maintain the speed of a startup with the reliability of a global consulting firm, meeting US, UK, and EU market benchmarks.",
       capabilities: [
         "ISO 29119-6 compliance",
-        "SOC2/GDPR readiness",
+        "GDPR readiness",
         "Enterprise-level security",
         "Regional market standards",
       ],
@@ -270,18 +274,29 @@ const LaunchFastWhyChooseTestriq: React.FC = () => {
               successfully implemented
             </p>
 
+            {/* Quick Wins check (Dec 2026): "300+" was corrected to 20+, then
+                Aakash Yadav (8 Dec 2026) withdrew the count as unsubstantiated.
+                Now a capability statement; "99.5%" and "48hr" had no stated basis. */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600">300+</div>
-                <div className="text-sm text-gray-600">Startups Launched</div>
+                <div className="text-xl font-bold text-blue-600">Pre-launch QA</div>
+                <div className="text-sm text-gray-600">For startups, MVPs and growing products</div>
               </div>
+              <Link
+                href={clutch.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${clutch.rating} out of 5 on Clutch, from ${clutch.count} reviews — opens Clutch in a new tab`}
+                className="text-center rounded-lg hover:bg-blue-50"
+              >
+                <div className="text-3xl font-bold text-green-600">{clutch.rating}</div>
+                <div className="text-sm text-gray-600">
+                  Clutch rating, {clutch.count} reviews
+                </div>
+              </Link>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-600">99.5%</div>
-                <div className="text-sm text-gray-600">Success Rate</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-purple-600">48hr</div>
-                <div className="text-sm text-gray-600">Avg Turnaround</div>
+                <div className="text-3xl font-bold text-purple-600">Since 2010</div>
+                <div className="text-sm text-gray-600">Testing software</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-orange-600">24/7</div>
@@ -296,7 +311,7 @@ const LaunchFastWhyChooseTestriq: React.FC = () => {
             Ready to Accelerate Your Launch?
           </h3>
           <p className="text-gray-600 mb-6">
-            Join 300+ startups that trust our LaunchFast QA expertise. Start your journey with rapid testing sprints, <Link title="pre-launch testing" href='blog/post/performance-optimization-for-pre-launch-software-testing' className="text-[theme(color.brand.blue)] underline">pre-launch testing</Link>, and <Link title="go-to-market" href="blog/post/how-automated-testing-boosted-fortune-500-company-productivity" className="text-[theme(color.brand.blue)] underline">go-to-market</Link> QA to ensure on-time, successful launches.
+            We provide pre-launch QA support for startups, MVPs and growing digital products. Start your journey with rapid testing sprints, <Link title="pre-launch testing" href='blog/post/performance-optimization-for-pre-launch-software-testing' className="text-[theme(color.brand.blue)] underline">pre-launch testing</Link>, and <Link title="go-to-market" href="blog/post/how-automated-testing-boosted-fortune-500-company-productivity" className="text-[theme(color.brand.blue)] underline">go-to-market</Link> QA to ensure on-time, successful launches.
           </p>
           <Link title="Contact Us – Testriq QA Lab" href={"/contact-us"}>
             <button className="cursor-pointer bg-brand-blue text-white px-8 py-4 rounded-lg font-semibold hover:shadow-lg transition-all duration-300">

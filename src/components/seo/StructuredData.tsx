@@ -232,9 +232,7 @@ export const organizationSchema = {
     ]
   },
   "award": [
-    "ISTQB Certified Testing Professionals",
-    "ISO 9001:2015 Certified — Quality Management System",
-    "ISO/IEC 27001:2022 Certified — Information Security Management"
+    "ISTQB Certified Testing Professionals"
   ],
   "hasCredential": [
     {
@@ -351,7 +349,7 @@ export const homeFAQSchema = {
       "name": "How does Testriq ensure security in Software Testing Services?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We integrate Security at the heart of the SDLC through DevSecOps Integration. This includes risk-based testing, Pentesting, and regular Security Audits to ensure compliance with global standards like SOC2 and GDPR."
+        "text": "We integrate Security at the heart of the SDLC through DevSecOps Integration. This includes risk-based testing, Pentesting, and regular Security Audits so your product is ready for GDPR and SOC 2 reviews."
       }
     },
     {
@@ -1357,10 +1355,11 @@ export const aboutPageSchema = {
         // Add other social links found in your footer
       ],
       "awards": [
-        "ISO 9001 Certified",
         "ISTQB Certified Team",
-        "Top 10 QA Companies",
-        "99.8% Project Success Rate"
+        // "ISO 9001 Certified" and "99.8% Project Success Rate" removed: Testriq holds
+        // neither certificate nor a measured basis for that percentage (Aakash Yadav,
+        // 8 Dec 2026). "Top 10 QA Companies" kept pending a source.
+        "Top 10 QA Companies"
       ]
     },
     // ENTITY 2: The FAQ Section (Matches your page content 1:1)
@@ -2168,7 +2167,7 @@ export const pricingServiceSchema = {
         "width": 250,
         "height": 60
       },
-      "description": "ISTQB Certified partner providing end-to-end QA, DevSecOps, and AI-driven quality engineering. Global reach serving US, UK, EU, India, and UAE markets.",
+      "description": "ISTQB-certified engineers providing end-to-end QA, DevSecOps, and AI-driven quality engineering. Global reach serving US, UK, EU, India, and UAE markets.",
       "foundingDate": "2010",
       "address": {
         "@type": "PostalAddress",

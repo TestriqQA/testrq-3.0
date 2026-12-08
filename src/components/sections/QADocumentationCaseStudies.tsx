@@ -1,11 +1,10 @@
 "use client";
 import Link from "next/link";
 import React, { useState } from "react";
+import { testimonials } from "@/lib/client-testimonials";
 import {
-  FaBuilding,
   FaHeart,
-  FaShoppingCart,
-  FaUniversity,
+  FaPalette,
   FaChevronLeft,
   FaChevronRight,
   FaCheckCircle,
@@ -14,119 +13,71 @@ import {
 const QADocumentationCaseStudies = () => {
   const [activeCase, setActiveCase] = useState(0);
 
-  const caseStudies = [
+  // Quick Wins doc (Dec 2026): the four cases here were invented companies with
+  // unsourced results (100% FDA compliance, 65% time reduction, 4 months saved).
+  // They are replaced by the two real documentation engagements already
+  // published as case studies. Every fact below comes from those pages; no
+  // results are added that the case studies do not state.
+  const caseStudies: {
+    id: number;
+    industry: string;
+    icon: typeof FaHeart;
+    company: string;
+    title: string;
+    challenge: string;
+    solution: string;
+    results: string[];
+    metrics: { value: string; label: string }[];
+    deliverables: string[];
+    href: string;
+    quote?: { text: string; name: string; role: string };
+    color: string;
+  }[] = [
     {
       id: 1,
-      industry: "Healthcare Technology",
+      industry: "Healthcare software",
       icon: FaHeart,
-      company: "MedTech Solutions",
-      title:
-        "Comprehensive QA Documentation for FDA-Compliant Medical Device Software",
+      company: "Pro-ficiency",
+      title: "QA documentation and compliance for a healthcare software upgrade",
       challenge:
-        "MedTech Solutions needed comprehensive QA documentation for their medical device software to meet FDA 21 CFR Part 11 compliance requirements. Their existing documentation was fragmented across multiple systems and lacked the rigor required for regulatory approval.",
+        "Pro-ficiency was upgrading its flagship application and needed a QA partner that could write the project and QA documentation as well as test it, with documents detailed enough for reference and compliance with industry standards.",
       solution:
-        "We implemented a complete QA documentation framework including detailed test plans, validation protocols, risk assessment documentation, and traceability matrices. Our team created standardized templates and processes that ensured consistent documentation across all development phases.",
+        "We wrote the Functional Specification Document and the Help Document, then the Test Plan, a Requirements Traceability Matrix and detailed test cases, and ran the testing set out in the Test Plan alongside Pro-ficiency's development team.",
       results: [
-        "100% FDA compliance achieved on first submission",
-        "Documentation creation time reduced by 65%",
-        "Zero critical findings during FDA audit",
-        "Streamlined approval process saving 4 months",
+        "Project documentation: Functional Specification Document and Help Document",
+        "QA documentation: Test Plan, Requirements Traceability Matrix and detailed test cases",
+        "Testing carried out against the Test Plan, with the development team",
       ],
-      metrics: {
-        timeReduction: "65%",
-        complianceRate: "100%",
-        auditFindings: "0",
-        timeSaved: "4 months",
-      },
-      technologies: ["Confluence", "JIRA", "TestRail", "SharePoint"],
-      testimonial:
-        "Testriq's documentation expertise was instrumental in achieving FDA approval. Their comprehensive approach and attention to regulatory details saved us months of rework.",
-      clientRole: "VP of Quality Assurance",
+      metrics: [
+        { value: "45 months", label: "Engagement" },
+        { value: "5", label: "Document types delivered" },
+      ],
+      deliverables: ["FSD", "Help Document", "Test Plan", "RTM", "Test Cases"],
+      href: "/pro-ficiency-case-study",
       color: "red",
     },
     {
       id: 2,
-      industry: "Financial Services",
-      icon: FaBuilding,
-      company: "FinanceFirst Bank",
-      title:
-        "Enterprise QA Documentation Standardization for Digital Banking Platform",
+      industry: "Graphic design platform",
+      icon: FaPalette,
+      company: "Canva",
+      title: "Complete QA documentation across web, Android and iOS since 2018",
       challenge:
-        "FinanceFirst Bank's digital transformation required standardized QA documentation across 15 development teams working on their new banking platform. Inconsistent documentation practices were causing delays and quality issues.",
+        "Canva has shipped a major UI overhaul and many new features since 2018, with daily releases across desktop browsers, mobile browsers and native apps. Every release needed testing and documentation the team could refer back to.",
       solution:
-        "We developed a comprehensive documentation framework with standardized templates, automated workflows, and integrated review processes. Our solution included test case libraries, requirement traceability, and compliance documentation for SOX and PCI DSS requirements.",
+        "We work from Canva's requirement documents, draft our own requirement notes and mind maps, write the test cases, build separate sanity and regression test sets, and keep the test data and run records up to date after each release.",
       results: [
-        "Standardized documentation across 15 teams",
-        "50% reduction in review cycle time",
-        "95% improvement in requirement traceability",
-        "Zero compliance violations in annual audit",
+        "Maintained complete QA documentation across platforms",
+        "Hundreds of test cases run every day to support daily releases",
+        "Sanity and regression test sets kept current with each UI change",
       ],
-      metrics: {
-        teamsStandardized: "15",
-        reviewTimeReduction: "50%",
-        traceabilityImprovement: "95%",
-        complianceViolations: "0",
-      },
-      technologies: ["Azure DevOps", "Confluence", "Power BI", "SharePoint"],
-      testimonial:
-        "The standardized documentation framework transformed our development process. We now have consistent, high-quality documentation across all teams.",
-      clientRole: "Chief Technology Officer",
-      color: "blue",
-    },
-    {
-      id: 3,
-      industry: "E-commerce",
-      icon: FaShoppingCart,
-      company: "GlobalShop Inc.",
-      title: "Agile QA Documentation for Multi-Platform E-commerce Solution",
-      challenge:
-        "GlobalShop Inc. needed agile-friendly QA documentation for their multi-platform e-commerce solution supporting web, mobile, and API integrations. Traditional documentation approaches were too slow for their rapid release cycles.",
-      solution:
-        "We implemented a lean documentation approach with living documents, automated test case generation, and integrated CI/CD documentation workflows. Our solution included user story documentation, acceptance criteria templates, and automated reporting.",
-      results: [
-        "Documentation delivery aligned with 2-week sprints",
-        "40% faster time-to-market for new features",
-        "90% reduction in documentation maintenance effort",
-        "Improved cross-team collaboration and clarity",
+      metrics: [
+        { value: "Since 2018", label: "Engagement" },
+        { value: "Daily", label: "Releases supported" },
       ],
-      metrics: {
-        sprintAlignment: "100%",
-        timeToMarket: "40% faster",
-        maintenanceReduction: "90%",
-        teamSatisfaction: "95%",
-      },
-      technologies: ["GitHub", "Notion", "Slack", "Jenkins"],
-      testimonial:
-        "Testriq's agile documentation approach perfectly matched our fast-paced development environment. Documentation is no longer a bottleneck.",
-      clientRole: "Head of Engineering",
-      color: "green",
-    },
-    {
-      id: 4,
-      industry: "Education Technology",
-      icon: FaUniversity,
-      company: "EduTech University",
-      title: "Comprehensive Documentation for Learning Management System",
-      challenge:
-        "EduTech University required comprehensive QA documentation for their new learning management system serving 50,000+ students. The system needed to meet accessibility standards (WCAG 2.1) and integrate with multiple third-party educational tools.",
-      solution:
-        "We created detailed documentation covering functional testing, accessibility testing, integration testing, and performance testing. Our documentation included user acceptance testing procedures, accessibility compliance checklists, and comprehensive test data management guidelines.",
-      results: [
-        "WCAG 2.1 AA compliance achieved",
-        "Successful integration with 25+ third-party tools",
-        "99.9% system uptime during peak enrollment",
-        "Positive feedback from 95% of faculty users",
-      ],
-      metrics: {
-        accessibilityCompliance: "WCAG 2.1 AA",
-        integrations: "25+",
-        uptime: "99.9%",
-        userSatisfaction: "95%",
-      },
-      technologies: ["TestRail", "Confluence", "JIRA", "Accessibility Tools"],
-      testimonial:
-        "The comprehensive documentation ensured our LMS launch was smooth and successful. Every aspect was thoroughly documented and tested.",
-      clientRole: "Director of IT Services",
+      deliverables: ["Requirement notes", "Mind maps", "Test cases", "Sanity and regression sets", "Test data records"],
+      href: "/canva-design-platform",
+      quote: { text: testimonials.canva.quote, name: testimonials.canva.name, role: testimonials.canva.role },
       color: "purple",
     },
   ];
@@ -270,10 +221,10 @@ const QADocumentationCaseStudies = () => {
               {/* Technologies */}
               <div>
                 <h5 className="text-lg font-semibold text-gray-900 mb-3">
-                  Technologies Used
+                  Documents Delivered
                 </h5>
                 <div className="flex flex-wrap gap-2">
-                  {currentCase.technologies.map((tech, index) => (
+                  {currentCase.deliverables.map((tech, index) => (
                     <span
                       key={index}
                       className={`px-3 py-1 ${colors.bg} ${colors.text} rounded-full text-sm font-medium`}
@@ -305,39 +256,41 @@ const QADocumentationCaseStudies = () => {
               {/* Metrics */}
               <div className="bg-white rounded-xl p-6 shadow-sm">
                 <h5 className="text-lg font-semibold text-gray-900 mb-4">
-                  Impact Metrics
+                  At a Glance
                 </h5>
                 <div className="grid grid-cols-2 gap-4">
-                  {Object.entries(currentCase.metrics).map(
-                    ([key, value], index) => (
-                      <div key={index} className="text-center">
-                        <div
-                          className={`text-2xl font-bold ${colors.text} mb-1`}
-                        >
-                          {value}
-                        </div>
-                        <div className="text-sm text-gray-600 capitalize">
-                          {key.replace(/([A-Z])/g, " $1").trim()}
-                        </div>
+                  {currentCase.metrics.map((metric, index) => (
+                    <div key={index} className="text-center">
+                      <div className={`text-2xl font-bold ${colors.text} mb-1`}>
+                        {metric.value}
                       </div>
-                    )
-                  )}
+                      <div className="text-sm text-gray-600">{metric.label}</div>
+                    </div>
+                  ))}
                 </div>
+                <Link
+                  href={currentCase.href}
+                  className="mt-6 inline-block text-brand-blue font-semibold underline"
+                >
+                  Read the {currentCase.company} case study
+                </Link>
               </div>
 
-              {/* Testimonial */}
-              <div className="bg-white rounded-xl p-6 shadow-sm">
-                <h5 className="text-lg font-semibold text-gray-900 mb-4">
-                  Client Testimonial
-                </h5>
-                <blockquote className="text-gray-700 italic mb-4">
-                  &quot;{currentCase.testimonial}&quot;
-                </blockquote>
-                <div className="text-sm text-gray-600">
-                  <div className="font-medium">{currentCase.clientRole}</div>
-                  <div>{currentCase.company}</div>
+              {/* Testimonial: shown only for a named client quote. */}
+              {currentCase.quote && (
+                <div className="bg-white rounded-xl p-6 shadow-sm">
+                  <h5 className="text-lg font-semibold text-gray-900 mb-4">
+                    Client Testimonial
+                  </h5>
+                  <blockquote className="text-gray-700 italic mb-4">
+                    &quot;{currentCase.quote.text}&quot;
+                  </blockquote>
+                  <div className="text-sm text-gray-600">
+                    <div className="font-medium">{currentCase.quote.name}</div>
+                    <div>{currentCase.quote.role}</div>
+                  </div>
                 </div>
-              </div>
+              )}
             </div>
           </div>
         </div>
@@ -349,12 +302,12 @@ const QADocumentationCaseStudies = () => {
               Serving Diverse Industries
             </h3>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Our QA documentation expertise spans across multiple industries,
-              each with unique requirements and compliance standards.
+              Two published documentation engagements, each with its own
+              requirements and standards.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
             {caseStudies.map((study, index) => {
               const IconComponent = study.icon;
               const isActive = activeCase === index;
@@ -392,7 +345,7 @@ const QADocumentationCaseStudies = () => {
               Ready to Transform Your QA Documentation?
             </h3>
             <p className="text-xl mb-8 opacity-90">
-              Join these successful organizations and experience the benefits of
+              See how a written test plan and traceable test cases work in practice, with
               professional <Link href="/blog/post/a-step-by-step-guide-to-the-qa-documentation-services-process">QA documentation services</Link>.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

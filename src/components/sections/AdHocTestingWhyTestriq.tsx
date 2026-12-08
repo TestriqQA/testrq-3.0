@@ -1,5 +1,9 @@
 // F-21.1 — Converted to Server Component. Audited for zero interactive APIs.
 import React from "react";
+import Link from "next/link";
+
+import { testimonials } from "@/lib/client-testimonials";
+import { ClientQuote } from "./ServiceContentBlocks";
 import { FaUserTie, FaBolt, FaTag, FaHistory, FaGlobeAmericas, FaBuilding } from "react-icons/fa";
 
 const AdHocTestingWhyTestriq: React.FC = () => {
@@ -60,6 +64,19 @@ const AdHocTestingWhyTestriq: React.FC = () => {
                             </p>
                         </div>
                     ))}
+                </div>
+
+                {/* Quick-wins check (Dec 2026): a named client quote in place of
+                    unnamed examples. */}
+                <div className="mt-12 max-w-3xl mx-auto">
+                    <ClientQuote {...testimonials.kanishka} />
+                    <p className="mt-4 text-center text-sm text-gray-600">
+                        Read the{" "}
+                        <Link href="/kanishka-mobile-app" className="text-brand-blue font-semibold underline">
+                            Kanishka Software case study
+                        </Link>
+                        .
+                    </p>
                 </div>
             </div>
         </section>

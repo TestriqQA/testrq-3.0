@@ -11,7 +11,7 @@ const AdHocTestingHeroSection: React.FC = () => {
     const stats = [
         { icon: <FaClock className="text-indigo-400" />, label: "Rapid Turnaround", value: "< 24 Hours" },
         { icon: <FaBolt className="text-yellow-400" />, label: "Response Time", value: "Instant" },
-        { icon: <FaDollarSign className="text-green-400" />, label: "Cost Efficiency", value: "Up to 50%" },
+        { icon: <FaDollarSign className="text-green-400" />, label: "Testing Since", value: "2010" },
         { icon: <FaRocket className="text-brand-blue" />, label: "Release Speed", value: "Accelerated" },
     ];
 

@@ -10,7 +10,7 @@ const faqs = [
     },
     {
         question: "How does Testriq ensure security in Software Testing Services?",
-        answer: "We integrate Security at the heart of the SDLC through DevSecOps Integration. This includes risk-based testing, Pentesting, and regular Security Audits to ensure compliance with global standards like SOC2 and GDPR."
+        answer: "We integrate Security at the heart of the SDLC through DevSecOps Integration. This includes risk-based testing, Pentesting, and regular Security Audits so your product is ready for GDPR and SOC 2 reviews."
     },
     {
         question: "Why is ISO/IEC/IEEE 29119 important for QA?",

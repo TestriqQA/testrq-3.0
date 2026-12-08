@@ -139,16 +139,16 @@ const CityTestingWhyChooseSection: React.FC<CityTestingWhyChooseSectionProps> = 
               {/* Certifications */}
               <div className="border-t pt-6">
                 <h4 className="text-sm font-semibold text-gray-900 mb-3">
-                  Our Certifications
+                  Our Credentials
                 </h4>
                 <div className="grid grid-cols-2 gap-2 text-xs">
                   <div className="flex items-center">
                     <Award className="h-3 w-3 text-yellow-500 mr-1" />
-                    <span className="text-gray-600">ISO 27001</span>
+                    <span className="text-gray-600">Structured Security</span>
                   </div>
                   <div className="flex items-center">
                     <Award className="h-3 w-3 text-yellow-500 mr-1" />
-                    <span className="text-gray-600">ISO 9001</span>
+                    <span className="text-gray-600">Quality-Focused QA</span>
                   </div>
                   <div className="flex items-center">
                     <Award className="h-3 w-3 text-yellow-500 mr-1" />

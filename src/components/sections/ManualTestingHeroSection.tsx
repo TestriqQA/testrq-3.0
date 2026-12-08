@@ -120,7 +120,10 @@ const ManualTestingHeroSection: React.FC = () => {
                 checked against existing approved copy before being used here:
                 15+ years (about-us), 180 certified professionals (home hero,
                 ManagedTestingStrategy), 500K+ test cases (CityData), and the
-                two ISO certifications (named across several service pages). */}
+                two ISO certifications (named across several service pages).
+                8 Dec 2026: the ISO tile now reads "Structured QA & Security
+                Practices" — Testriq holds neither ISO 9001 nor ISO 27001
+                (Aakash Yadav, point 1). */}
             <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6 pt-8">
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-brand-blue">
@@ -144,7 +147,7 @@ const ManualTestingHeroSection: React.FC = () => {
                 <div className="text-2xl md:text-3xl font-bold text-brand-blue">
                   ISO
                 </div>
-                <div className="text-sm text-gray-600">9001 &amp; 27001 Certified</div>
+                <div className="text-sm text-gray-600">Structured QA &amp; Security Practices</div>
               </div>
             </div>
           </div>

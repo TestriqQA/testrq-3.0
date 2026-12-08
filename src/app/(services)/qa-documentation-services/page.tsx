@@ -20,8 +20,11 @@ import ServiceCta from "@/components/sections/ServiceCta";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "QA Documentation Services | Test Cases & Reports",
-  description: "Professional QA documentation services: audit-ready, scalable test documentation aligned with ISO/IEC/IEEE 29119-3 standards for fast, quality-assured delivery.",
+  // Quick Wins doc (Dec 2026): title and description set once and reused for
+  // Open Graph and Twitter. The OG/Twitter title used to be another page's
+  // ("Analyze Data to Improve QA Team Performance").
+  title: { absolute: "QA Documentation: Test Plans, Test Cases & Reports | Testriq" },
+  description: "QA documentation services: test plans, test cases, traceability matrices and QA reports aligned with ISO/IEC/IEEE 29119-3, written by ISTQB-certified engineers.",
   keywords: [
     "QA documentation services",
     "test management",
@@ -41,8 +44,8 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://www.testriq.com/qa-documentation-services',
     siteName: 'Testriq - Professional Software Testing Services',
-    title: 'Analyze Data to Improve QA Team Performance | Testriq',
-    description: 'Enterprise-grade QA documentation services. Bridge the gap between rapid deployment and quality assurance with audit-ready, scalable systems.',
+    title: "QA Documentation: Test Plans, Test Cases & Reports | Testriq",
+    description: "QA documentation services: test plans, test cases, traceability matrices and QA reports aligned with ISO/IEC/IEEE 29119-3, written by ISTQB-certified engineers.",
     images: [
       {
         url: 'https://www.testriq.com/OG/QA-Documentation-Service-Og.webp',
@@ -57,8 +60,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@testriq',
     creator: '@testriq',
-    title: 'Analyze Data to Improve QA Team Performance | Testriq',
-    description: 'Enterprise-grade QA documentation services. Bridge the gap between rapid deployment and quality assurance with audit-ready, scalable systems.',
+    title: "QA Documentation: Test Plans, Test Cases & Reports | Testriq",
+    description: "QA documentation services: test plans, test cases, traceability matrices and QA reports aligned with ISO/IEC/IEEE 29119-3, written by ISTQB-certified engineers.",
     images: ['https://www.testriq.com/OG/QA-Documentation-service-Twitter.webp'],
   },
   robots: {

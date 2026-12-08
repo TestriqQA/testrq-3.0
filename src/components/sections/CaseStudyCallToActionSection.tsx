@@ -4,6 +4,9 @@ import React from "react";
 import { FaRocket, FaPhone, FaEnvelope } from "react-icons/fa";
 import { BOOKING_URL } from "@/lib/booking";
 import PhoneLinks from "@/components/ui/PhoneLinks";
+import { platform } from "@/app/(services)/qa-outsourcing-services/reviewsData";
+
+const clutch = platform("Clutch");
 
 const CaseStudyCallToActionSection: React.FC = () => {
   return (
@@ -92,18 +95,30 @@ const CaseStudyCallToActionSection: React.FC = () => {
                 <div className="text-2xl font-bold mb-1">500k+</div>
                 <div className="text-blue-200 text-sm">Test Cases Executed</div>
               </div>
+              {/* Quick-wins check (Dec 2026): the unsourced "100% Client
+                  Satisfaction" is replaced by the Clutch rating. "200+ Clients"
+                  removed 8 Dec 2026 — Aakash Yadav (point 9) withdrew the count as
+                  unsubstantiated; his capability statement replaces it. */}
               <div>
-                <div className="text-2xl font-bold mb-1">100+</div>
-                <div className="text-blue-200 text-sm">Happy Clients</div>
+                <div className="text-2xl font-bold mb-1">Multi-industry</div>
+                <div className="text-blue-200 text-sm">Clients Supported</div>
               </div>
               <div>
-                <div className="text-2xl font-bold mb-1">14+</div>
-                <div className="text-blue-200 text-sm">Years Experience</div>
+                <div className="text-2xl font-bold mb-1">Since 2010</div>
+                <div className="text-blue-200 text-sm">Testing Software</div>
               </div>
-              <div>
-                <div className="text-2xl font-bold mb-1">100%</div>
-                <div className="text-blue-200 text-sm">Client Satisfaction</div>
-              </div>
+              <Link
+                href={clutch.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${clutch.rating} out of 5 on Clutch, from ${clutch.count} reviews — opens Clutch in a new tab`}
+                className="block rounded-lg hover:bg-white/10"
+              >
+                <div className="text-2xl font-bold mb-1">{clutch.rating}</div>
+                <div className="text-blue-200 text-sm">
+                  Clutch rating, {clutch.count} reviews
+                </div>
+              </Link>
             </div>
           </div>
         </div>

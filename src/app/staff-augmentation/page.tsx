@@ -8,7 +8,7 @@ const PAGE_URL = "https://www.testriq.com/staff-augmentation";
 export const metadata: Metadata = {
   title: "QA Staff Augmentation — Bench-Quality Engineers, On Your Standup",
   description:
-    "QA staff augmentation by Testriq — extend your in-house QA team with ISTQB-certified engineers under your management. ISO 9001 + ISO/IEC 27001 controlled, replacement-guaranteed.",
+    "QA staff augmentation by Testriq — extend your in-house QA team with ISTQB-certified engineers under your management. Documented QA and information-security processes, replacement-guaranteed.",
   keywords: [
     "QA Staff Augmentation",
     "Staff Augmentation",
@@ -49,7 +49,7 @@ const StaffAugmentationPage: React.FC = () => (
     slug="staff-augmentation"
     breadcrumbName="QA Staff Augmentation"
     heroTitle="QA Staff Augmentation — Bench-Quality Engineers Under Your Management"
-    heroDescription="Extend your in-house QA team with ISTQB-certified Testriq engineers operating under your standup, your sprint planning, your Jira board, your management. We provide the bench + the governance; you provide direction. ISO 9001 + ISO/IEC 27001 ISMS controls make vendor-risk review trivially short."
+    heroDescription="Extend your in-house QA team with ISTQB-certified Testriq engineers operating under your standup, your sprint planning, your Jira board, your management. We provide the bench + the governance; you provide direction. Documented information-security controls make vendor-risk review trivially short."
     whatYouGet={[
       "Engineers attend your standup + sprint + retro",
       "Use your Jira / Linear, your repos, your CI",
@@ -163,7 +163,7 @@ const StaffAugmentationPage: React.FC = () => (
       },
     ]}
     serviceTypeForSchema="QA Staff Augmentation Services"
-    schemaDescription="QA staff augmentation by Testriq — extend your in-house QA team with ISTQB-certified engineers operating under your management. Single engineer, team boost, specialty squad, or time-zone coverage models. ISO 9001 + ISO/IEC 27001 controlled with replacement guarantee."
+    schemaDescription="QA staff augmentation by Testriq — extend your in-house QA team with ISTQB-certified engineers operating under your management. Single engineer, team boost, specialty squad, or time-zone coverage models. Documented QA and information-security processes with replacement guarantee."
   />
 );
 

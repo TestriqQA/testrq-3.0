@@ -100,8 +100,8 @@ const CorporateQATrainingModules: React.FC = () => {
     },
     {
       icon: <FaCertificate className="text-xl text-purple-600" />,
-      title: "Industry Certification",
-      description: "Recognized certificates upon successful completion",
+      title: "Certificate & ISTQB Prep",
+      description: "Testriq certificate of completion, plus ISTQB exam preparation",
     },
     {
       icon: <FaTools className="text-xl text-orange-600" />,
@@ -165,12 +165,15 @@ const CorporateQATrainingModules: React.FC = () => {
                       {course.description}
                     </p>
 
-                    <div className="flex items-center space-x-4 mb-4 text-sm text-gray-500">
+                    {/* Course hours hidden 8 Dec 2026 until internally confirmed
+                        (Aakash Yadav, point 4). `duration` is kept in the data —
+                        restore this block once the hours are signed off. */}
+                    {/* <div className="flex items-center space-x-4 mb-4 text-sm text-gray-500">
                       <div className="flex items-center space-x-1">
                         <FaClock className="text-xs" />
                         <span>{course.duration}</span>
                       </div>
-                    </div>
+                    </div> */}
 
                     <div className="space-y-2">
                       <div className="text-sm font-medium text-gray-700 mb-2">
@@ -221,7 +224,7 @@ const CorporateQATrainingModules: React.FC = () => {
             </h3>
             <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
               Our training experts will work with you to create a customized
-              curriculum that meets your team&apos;ss specific needs and skill
+              curriculum that meets your team&apos;s specific needs and skill
               levels.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

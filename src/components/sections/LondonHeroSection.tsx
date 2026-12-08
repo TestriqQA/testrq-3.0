@@ -44,10 +44,10 @@ const LondonHeroSection: React.FC = () => {
         </nav>
 
         <div className="max-w-4xl space-y-6">
-          {/* Restored Oct 2026. The old CityData "london" entry carried
-              "ISO 27001 Certified" in heroContent.certifications; the rewrite
-              dropped it. It is a certification claim the site already makes in
-              both llms files, so it is defensible and belongs in the header. */}
+          {/* The ISO 27001 certification chip was removed 8 Dec 2026: Testriq holds
+              no such certificate (Aakash Yadav, QA Lead). The note that used to sit
+              here called it defensible because the llms files made the same claim —
+              that claim has been removed from those files too. */}
           <div className="flex flex-wrap gap-3">
             <span className="inline-flex items-center px-4 py-2 bg-brand-blue text-white rounded-full text-sm font-medium">
               <FaCheckDouble className="mr-2" aria-hidden="true" />
@@ -55,7 +55,7 @@ const LondonHeroSection: React.FC = () => {
             </span>
             <span className="inline-flex items-center px-4 py-2 bg-white text-brand-blue border border-brand-blue rounded-full text-sm font-medium">
               <FaShieldAlt className="mr-2" aria-hidden="true" />
-              ISO 27001 Certified
+              Structured Security Practices
             </span>
           </div>
 

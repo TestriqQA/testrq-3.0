@@ -19,13 +19,13 @@ const CorporateQATrainingReadyToTransform: React.FC = () => {
     },
     {
       icon: <FaCertificate className="text-xl text-green-600" />,
-      title: "Industry Recognition",
-      description: "Globally recognized certifications and credentials",
+      title: "Certificate & ISTQB Prep",
+      description: "Testriq certificate of completion, plus ISTQB exam preparation",
     },
     {
       icon: <FaChartLine className="text-xl text-purple-600" />,
-      title: "Proven Results",
-      description: "95% success rate with measurable ROI",
+      title: "Measured Results",
+      description: "Skills assessed before and after the training",
     },
     {
       icon: <FaHandshake className="text-xl text-orange-600" />,
@@ -51,7 +51,7 @@ const CorporateQATrainingReadyToTransform: React.FC = () => {
             </h2>
 
             <p className="text-xl text-blue-100 mb-8 leading-relaxed">
-              By following ISO 29119 standards, our clients often reduce post-release bugs by 30-60%. Align your learning objectives with real-world business outcomes today.
+              Training built on ISO 29119 practices, with assessments that show what your team can do before and after. Align your learning objectives with real-world business outcomes today.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -72,7 +72,7 @@ const CorporateQATrainingReadyToTransform: React.FC = () => {
             <div className="flex flex-wrap items-center gap-6 text-blue-100">
               <div className="flex items-center space-x-2">
                 <div className="w-2 h-2 bg-green-400 rounded-full"></div>
-                <span className="text-sm">300+ Professionals Trained</span>
+                <span className="text-sm">Customized Corporate QA Programs</span>
               </div>
               <div className="flex items-center space-x-2">
                 <div className="w-2 h-2 bg-green-400 rounded-full"></div>
@@ -80,7 +80,7 @@ const CorporateQATrainingReadyToTransform: React.FC = () => {
               </div>
               <div className="flex items-center space-x-2">
                 <div className="w-2 h-2 bg-green-400 rounded-full"></div>
-                <span className="text-sm">99.5% Success Rate</span>
+                <span className="text-sm">ISTQB Foundation &amp; Advanced exam preparation</span>
               </div>
             </div>
           </div>

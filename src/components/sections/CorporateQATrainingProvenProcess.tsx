@@ -53,14 +53,14 @@ const CorporateQATrainingProvenProcess: React.FC = () => {
     },
     {
       step: "04",
-      title: "Assessment & Certification",
+      title: "Assessment & Certificate",
       icon: <FaCertificate className="text-2xl text-orange-600" />,
       description:
-        "Comprehensive evaluation and industry-recognized certification upon completion.",
+        "Comprehensive evaluation, then a Testriq certificate of completion, plus ISTQB exam preparation.",
       details: [
         "Knowledge assessments",
         "Practical evaluations",
-        "Certification exams",
+        "ISTQB exam preparation",
         "Performance feedback",
       ],
     },
