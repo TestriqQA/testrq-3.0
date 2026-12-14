@@ -5,7 +5,6 @@ import { FaTimes } from "react-icons/fa";
 import {
   MAX_SKILLS,
   MAX_SKILL_LENGTH,
-  MIN_SKILLS,
   getSkillLengthError,
   parseSkills,
 } from "@/lib/application-skills";
@@ -131,9 +130,9 @@ const SkillsInput: React.FC<SkillsInputProps> = ({ id, skills, onChange, error, 
         />
       </div>
       <p id={`${id}-hint`} aria-live="polite" className="text-sm mt-1 text-gray-600">
-        {isFull
-          ? `${MAX_SKILLS} of ${MAX_SKILLS} skills added. Remove one to add another.`
-          : `${skills.length} of ${MAX_SKILLS} skills added (minimum ${MIN_SKILLS}). Press comma or Enter after each skill.`}
+        {skills.length === 0
+          ? "Press Enter or comma after each skill."
+          : `${skills.length} of ${MAX_SKILLS}`}
       </p>
       {error && (
         <p id={`${id}-error`} role="alert" className="text-red-500 text-sm mt-1">{error}</p>
