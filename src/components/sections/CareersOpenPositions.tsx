@@ -15,6 +15,8 @@ import { SanityJobOpening } from "@/lib/sanity-data-adapter";
 import Link from "next/link";
 import JobCardItem from "./JobCardItem";
 import { useRecaptchaForm } from "@/lib/recaptcha/useRecaptchaForm";
+import { getSkillsError } from "@/lib/application-skills";
+import SkillsInput from "@/components/ui/SkillsInput";
 
 /** Sentinel value for "no domain experience". Mutually exclusive with the real domains. */
 const DOMAIN_NA = "NA";
@@ -35,7 +37,9 @@ const CareersOpenPositions: React.FC<{ jobOpenings: SanityJobOpening[] }> = ({ j
   // Domain Knowledge is a custom checkbox dropdown, not a native control, so the
   // browser cannot enforce `required` on it — it needs its own error state.
   const [domainError, setDomainError] = useState("");
+  const [skillsError, setSkillsError] = useState("");
   const domainDropdownRef = useRef<HTMLDivElement>(null);
+  const skillsRef = useRef<HTMLInputElement>(null);
   const modalContentRef = useRef<HTMLDivElement>(null);
   const [customLocation, setCustomLocation] = useState("");
 
@@ -46,7 +50,7 @@ const CareersOpenPositions: React.FC<{ jobOpenings: SanityJobOpening[] }> = ({ j
     currentCompany: "",
     currentCTC: "",
     expectedCTC: "",
-    skillsToolsFramework: "",
+    skillsToolsFramework: [] as string[],
     domainKnowledge: [] as string[],
     experience: "",
     currentRole: "",
@@ -164,6 +168,7 @@ const CareersOpenPositions: React.FC<{ jobOpenings: SanityJobOpening[] }> = ({ j
     setShowSuccessMessage(false);
     setPhoneError("");
     setDomainError("");
+    setSkillsError("");
     document.body.style.overflow = "unset";
     setFormData({
       fullName: "",
@@ -172,7 +177,7 @@ const CareersOpenPositions: React.FC<{ jobOpenings: SanityJobOpening[] }> = ({ j
       currentCompany: "",
       currentCTC: "",
       expectedCTC: "",
-      skillsToolsFramework: "",
+      skillsToolsFramework: [],
       domainKnowledge: [],
       experience: "",
       currentRole: "",
@@ -219,6 +224,20 @@ const CareersOpenPositions: React.FC<{ jobOpenings: SanityJobOpening[] }> = ({ j
       return;
     }
 
+    // Text still in the skills box has not become a tag (usually it was refused as
+    // too long), so do not submit without it. Keep the reason if one is showing.
+    if (skillsRef.current?.value.trim()) {
+      setSkillsError((prev) => prev || "Press comma or Enter to add this skill, or clear it");
+      skillsRef.current.focus();
+      return;
+    }
+    const skillsListError = getSkillsError(formData.skillsToolsFramework);
+    if (skillsListError) {
+      setSkillsError(skillsListError);
+      skillsRef.current?.focus();
+      return;
+    }
+
     // Domain Knowledge is mandatory. The browser cannot enforce this the way it
     // does for the native inputs, because the control is a custom checkbox
     // dropdown — hence the explicit check and inline message. Applicants with no
@@ -246,6 +265,8 @@ const CareersOpenPositions: React.FC<{ jobOpenings: SanityJobOpening[] }> = ({ j
         }
         else if (key === "domainKnowledge") {
           formDataToSend.append(key, JSON.stringify(value));
+        } else if (key === "skillsToolsFramework" && Array.isArray(value)) {
+          formDataToSend.append(key, value.join(", "));
         } else if (value !== null && value !== undefined) {
           formDataToSend.append(key, value.toString());
         }
@@ -783,16 +804,15 @@ const CareersOpenPositions: React.FC<{ jobOpenings: SanityJobOpening[] }> = ({ j
                         <label htmlFor="careers-skillsToolsFramework" className="block text-sm font-medium text-gray-700 mb-2">
                           Skills, Tools & Frameworks <span className="text-red-500" aria-hidden="true">*</span>
                         </label>
-                        <textarea
+                        <SkillsInput
                           id="careers-skillsToolsFramework"
-                          name="skillsToolsFramework"
-                          autoComplete="off"
-                          value={formData.skillsToolsFramework}
-                          onChange={handleInputChange}
-                          rows={4}
-                          className="w-full px-3 py-2 sm:px-4 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 text-sm sm:text-base"
-                          placeholder="List your technical skills, testing tools, frameworks, programming languages, etc."
-                          required
+                          inputRef={skillsRef}
+                          skills={formData.skillsToolsFramework}
+                          onChange={(skillsToolsFramework) =>
+                            setFormData((prev) => ({ ...prev, skillsToolsFramework }))
+                          }
+                          error={skillsError}
+                          onError={setSkillsError}
                         />
                       </div>
 

@@ -6,6 +6,7 @@ import { JWT } from 'google-auth-library';
 import { google } from 'googleapis';
 import { Readable } from 'stream';
 import { toEmailSafeText, toEmailSafeAttribute, toEmailSafeLinkLabel } from '@/lib/email-safe-text';
+import { getSkillsError, parseSkills } from '@/lib/application-skills';
 
 
 export async function POST(request: NextRequest) {
@@ -17,7 +18,8 @@ export async function POST(request: NextRequest) {
         const phone = formData.get('phone') as string;
         const currentCTC = formData.get('currentCTC') as string;
         const expectedCTC = formData.get('expectedCTC') as string;
-        const skillsToolsFramework = formData.get('skillsToolsFramework') as string;
+        const skills = parseSkills((formData.get('skillsToolsFramework') as string) || '');
+        const skillsToolsFramework = skills.join(', ');
         const domainKnowledgeString = formData.get('domainKnowledge') as string;
         let domainKnowledge: string[] = [];
         if (domainKnowledgeString) {
@@ -69,6 +71,12 @@ export async function POST(request: NextRequest) {
                 domainKnowledge: domainKnowledge.length > 0,
             });
             return NextResponse.json({ message: 'Missing required fields' }, { status: 400 });
+        }
+
+        // Same rule the form applies (1 to 7 skills), for the same reason as above.
+        const skillsError = getSkillsError(skills);
+        if (skillsError) {
+            return NextResponse.json({ message: skillsError }, { status: 400 });
         }
 
         let resumeBuffer: Buffer | undefined;
