@@ -1,5 +1,5 @@
 import React from "react";
-import { FaTrophy, FaChartBar, FaArrowUp, FaStar } from "react-icons/fa";
+import { FaTrophy, FaStar } from "react-icons/fa";
 import { CaseStudy } from "@/lib/sanity-data-adapter";
 
 interface CaseStudyResultsSectionProps {
@@ -22,52 +22,17 @@ const CaseStudyResultsSection: React.FC<CaseStudyResultsSectionProps> = ({
             Measurable Success & Impact
           </h2>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Our comprehensive testing approach delivered exceptional results
-            that exceeded client expectations and established new benchmarks for
-            system performance and reliability.
+            What changed for the client after testing, measured on this
+            engagement.
           </p>
         </div>
 
-        {/* Primary Results */}
-        <div className="grid md:grid-cols-3 gap-8 mb-16">
-          <div className="bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-md transition-shadow">
-            <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
-              <FaArrowUp className="w-8 h-8 text-red-600 transform rotate-180" />
-            </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-2">
-              Bug Reduction
-            </h3>
-            <p className="text-gray-600">
-              Significant reduction in production bugs and system failures
-            </p>
-          </div>
-
-          <div className="bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-md transition-shadow">
-            <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
-              <FaArrowUp className="w-8 h-8 text-green-600" />
-            </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-2">
-              Performance Boost
-            </h3>
-            <p className="text-gray-600">
-              Dramatic improvement in system performance and response times
-            </p>
-          </div>
-
-          <div className="bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-md transition-shadow">
-            <div className="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-6">
-              <FaChartBar className="w-8 h-8 text-yellow-600" />
-            </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-2">
-              ROI Achievement
-            </h3>
-            <p className="text-gray-600">
-              Exceptional return on investment through improved efficiency
-            </p>
-          </div>
-        </div>
-
-        {/* Additional Metrics */}
+        {/* Batch 3 (Dec 2026): the three "Primary Results" cards (Bug
+            Reduction, Performance Boost, ROI Achievement) carried the same
+            generic text on every case study, so they were removed. */}
+        {/* Additional Metrics: the case's own results from its CMS entry.
+            Hidden when the case has none, rather than filled with defaults. */}
+        {caseStudy.results.additionalMetrics.length > 0 && (
         <div className="bg-white rounded-2xl p-8 shadow-sm mb-16">
           <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center">
             Additional Success Metrics
@@ -86,6 +51,7 @@ const CaseStudyResultsSection: React.FC<CaseStudyResultsSectionProps> = ({
             ))}
           </div>
         </div>
+        )}
 
         {/* Quick-wins check (Dec 2026): the hard-coded "Results Summary"
             (100% satisfaction, zero critical issues…) was identical on all 19
