@@ -39,12 +39,6 @@ const ManualTestingTrustSection = dynamic(
     () => import("@/components/sections/ManualTestingTrustSection"),
 );
 
-const ManualTestingComprehensiveSlider = dynamic(
-    () => import("@/components/sections/ManualTestingComprehensiveSlider"),
-);
-const ManualTestingHumanAdvantage = dynamic(
-    () => import("@/components/sections/ManualTestingHumanAdvantage"),
-);
 const ManualTestingProvenTestingProcess = dynamic(
     () => import("@/components/sections/ManualTestingProvenTestingProcess"),
 );
@@ -63,9 +57,13 @@ const ManualTestingCaseStudies = dynamic(
 const ManualTestingFAQs = dynamic(
     () => import("@/components/sections/ManualTestingFAQs"),
 );
-const ManualTestingReadyToEnsureQuality = dynamic(
-    () => import("@/components/sections/ManualTestingReadyToEnsureQuality"),
-);
+// Batch 3 brief (Dec 2026): "When manual testing is the right choice" and
+// "What manual testing costs". Server components, rendered on the server like
+// the rest of the page.
+import {
+    ManualTestingCosts,
+    ManualTestingWhenToUse,
+} from "@/components/sections/ManualTestingContentSections";
 
 export const revalidate = 3600;
 
@@ -79,9 +77,10 @@ export async function generateMetadata(): Promise<Metadata> {
         // mean. The replacements lead on the audience and the outcome, which
         // is what an international buyer scans a SERP for; ISTQB survives in
         // the description and both standards are still prominent on the page.
-        title: "Manual Testing Services for Global Teams | Testriq",
+        // Batch 3 page-content brief (Dec 2026): title and description.
+        title: "Manual Testing Services | Exploratory & Regression | Testriq",
         description:
-            "Expert manual testing services for global businesses. Work with ISTQB-certified QA professionals for functional, regression, exploratory and mobile testing.",
+            "Manual testing services by ISTQB-certified testers: functional, regression, exploratory, usability and UAT testing for web and mobile apps, inside your sprints.",
         ogImage: {
             url: "https://www.testriq.com/OG/Manual-Testing-Service-og.webp",
             width: 1200,
@@ -177,8 +176,12 @@ export default function ManualTestingPage() {
                     for why neither of these slots was filled until now. */}
                 <ManualTestingChallenges />
                 <ManualTestingServices />
-                <ManualTestingComprehensiveSlider />
-                <ManualTestingHumanAdvantage />
+                {/* Batch 3 brief (Dec 2026): the second challenges section
+                    ("Navigating the 5 Global Challenges…") and the second
+                    services list ("Comprehensive Manual Software Testing
+                    Services") were removed — both repeated the two sections
+                    above. */}
+                <ManualTestingWhenToUse />
                 <ManualTestingProvenTestingProcess />
                 <ManualTestingWhyChooseTestriq />
                 <ManualTestingToolsFramework />
@@ -192,8 +195,11 @@ export default function ManualTestingPage() {
                 <ServiceTeamSection />
                 <ServiceLastUpdated slug="manual-testing-services" />
                 <ServiceEngagementModels />
+                <ManualTestingCosts />
                 <ManualTestingFAQs />
-                <ManualTestingReadyToEnsureQuality />
+                {/* Batch 3 brief: the two extra "Ready to…" blocks and the
+                    "Trusted by companies worldwide" figures were removed; the
+                    one final call to action is ServiceCta below. */}
             {/* PART 4 / JOB A2 — contextual links to related services that
                 had almost no inbound links. In the body, not the footer:
                 nav and footer already link these pages ~1,457 times and

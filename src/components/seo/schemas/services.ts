@@ -83,7 +83,7 @@ export const webAppTestingServiceSchema = {
 export const aiTestingServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "AI Application Testing Services",
+  "name": "AI Testing Services for LLM Apps, Chatbots and ML Models",
   "description": "Comprehensive AI application testing services including model validation, bias detection, explainability, performance, and security testing for machine learning and generative AI systems.",
   "provider": {
     "@type": "Organization",
