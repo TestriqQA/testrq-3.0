@@ -51,11 +51,8 @@ export const SERVICE_DIRECT_ANSWERS: Readonly<Record<string, ServiceDirectAnswer
         answer:
             "Agile testing runs quality work inside your sprints rather than after them, so each iteration ships stable. Testriq embeds testers at your development pace, covering test design, execution and regression within the sprint itself, which is what lets a team iterate rapidly without trading away stability.",
     },
-    "ai-application-testing": {
-        question: "What is AI application testing?",
-        answer:
-            "AI application testing validates systems whose behaviour is learned rather than written. Because a model is a black box, Testriq replaces simple bug-hunting with risk-based validation — covering machine-learning behaviour, model performance and the global AI standards now being applied — so you know how your system responds to inputs nobody scripted.",
-    },
+    // ai-application-testing removed (Batch 3 brief, Dec 2026): the page was
+    // rebuilt and its hero now opens with the answer.
     "api-testing": {
         question: "What is API testing?",
         answer:

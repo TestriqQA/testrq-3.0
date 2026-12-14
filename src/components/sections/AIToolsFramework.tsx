@@ -130,16 +130,16 @@ const AIToolsFramework: React.FC = () => {
         <div className="text-center mb-12">
           <div className="inline-flex items-center bg-brand-blue gap-2 text-white px-3 py-2 rounded-full mb-5">
             <FaTools />
-            <span className="text-sm">Technical Tech Stack</span>
+            <span className="text-sm">Tools</span>
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Technical Tech Stack for{" "}
+            Tools for{" "}
             <span className="text-[theme(color.brand.blue)]">
-              Intelligent Automation Testing
+              AI testing
             </span>
           </h2>
           <p className="text-gray-700 text-lg max-w-3xl mx-auto">
-            We utilize a high-difficulty tech stack to perform deep-tier validation across the entire AI lifecycle.
+            The tools below cover data checks, explainability, fairness, adversarial testing and monitoring. We use the ones that fit your stack.
           </p>
         </div>
 
@@ -182,7 +182,7 @@ const AIToolsFramework: React.FC = () => {
           </h3>
           <p className="text-gray-700 text-lg mb-3 max-w-3xl mx-auto">
             We can adapt our testing approach to work with your specific AI
-            models, <Link href='blog/post/etl-testing-tools-frameworks'>frameworks</Link>, and deployment environments, ensuring
+            models, <Link href="/blog/post/etl-testing-tools-frameworks">frameworks</Link>, and deployment environments, ensuring
             comprehensive coverage for your unique AI applications and use
             cases.
           </p>
