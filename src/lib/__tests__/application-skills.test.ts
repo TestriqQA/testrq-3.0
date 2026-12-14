@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MAX_SKILL_LENGTH, getSkillsError, parseSkills } from "../application-skills";
+import { MAX_SKILL_LENGTH, getSkillLengthError, getSkillsError, parseSkills } from "../application-skills";
 
 const skills = (n: number) => Array.from({ length: n }, (_, i) => `Skill ${i + 1}`);
 
@@ -23,18 +23,25 @@ describe("parseSkills", () => {
 });
 
 describe("getSkillsError", () => {
-  it("accepts 1 to 7 skills", () => {
-    expect(getSkillsError(skills(1))).toBe("");
+  it("accepts 3 to 7 skills", () => {
+    expect(getSkillsError(skills(3))).toBe("");
     expect(getSkillsError(skills(7))).toBe("");
   });
 
-  it("rejects an empty list and 8 skills", () => {
-    expect(getSkillsError([])).toMatch(/at least one/);
+  it("rejects fewer than 3 skills and more than 7", () => {
+    expect(getSkillsError([])).toMatch(/at least 3/);
+    expect(getSkillsError(skills(2))).toMatch(/at least 3/);
     expect(getSkillsError(skills(8))).toMatch(/no more than 7/);
   });
 
   it("rejects a paragraph entered as one skill", () => {
-    expect(getSkillsError(["x".repeat(MAX_SKILL_LENGTH)])).toBe("");
-    expect(getSkillsError(["x".repeat(MAX_SKILL_LENGTH + 1)])).toMatch(/50 characters or fewer/);
+    const tooLong = "x".repeat(MAX_SKILL_LENGTH + 1);
+    expect(getSkillsError([...skills(2), "x".repeat(MAX_SKILL_LENGTH)])).toBe("");
+    expect(getSkillsError([...skills(2), tooLong])).toMatch(/50 characters or fewer/);
+  });
+
+  it("does not apply the minimum while skills are still being added", () => {
+    expect(getSkillLengthError(skills(1))).toBe("");
+    expect(getSkillLengthError(["x".repeat(MAX_SKILL_LENGTH + 1)])).toMatch(/50 characters or fewer/);
   });
 });

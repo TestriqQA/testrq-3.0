@@ -2,7 +2,13 @@
 
 import React, { useState } from "react";
 import { FaTimes } from "react-icons/fa";
-import { MAX_SKILLS, MAX_SKILL_LENGTH, getSkillsError, parseSkills } from "@/lib/application-skills";
+import {
+  MAX_SKILLS,
+  MAX_SKILL_LENGTH,
+  MIN_SKILLS,
+  getSkillLengthError,
+  parseSkills,
+} from "@/lib/application-skills";
 
 interface SkillsInputProps {
   id: string;
@@ -25,7 +31,7 @@ const SkillsInput: React.FC<SkillsInputProps> = ({ id, skills, onChange, error, 
     const all = parseSkills([...skills, text].join(","));
     const kept = all.slice(0, MAX_SKILLS);
     const notAdded = all.slice(MAX_SKILLS);
-    const tooLong = kept.length > 0 ? getSkillsError(kept) : "";
+    const tooLong = getSkillLengthError(kept);
     if (tooLong) {
       // Keep the text in the box so the applicant can shorten it.
       setDraft(text);
@@ -127,7 +133,7 @@ const SkillsInput: React.FC<SkillsInputProps> = ({ id, skills, onChange, error, 
       <p id={`${id}-hint`} aria-live="polite" className="text-sm mt-1 text-gray-600">
         {isFull
           ? `${MAX_SKILLS} of ${MAX_SKILLS} skills added. Remove one to add another.`
-          : `${skills.length} of ${MAX_SKILLS} skills added. Press comma or Enter after each skill.`}
+          : `${skills.length} of ${MAX_SKILLS} skills added (minimum ${MIN_SKILLS}). Press comma or Enter after each skill.`}
       </p>
       {error && (
         <p id={`${id}-error`} role="alert" className="text-red-500 text-sm mt-1">{error}</p>

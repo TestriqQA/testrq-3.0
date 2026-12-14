@@ -73,7 +73,7 @@ export async function POST(request: NextRequest) {
             return NextResponse.json({ message: 'Missing required fields' }, { status: 400 });
         }
 
-        // Same rule the form applies (1 to 7 skills), for the same reason as above.
+        // Same rule the form applies (3 to 7 skills), for the same reason as above.
         const skillsError = getSkillsError(skills);
         if (skillsError) {
             return NextResponse.json({ message: skillsError }, { status: 400 });
