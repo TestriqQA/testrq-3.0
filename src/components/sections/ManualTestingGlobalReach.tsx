@@ -152,17 +152,6 @@ const ManualTestingGlobalReach: React.FC = () => {
                                     by one where daylight saving applies. Overlap windows are
                                     agreed per engagement.
                                 </p>
-
-                                <div className="mt-12 flex items-center space-x-4">
-                                    <div className="flex -space-x-3">
-                                        {[1, 2, 3, 4].map(i => (
-                                            <div key={i} className="w-10 h-10 rounded-full border-2 border-white bg-gray-300 flex items-center justify-center text-gray-600 text-xs font-bold">
-                                                QA
-                                            </div>
-                                        ))}
-                                    </div>
-                                    <span className="text-sm font-medium">Expert Teams Globally Distributed</span>
-                                </div>
                             </div>
                         </div>
 

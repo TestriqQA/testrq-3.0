@@ -15,14 +15,14 @@ const ManualTestingWhyChooseTestriq: React.FC = () => {
       title: "ISO 29119 Standards",
       description:
         "We are a leading global QA provider that integrates the ISO 29119 framework. We follow Part 2 for a standard process model and Part 4 for advanced design techniques to spot bugs early.",
-      stats: "ISO 29119-Aligned Process",
+      stats: "Aligned with ISO/IEC/IEEE 29119",
       color: "blue",
     },
     {
       icon: <FaShieldAlt className="text-3xl" />,
       title: "Structured Data Security",
       description:
-        "Every engagement follows documented information-security practices that protect your IP and customer data throughout the testing process.",
+        "We work under NDA, and access to your environments and data is set up on your terms.",
       stats: "Secure by Process",
       color: "purple",
     },
@@ -168,8 +168,8 @@ const ManualTestingWhyChooseTestriq: React.FC = () => {
                     Quality-Focused QA Processes
                   </h5>
                   <p className="text-sm text-gray-600">
-                    Quality management system certification ensuring consistent
-                    service delivery
+                    Documented, quality-focused testing processes for
+                    consistent service delivery
                   </p>
                 </div>
               </div>

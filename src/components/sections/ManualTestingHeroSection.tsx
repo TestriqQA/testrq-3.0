@@ -9,6 +9,7 @@ import {
 } from "react-icons/fa";
 import ManualTestingAnimation from "./ManualTestingAnimation";
 import TrackedCtaLink from "@/components/analytics/TrackedCtaLink";
+import { reviewPlatforms } from "@/app/(services)/qa-outsourcing-services/reviewsData";
 
 const ManualTestingHeroSection: React.FC = () => {
   return (
@@ -47,7 +48,7 @@ const ManualTestingHeroSection: React.FC = () => {
                 and without it that string is "Manual Software Testing
                 Servicesfor Global Product Teams". Verified in the built HTML. */}
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
-              Manual Software Testing Services{" "}
+              Manual Testing Services{" "}
               <span className="block text-brand-blue">
                 for Global Product Teams
               </span>
@@ -123,32 +124,35 @@ const ManualTestingHeroSection: React.FC = () => {
                 two ISO certifications (named across several service pages).
                 8 Dec 2026: the ISO tile now reads "Structured QA & Security
                 Practices" — Testriq holds neither ISO 9001 nor ISO 27001
-                (Aakash Yadav, point 1). */}
-            <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6 pt-8">
+                (Aakash Yadav, point 1).
+
+                Batch 3 brief (Dec 2026): "180" and "500K+" are exact figures
+                the 8 Dec review withdrew, and the ISO tile went with the
+                certificates. The years tile stays; the other tiles are the
+                public review ratings, each linked to the profile it can be
+                checked on. */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-5 gap-6 pt-8">
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-brand-blue">
                   15+
                 </div>
                 <div className="text-sm text-gray-600">Years of Experience</div>
               </div>
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-brand-blue">
-                  180
-                </div>
-                <div className="text-sm text-gray-600">Certified Professionals</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-brand-blue">
-                  500K+
-                </div>
-                <div className="text-sm text-gray-600">Test Cases Executed</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-brand-blue">
-                  ISO
-                </div>
-                <div className="text-sm text-gray-600">Structured QA &amp; Security Practices</div>
-              </div>
+              {reviewPlatforms.map((p) => (
+                <a
+                  key={p.name}
+                  href={p.profileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${p.rating} out of 5 on ${p.name}, from ${p.count} ${p.countLabel} — opens ${p.name} in a new tab`}
+                  className="text-center rounded-lg hover:bg-white/60"
+                >
+                  <div className="text-2xl md:text-3xl font-bold text-brand-blue">
+                    {p.rating}
+                  </div>
+                  <div className="text-sm text-gray-600">{p.name} rating</div>
+                </a>
+              ))}
             </div>
           </div>
 

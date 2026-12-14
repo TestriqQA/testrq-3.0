@@ -88,20 +88,20 @@ export const manualTestingFaqs: ManualTestingFaq[] = [
     {
         question: "What is the cost of outsourcing manual testing?",
         answer:
-            "Outsourcing manual testing is more cost-effective than building an in-house team. It removes the extra costs of tool licensing and specialized training. Plus, it makes it easier to scale during busy development periods.",
+            "It depends on scope. A fixed-scope test of a mid-size web app starts from $400 and takes 5–10 business days, including two bug-verification cycles. Ongoing work is priced monthly for a dedicated tester or team, or hourly for on-demand capacity. Send us your scope and we will give you a fixed estimate.",
     },
     {
         question: "Does Testriq provide manual testing for mobile apps?",
         answer:
-            "Yes, we offer manual testing for both iOS and Android. We use real devices from our global farm to ensure your app works across all OS versions and screen sizes.",
+            "Yes. We test iOS and Android apps on real devices and cloud devices across the current and previous major OS versions, including permissions, interruptions, poor networks and app-store readiness.",
         answerJsx: (
             <>
-                Yes, we offer{" "}
+                Yes. We test{" "}
                 <Link href="/mobile-application-testing" className="text-brand-blue underline">
-                    manual testing for both iOS and Android
-                </Link>
-                . We use real devices from our global farm to ensure your app works across all OS
-                versions and screen sizes.
+                    iOS and Android apps
+                </Link>{" "}
+                on real devices and cloud devices across the current and previous major OS versions,
+                including permissions, interruptions, poor networks and app-store readiness.
             </>
         ),
     },
