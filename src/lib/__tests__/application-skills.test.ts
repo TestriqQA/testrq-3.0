@@ -37,11 +37,11 @@ describe("getSkillsError", () => {
   it("rejects a paragraph entered as one skill", () => {
     const tooLong = "x".repeat(MAX_SKILL_LENGTH + 1);
     expect(getSkillsError([...skills(2), "x".repeat(MAX_SKILL_LENGTH)])).toBe("");
-    expect(getSkillsError([...skills(2), tooLong])).toMatch(/50 characters or fewer/);
+    expect(getSkillsError([...skills(2), tooLong])).toMatch(/25 characters or fewer/);
   });
 
   it("does not apply the minimum while skills are still being added", () => {
     expect(getSkillLengthError(skills(1))).toBe("");
-    expect(getSkillLengthError(["x".repeat(MAX_SKILL_LENGTH + 1)])).toMatch(/50 characters or fewer/);
+    expect(getSkillLengthError(["x".repeat(MAX_SKILL_LENGTH + 1)])).toMatch(/25 characters or fewer/);
   });
 });

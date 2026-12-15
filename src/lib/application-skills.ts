@@ -4,8 +4,8 @@
  */
 export const MIN_SKILLS = 3;
 export const MAX_SKILLS = 7;
-/** Long enough for "Behaviour-Driven Development (Cucumber)", too short for a paragraph. */
-export const MAX_SKILL_LENGTH = 50;
+/** Long enough for "User Acceptance Testing", too short for a sentence. */
+export const MAX_SKILL_LENGTH = 25;
 
 /**
  * Splits a comma-separated list into skills. Semicolons and line breaks count as
