@@ -107,7 +107,7 @@ const components = {
               {value.rows.map((row: any, rowIndex: number) => (
                 <tr key={rowIndex} className={rowIndex === 0 ? "bg-gray-50 font-semibold" : ""}>
                   {row.cells.map((cell: string, cellIndex: number) => (
-                    <td key={cellIndex} className="px-6 py-4 whitespace-nowrap text-sm text-gray-700 border-r last:border-r-0 border-gray-200">
+                    <td key={cellIndex} className="px-6 py-4 whitespace-normal align-top text-sm text-gray-700 border-r last:border-r-0 border-gray-200">
                       {cell}
                     </td>
                   ))}
@@ -129,7 +129,7 @@ const components = {
               {value.rows.map((row: any, rowIndex: number) => (
                 <tr key={row._key || rowIndex} className={rowIndex === 0 ? "bg-gray-50 font-semibold" : ""}>
                   {row.cells.map((cell: string, cellIndex: number) => (
-                    <td key={cellIndex} className="px-6 py-4 whitespace-nowrap text-sm text-gray-700 border-r last:border-r-0 border-gray-200">
+                    <td key={cellIndex} className="px-6 py-4 whitespace-normal align-top text-sm text-gray-700 border-r last:border-r-0 border-gray-200">
                       {cell}
                     </td>
                   ))}
