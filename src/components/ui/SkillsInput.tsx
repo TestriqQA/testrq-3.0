@@ -73,13 +73,23 @@ const SkillsInput: React.FC<SkillsInputProps> = ({ id, skills, onChange, error, 
     }
   };
 
-  // A pasted list is read from the clipboard, because a single-line input strips
-  // line breaks and maxLength would cut the list short.
+  // Lists and long text are read from the clipboard, because a single-line input
+  // strips line breaks and maxLength would cut the text short without saying so.
   const handlePaste = (e: React.ClipboardEvent<HTMLInputElement>) => {
+    if (isFull) return;
     const pasted = e.clipboardData.getData("text");
-    if (isFull || !/[,;\r\n]/.test(pasted.trim())) return;
+    const { selectionStart, selectionEnd } = e.currentTarget;
+    const text =
+      draft.slice(0, selectionStart ?? draft.length) + pasted + draft.slice(selectionEnd ?? draft.length);
+    if (text.length <= MAX_SKILL_LENGTH && !/[,;\r\n]/.test(pasted.trim())) return;
     e.preventDefault();
-    addSkills(`${draft}${pasted}`);
+    const tooLong = getSkillLengthError(parseSkills(text));
+    if (tooLong) {
+      // Refuse the paste and leave the box as it was.
+      onError(tooLong);
+      return;
+    }
+    addSkills(text);
   };
 
   return (
