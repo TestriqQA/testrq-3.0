@@ -71,7 +71,7 @@ describe("one rule for pages and sitemap", () => {
     it.each([
         ["tag page", ["app", "blog", "tag", "[tag]", "page.tsx"]],
         ["category page", ["app", "blog", "category", "[category]", "page.tsx"]],
-        ["sitemap", ["app", "sitemap.ts"]],
+        ["sitemap", ["lib", "seo", "build-sitemap.ts"]],
     ])("the %s uses isArchiveIndexable, not its own threshold", (_name, path) => {
         const text = src(...path);
         expect(text).toContain("isArchiveIndexable(");

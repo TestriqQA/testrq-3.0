@@ -264,7 +264,7 @@ export function derivePathsToRevalidate(payload: SanityWebhookPayload): string[]
             break;
         }
         case "page": {
-            // `_type == "page"` documents are read by src/app/sitemap.ts only;
+            // `_type == "page"` documents are read by src/lib/seo/build-sitemap.ts only;
             // no route renders one today.
             paths.push("/sitemap.xml");
             break;

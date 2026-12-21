@@ -141,7 +141,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     //
     // Expressed as a rule, not as today's list of 36: counts drift as posts
     // are published, and a hardcoded list would quietly rot. The matching
-    // exclusion in src/app/sitemap.ts uses the same threshold, so a noindexed
+    // exclusion in src/lib/seo/build-sitemap.ts uses the same threshold, so a noindexed
     // category is never advertised in the sitemap.
     //
     // ---- Superseded, kept for the reasoning ----

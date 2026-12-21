@@ -32,9 +32,6 @@ import { STATIC_EXCLUDED_FROM_SITEMAP } from '@/lib/seo/sitemap-exclusions';
 import { authorSitemapEntries } from '@/lib/seo/author-sitemap';
 import { countArchivePosts, isArchiveIndexable } from '@/lib/seo/archive-indexing';
 
-// Revalidate the sitemap every hour (matches service page revalidation)
-export const revalidate = 3600;
-
 // Function to determine change frequency based on content type and last modified date
 function getChangeFrequency(contentType: 'home' | 'page' | 'post' | 'category' | 'tag' | 'service' | 'solution' | 'city' | 'case-study' | 'author', lastModified?: string): 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly' | 'never' {
   const now = new Date();
@@ -106,7 +103,8 @@ function escapeImage(url: string | null | undefined): string {
   return url.replace(/&(?!(amp;|lt;|gt;|quot;|apos;))/g, '&amp;');
 }
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+// Served by src/app/sitemap.xml/route.ts, which also sets the revalidation.
+export default async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.testriq.com';
 
   // Stable lastmod for code-defined pages (static / service / solution / city /
