@@ -51,6 +51,17 @@ describe("SEO report D-4: ai-bias-audit merged into the bias and fairness audit 
     });
 });
 
+describe("load vs stress testing post renamed", () => {
+    it("permanently redirects the old slug to the new one, in one hop", () => {
+        const NEW = "/blog/post/advanced-web-app-performance-testing-techniques-for-load-stress-scalability";
+        const rules = ruleFor("/blog/post/web-app-performance-load-vs-stress-testing");
+        expect(rules).toHaveLength(1);
+        expect(rules[0].destination).toBe(NEW);
+        expect(rules[0].permanent).toBe(true);
+        expect(ruleFor(NEW)).toHaveLength(0);
+    });
+});
+
 describe("D-18: /roi-calculator removed", () => {
     it("permanently redirects to /contact-us", () => {
         const rules = ruleFor("/roi-calculator");

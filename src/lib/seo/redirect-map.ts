@@ -920,6 +920,8 @@ export const redirects: RedirectRule[] = [
       { source: "/blog/post/accessibility-testing-across-devices-and-platforms", destination: "/blog/post/master-manual-accessibility-testing-techniques", permanent: true },
       { source: "/blog/post/screen-reader-testing-best-practices", destination: "/blog/post/master-manual-accessibility-testing-techniques", permanent: true },
       { source: "/blog/post/colour-contrast-testing-guide-for-accessibility", destination: "/blog/post/wcag-2-1-accessibility-compliance-ensuring-an-inclusive-learning-environment", permanent: true },
+      // Renamed in Sanity, Dec 2026.
+      { source: "/blog/post/web-app-performance-load-vs-stress-testing", destination: "/blog/post/advanced-web-app-performance-testing-techniques-for-load-stress-scalability", permanent: true },
       // WordPress import artifact (post ID 381) with no topical equivalent —
       // sent to the blog index rather than an unrelated article.
       { source: "/blog/post/381-2", destination: "/blog", permanent: true },
