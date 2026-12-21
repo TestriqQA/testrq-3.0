@@ -31,7 +31,7 @@ import { join } from "node:path";
  *
  * Server-only — uses node:fs. Do NOT import from a client component.
  *
- * F-31: extracted from src/app/sitemap.ts so /website-map (HTML sitemap)
+ * F-31: extracted from src/lib/seo/build-sitemap.ts so /website-map (HTML sitemap)
  * can share the same auto-discovery and stop drifting from a hardcoded
  * 13-entry manualLinks array.
  */
