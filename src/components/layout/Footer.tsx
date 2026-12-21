@@ -90,7 +90,7 @@ const partners = [
   },
   // DesignRush profile approved and live (checked 23 Nov 2026).
   {
-    title: "DesignRush Verified Agency Logo",
+    title: "Testriq on DesignRush",
     src: "/DesignRush_Logo.png",
     alt: "DesignRush Logo",
     href: "https://www.designrush.com/agency/profile/testriq-qa-lab",

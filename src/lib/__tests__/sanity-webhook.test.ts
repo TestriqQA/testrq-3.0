@@ -310,8 +310,6 @@ describe("derived paths resolve to real routes", () => {
     };
 
     const resolvePath = (path: string): boolean => {
-        // /sitemap.xml is produced by src/app/sitemap.ts, not a directory.
-        if (path === "/sitemap.xml") return existsSync(join(APP_DIR, "sitemap.ts"));
         return resolves(path.split("/").filter(Boolean));
     };
 

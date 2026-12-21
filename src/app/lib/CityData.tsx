@@ -15628,7 +15628,7 @@ export function getAllCities(): CityData[] {
 //
 // Only these lead-generating markets stay in Google's index. Every OTHER city
 // page is set to `robots: noindex` (see src/app/[slug]/page.tsx) and dropped
-// from the sitemap (see src/app/sitemap.ts). Those were near-duplicate
+// from the sitemap (see src/lib/seo/build-sitemap.ts). Those were near-duplicate
 // templated pages that never ranked — Search Console reported them as
 // "Crawled – currently not indexed" — and dragged down site-wide quality.
 // Reversible: add a slug here (and give the page real, unique local content)
